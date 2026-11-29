@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "assigned_to": "homeworks",
+  "audit_performed": true,
+  "audited_images": 1,
+  "snapshot_file": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_manual_009/697964590_supplement/snapshot.json",
+  "snapshot_sha256": "a12ab4d4e3b24a5529db522bf088c18cf3759201be6eb90ebf3934e7a5bc805d",
+  "reviewed_at_utc": "2026-11-18T13:59:45.670697+00:00",
+  "reviewer_kind": "assistant",
+  "not_human_adjudication": true,
+  "model_predictions_used": false,
+  "database_modified": false,
+  "annotations_modified": false,
+  "proposal_visual_qa_complete": true,
+  "is_gold": false,
+  "final_human_resolution": null,
+  "items": [
+    {
+      "photo_id": 697964590,
+      "item_key": "bbox:697964590:2",
+      "revision": 2,
+      "source_sha256": "8995ac0d084b30d2cb795c78306d351895005d1dc5bfd09ee40139c377524357",
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/697964590.jpg",
+      "snapshot_file": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_manual_009/697964590_supplement/snapshot.json",
+      "snapshot_sha256": "a12ab4d4e3b24a5529db522bf088c18cf3759201be6eb90ebf3934e7a5bc805d",
+      "boxes_xyxy_sha256": "54cebeb9990b097eb8ac39cc26fbdef5e26704cd561db8c4cc7ccab6ac5bbf3c",
+      "original_boxes_sha256": "54cebeb9990b097eb8ac39cc26fbdef5e26704cd561db8c4cc7ccab6ac5bbf3c",
+      "boxes_before_audit": [
+        {
+          "height": 0.7573307162428649,
+          "left": 0.26611328125,
+          "top": 0.20918385027970415,
+          "width": 0.4731858969879372
+        }
+      ],
+      "boxes_before_audit_format": "normalized_ltwh",
+      "current_boxes_xyxy_normalized": [
+        [
+          0.26611328125,
+          0.20918385027970415,
+          0.7392991782379372,
+          0.9665145665225691
+        ]
+      ],
+      "proposed_boxes_xyxy_normalized": [
+        [
+          0.26611328125,
+          0.20918385027970415,
+          0.7392991782379372,
+          0.9665145665225691
+        ]
+      ],
+      "proposal_changes_geometry": false,
+      "candidate_boxes_file": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_manual_009/697964590_supplement/697964590.boxes.json",
+      "candidate_boxes_file_sha256": "650e60f5e0f9735869e99e457f2d2bdfeece2b02a3c61a275139993c5ec87266",
+      "proposed_boxes_sha256": "54cebeb9990b097eb8ac39cc26fbdef5e26704cd561db8c4cc7ccab6ac5bbf3c",
+      "corrected_boxes": null,
+      "verdict": "correct",
+      "reason": "Крупный оранжевый объект — взрослый мотылёк со сложенными рисунчатыми крыльями, опушённым телом и членистыми лапками; он входит в целевой класс. Рамка включает крылья и все уверенно видимые части. Отдельный коричневый узор на ткани перед головой не имеет видимой связи с телом и не принят за дополнительное насекомое или продолжение лапки. Геометрия сохраняется.",
+      "confidence": "high",
+      "visual_uncertainty": false,
+      "reviewer_kind": "assistant",
+      "reviewed_by": "Codex assistant (/root/homeworks)",
+      "reviewed_at_utc": "2026-11-18T13:59:45.670697+00:00",
+      "source_or_overlay_viewed": true,
+      "source_full_resolution_viewed": true,
+      "overlay_full_resolution_viewed": true,
+      "detail_crops_viewed": [
+        "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_manual_009/details/697964590_front.jpg"
+      ],
+      "proposed_overlay_viewed": true,
+      "requires_independent_human_resolution": true,
+      "final_human_resolution": null,
+      "human_review_count_claimed_by_this_audit": 0,
+      "is_gold": false,
+      "applied": false,
+      "model_predictions_used": false,
+      "evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_manual_009/697964590_supplement/render/697964590_overlay.jpg",
+          "sha256": "7ef41fc3166b52b5438bc3045729b72cf63acc2692e996d0f4910359ac428000"
+        },
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_manual_009/details/697964590_front.jpg",
+          "sha256": "30dd84def076de72d5f2be8bb122f8cee3c97445d4bbe7f3759c9b5a172a577c"
+        }
+      ]
+    }
+  ]
+}

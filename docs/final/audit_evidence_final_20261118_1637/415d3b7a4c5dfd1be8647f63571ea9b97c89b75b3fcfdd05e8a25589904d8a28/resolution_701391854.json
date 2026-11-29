@@ -1,0 +1,71 @@
+{
+  "schema_version": 2,
+  "kind": "ambiguity_resolution",
+  "photo_id": 701391854,
+  "item_key": "bbox:701391854:1",
+  "revision": 1,
+  "source_sha256": "d4c58347e5e74a71adbc7a1b888521a4dff91c1217c35f204b43f8b4b8a57391",
+  "boxes_xyxy_sha256": "8681bea7429878b2d7364a1e9361df3b3ef052a3f50c8dd575b781906cba276e",
+  "boxes_xyxy_normalized": [
+    [
+      0.22002932013927065,
+      0,
+      0.8873556899395272,
+      1
+    ],
+    [
+      0.08867509620670698,
+      0.0006841449409924988,
+      0.2927432655305113,
+      0.24775820363085493
+    ],
+    [
+      0,
+      0,
+      0.05349092908191314,
+      0.15393261172331224
+    ],
+    [
+      0.10009765625,
+      0.5729166666666666,
+      0.19287109375,
+      0.6705729166666666
+    ],
+    [
+      0.865234375,
+      0.95703125,
+      0.9404296875,
+      1
+    ]
+  ],
+  "recorded_by": "Codex assistant (/root)",
+  "reviewer_kind": "assistant",
+  "recorded_at_utc": "2026-11-18T13:55:27.725008+00:00",
+  "decision": "retain_current_boxes_with_remaining_uncertainty",
+  "confirmed_error_remains": false,
+  "reason": "Сохраняю текущую разметку после повторного визуального разбора и двух независимых человеческих принятий. Подтверждённой ошибки, требующей новой геометрии, не установлено. Остаточная неопределённость: Является ли узкое коричневое насекомое ручейником, и связан ли крайний фрагмент крыла с отдельной взрослой особью? Фотография остаётся в полном наборе и в метриках; решение не означает доказанную правильность классификации.",
+  "unresolved_question": "Является ли узкое коричневое насекомое ручейником, и связан ли крайний фрагмент крыла с отдельной взрослой особью?",
+  "uncertainty_type": "mixed",
+  "final_consensus_event_id": 2318,
+  "history_event_ids": [
+    597,
+    1043,
+    1978,
+    2318
+  ],
+  "history_anchor": {
+    "id": 2883,
+    "at": "2026-11-18T13:54:57.911422+00:00",
+    "kind": "assignment_processed"
+  },
+  "raw_assignments_file": {
+    "path": "docs/preview/ambiguity_source_20261118_135527/raw_assignments.jsonl",
+    "sha256": "3705b425ed68d43cff81f7f60ac300998b5d82ad73cb34e1b109151db37cac9e"
+  },
+  "visual_report_files": [
+    {
+      "path": "docs/preview/final_reaudit_001/review_results.json",
+      "sha256": "cb623ff1a29bbc8875c35b624cb347f2357aaec69e0dacb19805069b526242b7"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "main": [],
+  "exam": [
+    {
+      "photo_id": "59045",
+      "file_size": [
+        2048,
+        1530
+      ],
+      "display_size": [
+        1530,
+        2048
+      ]
+    },
+    {
+      "photo_id": "48409",
+      "file_size": [
+        2048,
+        1530
+      ],
+      "display_size": [
+        1530,
+        2048
+      ]
+    },
+    {
+      "photo_id": "48411",
+      "file_size": [
+        2048,
+        1530
+      ],
+      "display_size": [
+        1530,
+        2048
+      ]
+    },
+    {
+      "photo_id": "26314",
+      "file_size": [
+        2048,
+        1530
+      ],
+      "display_size": [
+        1530,
+        2048
+      ]
+    },
+    {
+      "photo_id": "28609",
+      "file_size": [
+        2048,
+        1530
+      ],
+      "display_size": [
+        1530,
+        2048
+      ]
+    },
+    {
+      "photo_id": "27844",
+      "file_size": [
+        2048,
+        1530
+      ],
+      "display_size": [
+        1530,
+        2048
+      ]
+    }
+  ],
+  "supplementary": []
+}

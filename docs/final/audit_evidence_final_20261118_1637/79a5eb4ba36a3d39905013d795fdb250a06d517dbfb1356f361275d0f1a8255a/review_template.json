@@ -1,0 +1,393 @@
+{
+  "assigned_to": "root",
+  "audit_performed": false,
+  "audited_images": 0,
+  "instruction": "Save actual findings to a separate review_results.json after viewing. Keep all binding fields. Do not infer verdicts from rendering or human votes.",
+  "items": [
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.7250127836997994,
+          "left": 0.2620615473410814,
+          "top": 0.08417574637139598,
+          "width": 0.35595665975811325
+        }
+      ],
+      "boxes_xyxy_sha256": "a82c20b799ce282ba5ab43da03b2c5fdca6ddc794c0769fb52a2f9f45e0b6809",
+      "corrected_boxes": null,
+      "item_key": "bbox:751752044:1",
+      "photo_id": 751752044,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "a8af83657a81fde0d3e4dea6369cc7ba18b4408d621edba1d473b0079519a8fd",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.5404688842518719,
+          "left": 0.22512407844648966,
+          "top": 0.2457837240702099,
+          "width": 0.5559258575330238
+        }
+      ],
+      "boxes_xyxy_sha256": "fb6f357f1a8cb34a11adee8a724f28eed25f47b93d283b62f251501b28197e74",
+      "corrected_boxes": null,
+      "item_key": "bbox:752203128:1",
+      "photo_id": 752203128,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "3d9994c44dcce9ba98434a9f840c609c19c789f94befabe466a38c039448644e",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.5714285714285714,
+          "left": 0.2223620725823369,
+          "top": 0.17479546884833227,
+          "width": 0.5739458779106357
+        }
+      ],
+      "boxes_xyxy_sha256": "e735194150c8ce9750919c23200c1de319b680ed04977799cfb36a78696b2119",
+      "corrected_boxes": null,
+      "item_key": "bbox:752666989:1",
+      "photo_id": 752666989,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "8c616ffff0bb9f8e9833d0fa969c321d5134da3b1832efff7d5a3bf2c4560a53",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.46886446886446886,
+          "left": 0.076171875,
+          "top": 0.24175824175824176,
+          "width": 0.8154296875
+        }
+      ],
+      "boxes_xyxy_sha256": "77582e8db5ce978bff757f50c017dbf2112ed73c7ae66755a78fb88cd060a1ce",
+      "corrected_boxes": null,
+      "item_key": "bbox:752848869:1",
+      "photo_id": 752848869,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "16a83d9c7158347e5c9607e24b0ce0e5acbfa7a17f05527b71be0cf163b53703",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.542170260834208,
+          "left": 0.09746994297438007,
+          "top": 0.23735958853000955,
+          "width": 0.8060597462594732
+        }
+      ],
+      "boxes_xyxy_sha256": "cc6d32713b343995f372c819bbd585bd090fe716bdaf931cf016e6b3fb1ddf65",
+      "corrected_boxes": null,
+      "item_key": "bbox:754900916:1",
+      "photo_id": 754900916,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "42a21c1564b57b5f1692e1cacd94aab66eacdabcc8382d59ed43b8b87e5f3bad",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.6962890625,
+          "left": 0.014322916666666666,
+          "top": 0.1962890625,
+          "width": 0.9498180279482391
+        }
+      ],
+      "boxes_xyxy_sha256": "e2371e4617592a896fbb6ca1496d53934f62ad170600aa9d979e051dc6208010",
+      "corrected_boxes": null,
+      "item_key": "bbox:755320090:1",
+      "photo_id": 755320090,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "5b8631ca17fdd4242cc365044509ab492e0a2e38b78b91395d8096478002eefc",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:756172998:1",
+      "photo_id": 756172998,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "26db3d37d3f57396c32feba01d944b148039a4206ab690ac08ef04d9f58fe20d",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:757178232:1",
+      "photo_id": 757178232,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "ae596d6c149b1840f2c74ff13d415516ecc501f230b20fc4ae029ab6311787a2",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.9713876337404361,
+          "left": 0.24934639319512464,
+          "top": 0.011685282926230514,
+          "width": 0.47722502485547
+        }
+      ],
+      "boxes_xyxy_sha256": "40c465d8c59570e639bc518260ef99ca133ac8ce5f463c86b4be3274d38d1bca",
+      "corrected_boxes": null,
+      "item_key": "bbox:757336016:1",
+      "photo_id": 757336016,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "94016fad6a4f690d15176307d04144037905b207c1f4287c37924bb24c942d8b",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.4257659073055774,
+          "left": 0,
+          "top": 0.15308326787117046,
+          "width": 0.9147135416666666
+        }
+      ],
+      "boxes_xyxy_sha256": "3f72d74c48bd92d64444eec10c1e011b8149971a24da0f8f5f74f2690e6b8b66",
+      "corrected_boxes": null,
+      "item_key": "bbox:757582988:1",
+      "photo_id": 757582988,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "7cda4846e655d2d4a626ef5400e417859e923a78bf1979e5e8318d690b356aaf",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.1932443047918303,
+          "left": 0.3644278606965174,
+          "top": 0.5191476826394344,
+          "width": 0.123592563498298
+        }
+      ],
+      "boxes_xyxy_sha256": "2c6542a8da82b39298a1a0092c66e49ce947ac0e29f1345a07292291e05c88a2",
+      "corrected_boxes": null,
+      "item_key": "bbox:758676433:1",
+      "photo_id": 758676433,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "ec402c0e427157e61b30f4c524453236892e5475123d2d2cf8c766e126af7039",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.47265625,
+          "left": 0.09765625,
+          "top": 0.185546875,
+          "width": 0.6783854166666666
+        }
+      ],
+      "boxes_xyxy_sha256": "a6e9c43f6fb3aeb873e91ff13d40f75987cc8178fb021a015c0af515eca2e5b4",
+      "corrected_boxes": null,
+      "item_key": "bbox:761015673:1",
+      "photo_id": 761015673,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "fbb5f208d6376aa3ca0e24c24923fae55ee61753c1a35963317374704ba73f0a",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:763213550:1",
+      "photo_id": 763213550,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "2692bce145e732f95cf6a93c1685e3ef275ef6e1afd9638ac06f66d71136e86a",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:763253108:1",
+      "photo_id": 763253108,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 1,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "01a50e4780988defee3f981cce62a9b7a99103fce66b5ed1261df71621c257f6",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.8672640235669572,
+          "left": 0.08540183112919633,
+          "top": 0.057248066773045295,
+          "width": 0.8154628687690743
+        }
+      ],
+      "boxes_xyxy_sha256": "e2166c44c1ec398c938a138ceb6287366a7b78eba4ef2a99bb0cf69f3c2f9bc1",
+      "corrected_boxes": null,
+      "item_key": "bbox:537388812:0",
+      "photo_id": 537388812,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 0,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "88f50a506cf9c11e5dc31554053bab79a4560a02956a43ce256b50783b807b47",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.3509071374524746,
+          "left": 0.2624066168623266,
+          "top": 0.4004268910867046,
+          "width": 0.44738522003401815
+        }
+      ],
+      "boxes_xyxy_sha256": "116ca25e21e54e5901643b324113658378fd2975698b2b96244b077b7d7f2993",
+      "corrected_boxes": null,
+      "item_key": "bbox:689185308:0",
+      "photo_id": 689185308,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 0,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "8fa5ace921d24acb7ed9f03aa7eedb982f0bdd55e266c73d4dcf8671bad6778c",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.10406229675332668,
+          "left": 0.4331241540543866,
+          "top": 0.44989365255145986,
+          "width": 0.37124927490376
+        }
+      ],
+      "boxes_xyxy_sha256": "2d00344b997d748b9dc8c3dc347bd531e45518be210ca842483f948a6691af03",
+      "corrected_boxes": null,
+      "item_key": "bbox:696505553:0",
+      "photo_id": 696505553,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 0,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "d0a4418e18541fa2101a55a53dea526352cf1df129eef8532817551d33fc09f3",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.2807810686868057,
+          "left": 0.14300616284137774,
+          "top": 0.28571664351349574,
+          "width": 0.6239747253433856
+        }
+      ],
+      "boxes_xyxy_sha256": "2437b8b135f7f14a6b64df0d48a191610ff99fd1eb5d0447a24d36e3c4da579f",
+      "corrected_boxes": null,
+      "item_key": "bbox:739307353:0",
+      "photo_id": 739307353,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 0,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "87479335f59c8b301e540f6ef00fd96b31a5c7aacab22b39db31be03035454a9",
+      "verdict": null,
+      "visual_uncertainty": null
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:750342929:0",
+      "photo_id": 750342929,
+      "reason": null,
+      "reviewed_by": null,
+      "reviewer_kind": null,
+      "revision": 0,
+      "source_or_overlay_viewed": false,
+      "source_sha256": "7d5449f792f55c5549351f2e8b79e95814546f0d1de3f81a92065b4ee57ee362",
+      "verdict": null,
+      "visual_uncertainty": null
+    }
+  ],
+  "snapshot_sha256": "681631fdceceed233915eb71c3b773a85a48399a480d853167e4ac3256821637",
+  "status": "PENDING_VISUAL_AUDIT"
+}

@@ -1,0 +1,68 @@
+{
+  "created_at_utc": "2026-11-18T12:07:07.044284+00:00",
+  "snapshot_at_utc": "2026-11-18T12:03:52.239520+00:00",
+  "audit_kind": "assistant_visual_audit_addendum_not_human_adjudication",
+  "reviewed_by": "Codex assistant",
+  "independent_human_review": false,
+  "photo_id": 717180647,
+  "item_key": "bbox:717180647:3",
+  "source_image": "data/images/717180647.jpg",
+  "source_image_sha256": "436061168cb7c4dc3cf8d2c15fc7cb0743b10674c470c6491c8dde89f87e3995",
+  "source_snapshot": "717180647_rev3_snapshot.json",
+  "source_snapshot_sha256": "ed93c543f49283f3440322c49cbe70280655552f6a126f667e89429a25d9b797",
+  "base_report": "report.json",
+  "base_report_sha256": "730d1cc7ac70ab0b0abb5047f0063722f35aa34b1777b471a997be530810d26f",
+  "display_size_pixels": [
+    1542,
+    2048
+  ],
+  "boxes_xyxy_normalized": [
+    [
+      0.2826879052605861,
+      0.23602161451876114,
+      0.700234075917322,
+      0.5300661636806971
+    ]
+  ],
+  "boxes_xyxy_pixels": [
+    [
+      435.9047499118238,
+      483.3722665344228,
+      1079.7609450645105,
+      1085.5755032180678
+    ]
+  ],
+  "source_full_resolution_visually_opened": true,
+  "current_overlay_visually_opened": true,
+  "overlay": "render_717180647_rev3/717180647_overlay.jpg",
+  "overlay_sha256": "2e886863ee414a78242fd76df44ca1e27503175f6f443c15d33050c5567894ad",
+  "annotation_provenance": "Assistant restored the exact single box from human revision 1; revision 3 received two fresh, distinct human accept votes.",
+  "current_human_review": {
+    "state": "accepted",
+    "decision": "accept",
+    "fresh_accept_votes": 2,
+    "distinct_reviewers": 2,
+    "same_item_key": true
+  },
+  "previous_lower_box_review": {
+    "item_key": "bbox:717180647:2",
+    "rework_votes": 2,
+    "reasons": [
+      "Лишняя рамка",
+      "одна бабочка"
+    ]
+  },
+  "verdict": "human_accepted_with_remaining_assistant_visual_uncertainty",
+  "reasoning": "Полный оригинал и текущая рамка просмотрены. Единственная рамка охватывает отчётливую верхнюю оранжево-коричневую бабочку. Под соцветием остаются серые пятнистые формы, визуально похожие на частично скрытые крылья; по этому кадру я не могу уверенно исключить второй объект или подтвердить его. Два человека отклонили добавленную нижнюю рамку в ревизии 2, а восстановленную одну рамку ревизии 3 приняли два свежих независимых рецензента. Это подтверждает итог текущего человеческого review, но не устраняет визуальную неоднозначность изображения.",
+  "confirmed_new_error": false,
+  "uncertainty_remains": true,
+  "user_uncertainty_acknowledged": true,
+  "recommendation": "Сохранить одну рамку как текущий результат двух свежих человеческих review; включить этот ID в список спорных случаев финального аудита. Не создавать следующую коррекцию без новой содержательной проверки человеком.",
+  "human_adjudication_performed_by_assistant": false,
+  "model_predictions_used": false,
+  "gold_used": false,
+  "database_access": "Previously saved SQLite mode=ro single-transaction snapshot; no write connection.",
+  "database_modified": false,
+  "annotations_modified": false,
+  "pilot_approved": false
+}

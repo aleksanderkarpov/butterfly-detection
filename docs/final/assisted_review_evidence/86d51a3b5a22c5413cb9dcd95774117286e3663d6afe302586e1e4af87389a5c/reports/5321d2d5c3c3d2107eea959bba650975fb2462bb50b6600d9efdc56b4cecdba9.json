@@ -1,0 +1,611 @@
+{
+  "schema_version": 1,
+  "kind": "assistant_visual_adjudication",
+  "reviewer_kind": "assistant",
+  "reviewer": "Codex",
+  "created_at_utc": "2026-11-18T16:16:21.421058+00:00",
+  "packet_id": "9df04cd3-1946-496b-879c-a0745bddeff8",
+  "packet_sha256": "88bec75a9880e3dd9ad3020d94e24348d002c61dcb481f3a813dae227a74c557",
+  "packet_file_sha256": "5d3d75f0b961eb8d76900f66d2462b233dd4bbbcce00a590e7c7562da20cb1c6",
+  "user_draft_file": "hw5_human_review_draft_2026-11-18T16-11-15.823Z.json",
+  "user_draft_sha256": "e57d0e81caec8fa8fc13661acf2b8a55e7f9d1c25be62ccf5425972a96e5e2d1",
+  "disclosure": "Самостоятельные решения ассистента по просмотренным оригиналам и увеличениям с учётом черновых предпочтений пользователя; не являются подтверждением независимой человеческой проверки. Остаточная неопределённость сохранена явно.",
+  "items": [
+    {
+      "photo_id": 689775907,
+      "original_index": 12,
+      "item_key": "bbox:689775907:0",
+      "reviewer_kind": "assistant",
+      "reviewer": "Codex visual adjudication",
+      "source_sha256": "67ca7614eeeb5d5ba3a61fb5788bb7004e3996468e231bbb44b55f19a8ef5fcd",
+      "actual_viewed": true,
+      "source_or_overlay_viewed": true,
+      "before_boxes": [
+        [
+          0.24564871083839754,
+          0.1596979113401251,
+          0.6157000413003717,
+          0.8545018290524329
+        ]
+      ],
+      "before_boxes_sha256": "611deaebfa581dedd819a2d297ba09d7e59d108d01b489883648c21f75b6a6b8",
+      "proposed_boxes": [
+        [
+          0.24564871083839754,
+          0.1596979113401251,
+          0.6157000413003717,
+          0.8545018290524329
+        ]
+      ],
+      "proposed_boxes_sha256": "611deaebfa581dedd819a2d297ba09d7e59d108d01b489883648c21f75b6a6b8",
+      "verdict": "keep",
+      "final_boxes": [
+        [
+          0.24564871083839754,
+          0.1596979113401251,
+          0.6157000413003717,
+          0.8545018290524329
+        ]
+      ],
+      "final_boxes_sha256": "611deaebfa581dedd819a2d297ba09d7e59d108d01b489883648c21f75b6a6b8",
+      "reason": "Зелёные чешуйчатые крылья принадлежат бабочке; текущая рамка охватывает их видимую часть. Сохраняю одну рамку как рабочее решение, но голова, лапки и связь крыльев с целым телом не различимы, поэтому вариант с остатками насекомого не исключён.",
+      "uncertainty_remaining": true,
+      "uncertainty_note": "Целое частично скрытое насекомое и оставшиеся крылья нельзя надёжно различить.",
+      "user_draft_context": {
+        "decision": "keep_current",
+        "source_or_overlay_viewed": false,
+        "comment": "",
+        "recorded_at_utc": "2026-11-18T16:03:34.107Z",
+        "is_validated_human_confirmation": false
+      },
+      "viewed_assets": [
+        {
+          "path": "docs/preview/human_review_ui/team_review_20261118/images/689775907.jpg",
+          "sha256": "67ca7614eeeb5d5ba3a61fb5788bb7004e3996468e231bbb44b55f19a8ef5fcd"
+        },
+        {
+          "path": "docs/preview/main_manual_009/details/689775907_body.jpg",
+          "sha256": "1b8e828e0b26e542c17bd3d93301a57c721fec8572fe7ea0d7e8333d6c490d71"
+        }
+      ],
+      "boxes_xyxy_sha256": "611deaebfa581dedd819a2d297ba09d7e59d108d01b489883648c21f75b6a6b8"
+    },
+    {
+      "photo_id": 700954448,
+      "original_index": 17,
+      "item_key": "bbox:700954448:1",
+      "reviewer_kind": "assistant",
+      "reviewer": "Codex visual adjudication",
+      "source_sha256": "e32d1068b46e6968f0de9940077f14c3316639c85bc54774a78a1249aae13034",
+      "actual_viewed": true,
+      "source_or_overlay_viewed": true,
+      "before_boxes": [
+        [
+          0.20052083333333334,
+          0.29296875,
+          0.7259114583333334,
+          0.7080078125
+        ],
+        [
+          0.3092447916666667,
+          0.703125,
+          0.5924479166666666,
+          0.98388671875
+        ]
+      ],
+      "before_boxes_sha256": "22da7d8b29f8b4777fdf2c3201bb984257375b4f8251c2fa0f80487e8ae97399",
+      "proposed_boxes": [
+        [
+          0.20052083333333334,
+          0.29296875,
+          0.7259114583333334,
+          0.7080078125
+        ],
+        [
+          0.3092447916666667,
+          0.703125,
+          0.5924479166666666,
+          0.98388671875
+        ]
+      ],
+      "proposed_boxes_sha256": "22da7d8b29f8b4777fdf2c3201bb984257375b4f8251c2fa0f80487e8ae97399",
+      "verdict": "keep",
+      "final_boxes": [
+        [
+          0.20052083333333334,
+          0.29296875,
+          0.7259114583333334,
+          0.7080078125
+        ],
+        [
+          0.3092447916666667,
+          0.703125,
+          0.5924479166666666,
+          0.98388671875
+        ]
+      ],
+      "final_boxes_sha256": "22da7d8b29f8b4777fdf2c3201bb984257375b4f8251c2fa0f80487e8ae97399",
+      "reason": "Верхняя особь явно имеет перистые крылья мотылька; у нижнего бурого объекта видны две сходящиеся поверхности с центральной линией и тёмная область у основания. Сохраняю обе рамки как наиболее обоснованную рабочую разметку.",
+      "uncertainty_remaining": true,
+      "uncertainty_note": "Нижняя особь сильно не в фокусе: голова, жилкование и тонкие части не подтверждены.",
+      "user_draft_context": {
+        "decision": "keep_current",
+        "source_or_overlay_viewed": true,
+        "comment": "",
+        "recorded_at_utc": "2026-11-18T16:03:49.492Z",
+        "is_validated_human_confirmation": false
+      },
+      "viewed_assets": [
+        {
+          "path": "docs/preview/human_review_ui/team_review_20261118/images/700954448.jpg",
+          "sha256": "e32d1068b46e6968f0de9940077f14c3316639c85bc54774a78a1249aae13034"
+        },
+        {
+          "path": "docs/preview/main_manual_010/details/700954448_box1.jpg",
+          "sha256": "364d1cad5fd1f43bc4c53d925dc1ace7cfff55e00264ac97a70fd68120bf58fa"
+        }
+      ],
+      "boxes_xyxy_sha256": "22da7d8b29f8b4777fdf2c3201bb984257375b4f8251c2fa0f80487e8ae97399"
+    },
+    {
+      "photo_id": 704486620,
+      "original_index": 19,
+      "item_key": "bbox:704486620:1",
+      "reviewer_kind": "assistant",
+      "reviewer": "Codex visual adjudication",
+      "source_sha256": "7b86bb9990e62c7bf751285fb78096e7fd2d37c5c0d69a89514e949efd5833ec",
+      "actual_viewed": true,
+      "source_or_overlay_viewed": true,
+      "before_boxes": [
+        [
+          0,
+          0.6418100078186083,
+          0.2086916862131874,
+          0.902951524628616
+        ],
+        [
+          0.35463904091738335,
+          0.29466379984362784,
+          0.6131743549648163,
+          0.5745699765441752
+        ],
+        [
+          0.004365389627313005,
+          0,
+          0.19618191295282772,
+          0.142982799061767
+        ]
+      ],
+      "before_boxes_sha256": "c9c5f963937cdfbee82bf31bc70fab75f18bec75d1100441fdf304bd84c919e4",
+      "proposed_boxes": [
+        [
+          0,
+          0.6418100078186083,
+          0.2086916862131874,
+          0.902951524628616
+        ],
+        [
+          0.35463904091738335,
+          0.29466379984362784,
+          0.6131743549648163,
+          0.5745699765441752
+        ],
+        [
+          0.004365389627313005,
+          0,
+          0.19618191295282772,
+          0.142982799061767
+        ]
+      ],
+      "proposed_boxes_sha256": "c9c5f963937cdfbee82bf31bc70fab75f18bec75d1100441fdf304bd84c919e4",
+      "verdict": "keep",
+      "final_boxes": [
+        [
+          0,
+          0.6418100078186083,
+          0.2086916862131874,
+          0.902951524628616
+        ],
+        [
+          0.35463904091738335,
+          0.29466379984362784,
+          0.6131743549648163,
+          0.5745699765441752
+        ],
+        [
+          0.004365389627313005,
+          0,
+          0.19618191295282772,
+          0.142982799061767
+        ]
+      ],
+      "final_boxes_sha256": "c9c5f963937cdfbee82bf31bc70fab75f18bec75d1100441fdf304bd84c919e4",
+      "reason": "Центральный мотылёк и нижнее левое крыло уверенно целевые. Верхний левый фрагмент показывает насекомое с длинными усиками и ногами, но почти всё тело вне кадра; сохраняю текущие три рамки как рабочую трактовку с неопределённостью по верхней особи.",
+      "uncertainty_remaining": true,
+      "uncertainty_note": "По верхнему левому фрагменту недостаточно признаков, чтобы исключить другое насекомое.",
+      "user_draft_context": {
+        "decision": "keep_current",
+        "source_or_overlay_viewed": false,
+        "comment": "",
+        "recorded_at_utc": "2026-11-18T16:04:02.249Z",
+        "is_validated_human_confirmation": false
+      },
+      "viewed_assets": [
+        {
+          "path": "docs/preview/human_review_ui/team_review_20261118/images/704486620.jpg",
+          "sha256": "7b86bb9990e62c7bf751285fb78096e7fd2d37c5c0d69a89514e949efd5833ec"
+        },
+        {
+          "path": "docs/preview/main_manual_009/details/704486620_upper_left.jpg",
+          "sha256": "5d708ce7a28393ff56cc5701ac8f15bc711747c82d33f46fd82eb750cf0a3460"
+        }
+      ],
+      "boxes_xyxy_sha256": "c9c5f963937cdfbee82bf31bc70fab75f18bec75d1100441fdf304bd84c919e4"
+    },
+    {
+      "photo_id": 752850094,
+      "original_index": 42,
+      "item_key": "bbox:752850094:1",
+      "reviewer_kind": "assistant",
+      "reviewer": "Codex visual adjudication",
+      "source_sha256": "25798b7ce59d1b9ff4421c2495f443bdacbf8e7f4b9eeb78a6fd27b4fa364bcd",
+      "actual_viewed": true,
+      "source_or_overlay_viewed": true,
+      "before_boxes": [
+        [
+          0.5419921875,
+          0.5054945054945055,
+          0.74951171875,
+          0.7509157509157509
+        ]
+      ],
+      "before_boxes_sha256": "793b3446069a111fc027f55f38e7951136713a2122f9e0c78a87d1155d2bd254",
+      "proposed_boxes": [
+        [
+          0.5419921875,
+          0.5054945054945055,
+          0.74951171875,
+          0.7509157509157509
+        ]
+      ],
+      "proposed_boxes_sha256": "793b3446069a111fc027f55f38e7951136713a2122f9e0c78a87d1155d2bd254",
+      "verdict": "keep",
+      "final_boxes": [
+        [
+          0.5419921875,
+          0.5054945054945055,
+          0.74951171875,
+          0.7509157509157509
+        ]
+      ],
+      "final_boxes_sha256": "793b3446069a111fc027f55f38e7951136713a2122f9e0c78a87d1155d2bd254",
+      "reason": "Рамка относится к добыче, а не к крупному хищнику. У добычи видны опушённая голова, покрытые чешуйками щупики, нитевидные усики и светлая сложенная поверхность крыла, что поддерживает взрослого мотылька; сохраняю одну рамку.",
+      "uncertainty_remaining": true,
+      "uncertainty_note": "Часть тела перекрыта хищником, крыло размыто, принадлежность отдельных тонких частей не полностью различима.",
+      "user_draft_context": {
+        "decision": "uncertain",
+        "source_or_overlay_viewed": false,
+        "comment": "",
+        "recorded_at_utc": "2026-11-18T16:04:08.609Z",
+        "is_validated_human_confirmation": false
+      },
+      "viewed_assets": [
+        {
+          "path": "docs/preview/human_review_ui/team_review_20261118/images/752850094.jpg",
+          "sha256": "25798b7ce59d1b9ff4421c2495f443bdacbf8e7f4b9eeb78a6fd27b4fa364bcd"
+        },
+        {
+          "path": "docs/preview/main_010/details/752850094_prey.jpg",
+          "sha256": "3b83466d6d28e8f45e3fb7ae86cc20af59064cd6ea7c6979d15f4ff532a53c54"
+        }
+      ],
+      "boxes_xyxy_sha256": "793b3446069a111fc027f55f38e7951136713a2122f9e0c78a87d1155d2bd254"
+    },
+    {
+      "photo_id": 753006255,
+      "original_index": 43,
+      "item_key": "bbox:753006255:0",
+      "reviewer_kind": "assistant",
+      "reviewer": "Codex visual adjudication",
+      "source_sha256": "f29f9a77157fd1b4fdf25d2d78ca94b80056bd82b40774c872008fef343cd081",
+      "actual_viewed": true,
+      "source_or_overlay_viewed": true,
+      "before_boxes": [],
+      "before_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "proposed_boxes": [
+        [
+          0.3547805171377029,
+          0,
+          0.5441972339146122,
+          0.05126953125
+        ],
+        [
+          0.79374624173181,
+          0.44677734375,
+          1,
+          0.64453125
+        ]
+      ],
+      "proposed_boxes_sha256": "eeb2160dc06bd221fcfdad0a4ef057fba07afe44cdd0f0956e512deb409c62c4",
+      "verdict": "custom",
+      "final_boxes": [
+        [
+          0.3547805171377029,
+          0,
+          0.5441972339146122,
+          0.05126953125
+        ]
+      ],
+      "final_boxes_sha256": "0ae9aac705d1e9ec1e02ac07e19c7cfc4fe52747b9da226c9b02b7235f07dcd7",
+      "reason": "У верхнего края виден бело-чёрный чешуйчатый фрагмент крыла с бахромой, достаточный для рабочей рамки мотылька. Центральное насекомое не включаю; у правого серого крыла выражено жилкование, а надёжных признаков мотылька недостаточно, поэтому оставляю только верхнюю рамку.",
+      "uncertainty_remaining": true,
+      "uncertainty_note": "Обе краевые особи почти полностью вне кадра; исключение правого фрагмента остаётся рабочим решением, а не достоверной идентификацией.",
+      "user_draft_context": {
+        "decision": "reject",
+        "source_or_overlay_viewed": false,
+        "comment": "",
+        "recorded_at_utc": "2026-11-18T16:02:59.938Z",
+        "is_validated_human_confirmation": false
+      },
+      "viewed_assets": [
+        {
+          "path": "docs/preview/human_review_ui/team_review_20261118/images/753006255.jpg",
+          "sha256": "f29f9a77157fd1b4fdf25d2d78ca94b80056bd82b40774c872008fef343cd081"
+        },
+        {
+          "path": "docs/preview/final_reaudit_002/details/753006255_top_2x.jpg",
+          "sha256": "f0b8919dc47fc8c75bcf66a78aab18799c96ce5c76598a56956b3bb76b2b0f07"
+        },
+        {
+          "path": "docs/preview/final_reaudit_002/details/753006255_right_2x.jpg",
+          "sha256": "b610e5e7db2aee0eba8f8617ae86054cff33366bd41895a80231d007b46b81ac"
+        },
+        {
+          "path": "docs/preview/final_reaudit_002/details/753006255_wide_grid.jpg",
+          "sha256": "5cf8def6c2b476f0a58a8d1d0a0768160b7a0e419707baa190858297d70d00df"
+        }
+      ],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo_id": 754969354,
+      "original_index": 46,
+      "item_key": "bbox:754969354:1",
+      "reviewer_kind": "assistant",
+      "reviewer": "Codex visual adjudication",
+      "source_sha256": "bde21b4371c6443efcabe5b9da7ae2e9a28c55a39d453a2b1eb4dee6e531ecd3",
+      "actual_viewed": true,
+      "source_or_overlay_viewed": true,
+      "before_boxes": [
+        [
+          0.31886806348271163,
+          0.44688842518718547,
+          0.7312847516294142,
+          0.6527065177365902
+        ]
+      ],
+      "before_boxes_sha256": "e37738b14b8ec8a642451c43036f9fe35b9040f15f56934c92cffa7c76984927",
+      "proposed_boxes": [],
+      "proposed_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "verdict": "proposed",
+      "final_boxes": [],
+      "final_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reason": "Видно зелёное насекомое с широкой клиновидной головой, продольными жилками сложенных крыльев и прыгательными ногами, соответствующее цикадке, а не бабочке. Других целей на полном фото нет; удаляю единственную рамку.",
+      "uncertainty_remaining": false,
+      "uncertainty_note": null,
+      "user_draft_context": {
+        "decision": "keep_current",
+        "source_or_overlay_viewed": false,
+        "comment": "",
+        "recorded_at_utc": "2026-11-18T16:03:06.468Z",
+        "is_validated_human_confirmation": false
+      },
+      "viewed_assets": [
+        {
+          "path": "docs/preview/human_review_ui/team_review_20261118/images/754969354.jpg",
+          "sha256": "bde21b4371c6443efcabe5b9da7ae2e9a28c55a39d453a2b1eb4dee6e531ecd3"
+        }
+      ],
+      "boxes_xyxy_sha256": "e37738b14b8ec8a642451c43036f9fe35b9040f15f56934c92cffa7c76984927"
+    },
+    {
+      "photo_id": 760381149,
+      "original_index": 52,
+      "item_key": "bbox:760381149:0",
+      "reviewer_kind": "assistant",
+      "reviewer": "Codex visual adjudication",
+      "source_sha256": "3697f45bf38033e1b2d5cf74b02dfc1b12babbb5932baab150fe7cdc7b56fc6c",
+      "actual_viewed": true,
+      "source_or_overlay_viewed": true,
+      "before_boxes": [
+        [
+          0.34437031781533484,
+          0.349199569848711,
+          0.5595251060982525,
+          0.7359658712511256
+        ]
+      ],
+      "before_boxes_sha256": "b15ccca853d6bc37c42aea2551847ce50e23b9c4bafc62a732f2789da308020f",
+      "proposed_boxes": [],
+      "proposed_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "verdict": "proposed",
+      "final_boxes": [],
+      "final_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reason": "Прозрачные крылья с густой сеткой жилок, тонкое зелёное тело и длинные нитевидные усики показывают златоглазку, а не бабочку. Других целевых насекомых на полном фото нет; итог пустой.",
+      "uncertainty_remaining": false,
+      "uncertainty_note": null,
+      "user_draft_context": {
+        "decision": "keep_current",
+        "source_or_overlay_viewed": false,
+        "comment": "",
+        "recorded_at_utc": "2026-11-18T16:03:18.958Z",
+        "is_validated_human_confirmation": false
+      },
+      "viewed_assets": [
+        {
+          "path": "docs/preview/human_review_ui/team_review_20261118/images/760381149.jpg",
+          "sha256": "3697f45bf38033e1b2d5cf74b02dfc1b12babbb5932baab150fe7cdc7b56fc6c"
+        }
+      ],
+      "boxes_xyxy_sha256": "b15ccca853d6bc37c42aea2551847ce50e23b9c4bafc62a732f2789da308020f"
+    },
+    {
+      "photo_id": 761378913,
+      "original_index": 54,
+      "item_key": "bbox:761378913:0",
+      "reviewer_kind": "assistant",
+      "reviewer": "Codex visual adjudication",
+      "source_sha256": "efe157f4824bd5d7a362992f07d95e1332f5f53dafffcae12e729e5fb28c9310",
+      "actual_viewed": true,
+      "source_or_overlay_viewed": true,
+      "before_boxes": [
+        [
+          0.29477049217916224,
+          0.1408751008350287,
+          0.7068658840270367,
+          0.7410886392013241
+        ]
+      ],
+      "before_boxes_sha256": "3760e62a51fdb4a86c4181f56e729164a15513f7dfe7283d998961f57c87cb2d",
+      "proposed_boxes": [],
+      "proposed_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "verdict": "proposed",
+      "final_boxes": [],
+      "final_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reason": "На полном фото и увеличении различимы густое сетчатое жилкование прозрачных бурых крыльев, вытянутая передняя часть тела и длинные нитевидные усики: это сетчатокрылое, не бабочка. Других целей нет; итог пустой.",
+      "uncertainty_remaining": false,
+      "uncertainty_note": null,
+      "user_draft_context": {
+        "decision": "keep_current",
+        "source_or_overlay_viewed": false,
+        "comment": "",
+        "recorded_at_utc": "2026-11-18T16:03:23.724Z",
+        "is_validated_human_confirmation": false
+      },
+      "viewed_assets": [
+        {
+          "path": "docs/preview/human_review_ui/team_review_20261118/images/761378913.jpg",
+          "sha256": "efe157f4824bd5d7a362992f07d95e1332f5f53dafffcae12e729e5fb28c9310"
+        },
+        {
+          "path": "docs/preview/final_reaudit_003/details/761378913_wing_detail.jpg",
+          "sha256": "d04d615559ed07ad3c6689ecb1f837d0d81a966976649cb5590a5f8f5b4d768f"
+        }
+      ],
+      "boxes_xyxy_sha256": "3760e62a51fdb4a86c4181f56e729164a15513f7dfe7283d998961f57c87cb2d"
+    },
+    {
+      "photo_id": 763175862,
+      "original_index": 55,
+      "item_key": "bbox:763175862:1",
+      "reviewer_kind": "assistant",
+      "reviewer": "Codex visual adjudication",
+      "source_sha256": "eeb3b44a2baf95b863eff51adced9c579860e43b18f30ce98fe6ebf567d1cd84",
+      "actual_viewed": true,
+      "source_or_overlay_viewed": true,
+      "before_boxes": [
+        [
+          0.4833984375,
+          0.21484375,
+          0.54296875,
+          0.2747395833333333
+        ]
+      ],
+      "before_boxes_sha256": "c5f066e4bb06dcce60b68dd70f2015949cb1f5e664717b247d0aae45da02511a",
+      "proposed_boxes": [
+        [
+          0.4833984375,
+          0.21484375,
+          0.54296875,
+          0.2747395833333333
+        ]
+      ],
+      "proposed_boxes_sha256": "c5f066e4bb06dcce60b68dd70f2015949cb1f5e664717b247d0aae45da02511a",
+      "verdict": "keep",
+      "final_boxes": [
+        [
+          0.4833984375,
+          0.21484375,
+          0.54296875,
+          0.2747395833333333
+        ]
+      ],
+      "final_boxes_sha256": "c5f066e4bb06dcce60b68dd70f2015949cb1f5e664717b247d0aae45da02511a",
+      "reason": "За фиолетовыми лепестками видны два согласованных фрагмента с пёстрым чешуйчатым рисунком, белой каймой и жёлтым пятном, поддерживающие крыло мотылька. Сохраняю маленькую рамку только по видимым частям без восстановления скрытого тела.",
+      "uncertainty_remaining": true,
+      "uncertainty_note": "Почти вся особь закрыта лепестками; голову и тело нельзя уверенно распознать.",
+      "user_draft_context": {
+        "decision": "uncertain",
+        "source_or_overlay_viewed": false,
+        "comment": "",
+        "recorded_at_utc": "2026-11-18T16:04:14.282Z",
+        "is_validated_human_confirmation": false
+      },
+      "viewed_assets": [
+        {
+          "path": "docs/preview/human_review_ui/team_review_20261118/images/763175862.jpg",
+          "sha256": "eeb3b44a2baf95b863eff51adced9c579860e43b18f30ce98fe6ebf567d1cd84"
+        },
+        {
+          "path": "docs/preview/main_014/details/763175862_wide_3x.jpg",
+          "sha256": "1c28cb1f9fb224ba5bf36b26c320ac391116b08063b21140df780e81171e0de4"
+        }
+      ],
+      "boxes_xyxy_sha256": "c5f066e4bb06dcce60b68dd70f2015949cb1f5e664717b247d0aae45da02511a"
+    },
+    {
+      "photo_id": 763252796,
+      "original_index": 56,
+      "item_key": "bbox:763252796:1",
+      "reviewer_kind": "assistant",
+      "reviewer": "Codex visual adjudication",
+      "source_sha256": "30bc8297a52ef65c262c1f2ce55ffd79c27906847df80994f54e4326286a279b",
+      "actual_viewed": true,
+      "source_or_overlay_viewed": true,
+      "before_boxes": [
+        [
+          0.509765625,
+          0.66748046875,
+          0.5696614583333334,
+          0.7275390625
+        ]
+      ],
+      "before_boxes_sha256": "84b337b0340fd4d8a3583455ec73c78df986134b8a751137db12ac0df972b20f",
+      "proposed_boxes": [
+        [
+          0.509765625,
+          0.66748046875,
+          0.5696614583333334,
+          0.7275390625
+        ]
+      ],
+      "proposed_boxes_sha256": "84b337b0340fd4d8a3583455ec73c78df986134b8a751137db12ac0df972b20f",
+      "verdict": "custom",
+      "final_boxes": [],
+      "final_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reason": "На полном фото и увеличении бурый объект состоит из неровных закрученных светлых и бурых частей, похожих на засохшее соцветие над свежим цветком. Убедительных головы, тела, лапок или парных крыльев не видно; в рабочей разметке удаляю рамку.",
+      "uncertainty_remaining": true,
+      "uncertainty_note": "Сильная размытость не позволяет окончательно исключить замаскированного мотылька; пустой ответ отражает недостаток положительных визуальных признаков.",
+      "user_draft_context": {
+        "decision": "reject",
+        "source_or_overlay_viewed": false,
+        "comment": "",
+        "recorded_at_utc": "2026-11-18T16:04:26.507Z",
+        "is_validated_human_confirmation": false
+      },
+      "viewed_assets": [
+        {
+          "path": "docs/preview/human_review_ui/team_review_20261118/images/763252796.jpg",
+          "sha256": "30bc8297a52ef65c262c1f2ce55ffd79c27906847df80994f54e4326286a279b"
+        },
+        {
+          "path": "docs/preview/main_014/details/763252796_wide_3x.jpg",
+          "sha256": "6b6971954e8f9fc2c8ef6d1319a72ffe62d957592a5bf7b4767936c83377abf0"
+        }
+      ],
+      "boxes_xyxy_sha256": "84b337b0340fd4d8a3583455ec73c78df986134b8a751137db12ac0df972b20f"
+    }
+  ],
+  "audit_performed": true,
+  "independent_human_verification": false
+}

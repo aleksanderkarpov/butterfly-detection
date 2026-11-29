@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+.venv*/
+.env*
+*.sqlite*
+models/cache/
+models/.inference.lock
+models/runs/reproduction*/
+models/runs/**/raw_results.jsonl
+crowd/run/
+exports/

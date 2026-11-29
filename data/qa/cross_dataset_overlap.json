@@ -1,0 +1,23 @@
+{
+  "main__exam": {
+    "photo_id": [],
+    "observation_id": [],
+    "photo_url": [],
+    "sha256": [],
+    "decoded_pixels_sha256": []
+  },
+  "main__supplementary": {
+    "photo_id": [],
+    "observation_id": [],
+    "photo_url": [],
+    "sha256": [],
+    "decoded_pixels_sha256": []
+  },
+  "exam__supplementary": {
+    "photo_id": [],
+    "observation_id": [],
+    "photo_url": [],
+    "sha256": [],
+    "decoded_pixels_sha256": []
+  }
+}

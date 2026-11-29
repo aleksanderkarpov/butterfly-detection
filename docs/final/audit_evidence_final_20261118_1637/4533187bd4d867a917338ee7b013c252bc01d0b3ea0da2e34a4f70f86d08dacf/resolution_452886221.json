@@ -1,0 +1,40 @@
+{
+  "schema_version": 2,
+  "kind": "ambiguity_resolution",
+  "photo_id": 452886221,
+  "item_key": "bbox:452886221:1",
+  "revision": 1,
+  "source_sha256": "255fcc6119925834f8077d83dde20dc5fe392e8eddc9a1671763d1c8e340caca",
+  "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "boxes_xyxy_normalized": [],
+  "recorded_by": "Codex assistant (/root)",
+  "reviewer_kind": "assistant",
+  "recorded_at_utc": "2026-11-18T13:55:27.725008+00:00",
+  "decision": "retain_current_boxes_with_remaining_uncertainty",
+  "confirmed_error_remains": false,
+  "reason": "Сохраняю текущую разметку после повторного визуального разбора и двух независимых человеческих принятий. Подтверждённой ошибки, требующей новой геометрии, не установлено. Остаточная неопределённость: Считать ли повреждённый отделённый фрагмент крыла взрослой особью при отсутствии различимого тела? Фотография остаётся в полном наборе и в метриках; решение не означает доказанную правильность классификации.",
+  "unresolved_question": "Считать ли повреждённый отделённый фрагмент крыла взрослой особью при отсутствии различимого тела?",
+  "uncertainty_type": "class",
+  "final_consensus_event_id": 1399,
+  "history_event_ids": [
+    586,
+    927,
+    1064,
+    1399
+  ],
+  "history_anchor": {
+    "id": 2883,
+    "at": "2026-11-18T13:54:57.911422+00:00",
+    "kind": "assignment_processed"
+  },
+  "raw_assignments_file": {
+    "path": "docs/preview/ambiguity_source_20261118_135527/raw_assignments.jsonl",
+    "sha256": "3705b425ed68d43cff81f7f60ac300998b5d82ad73cb34e1b109151db37cac9e"
+  },
+  "visual_report_files": [
+    {
+      "path": "docs/preview/main_008/review_results.json",
+      "sha256": "dfcb0e339d22a0325d1897f30d6fa485b7d26ccb850e2f7c951ab57d7f7dc83c"
+    }
+  ]
+}

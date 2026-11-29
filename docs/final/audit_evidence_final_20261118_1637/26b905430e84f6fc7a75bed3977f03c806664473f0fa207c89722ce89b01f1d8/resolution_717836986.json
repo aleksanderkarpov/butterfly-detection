@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "kind": "ambiguity_resolution",
+  "photo_id": 717836986,
+  "item_key": "bbox:717836986:1",
+  "revision": 1,
+  "source_sha256": "ed9a90c2e59cc5b7f85b6856fbec59abeab597c80fd9fea3816972eef3c78f30",
+  "boxes_xyxy_sha256": "4093e309b1c9695b075d8080c0b71c12a663ce5b253ae719b7e1ef16d679df46",
+  "boxes_xyxy_normalized": [
+    [
+      0.22646739719517076,
+      0.1801494081348594,
+      0.8161509054829242,
+      0.6437566913942644
+    ]
+  ],
+  "recorded_by": "Codex assistant (/root)",
+  "reviewer_kind": "assistant",
+  "recorded_at_utc": "2026-11-18T13:55:27.725008+00:00",
+  "decision": "retain_current_boxes_with_remaining_uncertainty",
+  "confirmed_error_remains": false,
+  "reason": "Сохраняю текущую разметку после повторного визуального разбора и двух независимых человеческих принятий. Подтверждённой ошибки, требующей новой геометрии, не установлено. Остаточная неопределённость: Принадлежат ли мелкие и обрезанные насекомые вне рамки к взрослым чешуекрылым? Фотография остаётся в полном наборе и в метриках; решение не означает доказанную правильность классификации.",
+  "unresolved_question": "Принадлежат ли мелкие и обрезанные насекомые вне рамки к взрослым чешуекрылым?",
+  "uncertainty_type": "class",
+  "final_consensus_event_id": 2359,
+  "history_event_ids": [
+    606,
+    1372,
+    1993,
+    2359
+  ],
+  "history_anchor": {
+    "id": 2883,
+    "at": "2026-11-18T13:54:57.911422+00:00",
+    "kind": "assignment_processed"
+  },
+  "raw_assignments_file": {
+    "path": "docs/preview/ambiguity_source_20261118_135527/raw_assignments.jsonl",
+    "sha256": "3705b425ed68d43cff81f7f60ac300998b5d82ad73cb34e1b109151db37cac9e"
+  },
+  "visual_report_files": [
+    {
+      "path": "docs/preview/final_reaudit_001/review_results.json",
+      "sha256": "cb623ff1a29bbc8875c35b624cb347f2357aaec69e0dacb19805069b526242b7"
+    }
+  ]
+}

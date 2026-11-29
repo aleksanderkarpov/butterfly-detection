@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "kind": "human_review_receipt",
+  "packet_sha256": "3221aeb18842ae091e3918f74cae14820b01ae9b9876bacfa071a6a03844565d",
+  "response_file_sha256": "4003c42fcaaab28b47ccd7179528acc967f0fbae935cbc393567962422d4c2d0",
+  "reviewer": "тимофей",
+  "received_at_utc": "2026-11-18T14:36:50.344850+00:00",
+  "received_via": "user_uploaded_file",
+  "receipt_reference": "User attached file in this conversation: /Users/timofejizickij/Downloads/hw5_human_review_2026-11-18T14-35-30.731Z.json",
+  "confirmed_by": "Codex assistant (/root)",
+  "actual_human_response_received": true,
+  "independent_from_source_annotators": true
+}

@@ -1,0 +1,10 @@
+{
+  "reviewed_at_date": "2026-11-16",
+  "review_method": "assistant_visual_review_of_full_resolution_images",
+  "photo_ids": [422092310, 422385034],
+  "same_scene_cluster": "blue_butterfly_feeder_01",
+  "decision": "keep_distinct_views_and_disclose_dependence",
+  "reason": "Two photographs show a visually matching blue butterfly, fruit and feeding scene, but substantially different viewpoint, wing pose, framing and object silhouette. They are not identical or pixel duplicates. Treat them as correlated views, not independent evidence of generalization.",
+  "dataset_modified": false,
+  "use_in_analysis": "Report this dependence as a limitation; if estimating uncertainty, group these IDs as one scene cluster. Do not remove a difficult view after observing model scores."
+}

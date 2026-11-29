@@ -1,0 +1,3462 @@
+{
+  "schema_version": 1,
+  "kind": "posthoc_main_only_threshold_diagnostic_not_production_selection",
+  "created_at_utc": "2026-11-19T07:58:29.632941+00:00",
+  "source_sha256": {
+    "crowd/results/annotations.jsonl": "47c459423c80d1677e81aea8bcafeea160cdcd0515054456d766298b6bc14cda",
+    "models/selection.json": "5539dcaf34f98e473ceb685aaf6cd4176e6e1411c0dcd3d9d17323cf3e7cd0dd",
+    "data/main_manifest.csv": "ffb383033c2b16b5d841cc21a90db959a7827c7de8d1aa6902fb95ac232eb8b4",
+    "models/runs/baseline/dino/raw_results.jsonl": "22afed3787cf8227a8e4f5355361da10b827fc0ea6e0cf213e51842bb2775010",
+    "models/runs/baseline/owlv2/raw_results.jsonl": "7106fc1f8df495744b95fb1b65ea4b2900768f5964434511d8c28ea93d462601"
+  },
+  "code_sha256": "9e58d5f9e534a377d49a5b2d7f49e759d3d2367ff771ba2a42354216cd36aad1",
+  "main_photos": 400,
+  "full_gold_retained_including_uncertainty": true,
+  "exam_images_or_predictions_read": false,
+  "gpu_used": false,
+  "baseline_predictions_exactly_reconstructed": true,
+  "production_sources_unchanged": true,
+  "hypothesis": "Higher OWLv2 confidence removes many false positives while retaining much of the baseline 336/351 true-positive recall; DINO is less tolerant of higher confidence.",
+  "scope": "Threshold only; NMS=0.5, all prompts, weights and image processing fixed. Reuses saved pre-NMS selected candidates, so thresholds never fall below the source baseline.",
+  "leaderboard": [
+    {
+      "name": "owlv2_threshold_0.450",
+      "model": "owlv2",
+      "threshold": 0.45,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 292,
+            "fp": 39,
+            "fn": 59,
+            "precision": 0.8821752265861027,
+            "recall": 0.8319088319088319,
+            "f1": 0.8563049853372434,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 32,
+            "empty_images_with_false_positives": 32,
+            "empty_image_false_positive_rate": 0.2882882882882883
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 223,
+            "fp": 108,
+            "fn": 128,
+            "precision": 0.6737160120845922,
+            "recall": 0.6353276353276354,
+            "f1": 0.6539589442815249,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 32,
+            "empty_images_with_false_positives": 32,
+            "empty_image_false_positive_rate": 0.2882882882882883
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 106,
+              "fp": 1,
+              "fn": 22,
+              "precision": 0.9906542056074766,
+              "recall": 0.828125,
+              "f1": 0.902127659574468,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 95,
+              "fp": 12,
+              "fn": 33,
+              "precision": 0.8878504672897196,
+              "recall": 0.7421875,
+              "f1": 0.8085106382978723,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 186,
+              "fp": 7,
+              "fn": 33,
+              "precision": 0.9637305699481865,
+              "recall": 0.8493150684931506,
+              "f1": 0.9029126213592233,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 128,
+              "fp": 65,
+              "fn": 91,
+              "precision": 0.6632124352331606,
+              "recall": 0.5844748858447488,
+              "f1": 0.6213592233009708,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 31,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 31,
+              "empty_images_with_false_positives": 31,
+              "empty_image_false_positive_rate": 0.2818181818181818
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 31,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 31,
+              "empty_images_with_false_positives": 31,
+              "empty_image_false_positive_rate": 0.2818181818181818
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "owlv2_threshold_0.400",
+      "model": "owlv2",
+      "threshold": 0.4,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 303,
+            "fp": 55,
+            "fn": 48,
+            "precision": 0.8463687150837989,
+            "recall": 0.8632478632478633,
+            "f1": 0.8547249647390691,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 40,
+            "empty_images_with_false_positives": 39,
+            "empty_image_false_positive_rate": 0.35135135135135137
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 228,
+            "fp": 130,
+            "fn": 123,
+            "precision": 0.6368715083798883,
+            "recall": 0.6495726495726496,
+            "f1": 0.6431593794076164,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 40,
+            "empty_images_with_false_positives": 39,
+            "empty_image_false_positive_rate": 0.35135135135135137
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 110,
+              "fp": 3,
+              "fn": 18,
+              "precision": 0.9734513274336283,
+              "recall": 0.859375,
+              "f1": 0.9128630705394191,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 99,
+              "fp": 14,
+              "fn": 29,
+              "precision": 0.8761061946902655,
+              "recall": 0.7734375,
+              "f1": 0.8215767634854771,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 193,
+              "fp": 12,
+              "fn": 26,
+              "precision": 0.9414634146341463,
+              "recall": 0.8812785388127854,
+              "f1": 0.910377358490566,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 129,
+              "fp": 76,
+              "fn": 90,
+              "precision": 0.6292682926829268,
+              "recall": 0.589041095890411,
+              "f1": 0.6084905660377359,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 40,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 39,
+              "empty_images_with_false_positives": 38,
+              "empty_image_false_positive_rate": 0.34545454545454546
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 40,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 39,
+              "empty_images_with_false_positives": 38,
+              "empty_image_false_positive_rate": 0.34545454545454546
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "owlv2_threshold_0.500",
+      "model": "owlv2",
+      "threshold": 0.5,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 284,
+            "fp": 31,
+            "fn": 67,
+            "precision": 0.9015873015873016,
+            "recall": 0.8091168091168092,
+            "f1": 0.8528528528528528,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 25,
+            "empty_images_with_false_positives": 25,
+            "empty_image_false_positive_rate": 0.22522522522522523
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 219,
+            "fp": 96,
+            "fn": 132,
+            "precision": 0.6952380952380952,
+            "recall": 0.6239316239316239,
+            "f1": 0.6576576576576577,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 25,
+            "empty_images_with_false_positives": 25,
+            "empty_image_false_positive_rate": 0.22522522522522523
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 103,
+              "fp": 1,
+              "fn": 25,
+              "precision": 0.9903846153846154,
+              "recall": 0.8046875,
+              "f1": 0.8879310344827587,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 93,
+              "fp": 11,
+              "fn": 35,
+              "precision": 0.8942307692307693,
+              "recall": 0.7265625,
+              "f1": 0.8017241379310345,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 181,
+              "fp": 6,
+              "fn": 38,
+              "precision": 0.9679144385026738,
+              "recall": 0.8264840182648402,
+              "f1": 0.8916256157635468,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 126,
+              "fp": 61,
+              "fn": 93,
+              "precision": 0.6737967914438503,
+              "recall": 0.5753424657534246,
+              "f1": 0.6206896551724138,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 24,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 24,
+              "empty_images_with_false_positives": 24,
+              "empty_image_false_positive_rate": 0.21818181818181817
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 24,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 24,
+              "empty_images_with_false_positives": 24,
+              "empty_image_false_positive_rate": 0.21818181818181817
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "owlv2_threshold_0.350",
+      "model": "owlv2",
+      "threshold": 0.35,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 310,
+            "fp": 75,
+            "fn": 41,
+            "precision": 0.8051948051948052,
+            "recall": 0.8831908831908832,
+            "f1": 0.842391304347826,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 49,
+            "empty_images_with_false_positives": 47,
+            "empty_image_false_positive_rate": 0.42342342342342343
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 233,
+            "fp": 152,
+            "fn": 118,
+            "precision": 0.6051948051948052,
+            "recall": 0.6638176638176638,
+            "f1": 0.6331521739130435,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 49,
+            "empty_images_with_false_positives": 47,
+            "empty_image_false_positive_rate": 0.42342342342342343
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 115,
+              "fp": 6,
+              "fn": 13,
+              "precision": 0.9504132231404959,
+              "recall": 0.8984375,
+              "f1": 0.9236947791164659,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 103,
+              "fp": 18,
+              "fn": 25,
+              "precision": 0.8512396694214877,
+              "recall": 0.8046875,
+              "f1": 0.8273092369477911,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 195,
+              "fp": 19,
+              "fn": 24,
+              "precision": 0.9112149532710281,
+              "recall": 0.8904109589041096,
+              "f1": 0.9006928406466512,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 130,
+              "fp": 84,
+              "fn": 89,
+              "precision": 0.6074766355140186,
+              "recall": 0.593607305936073,
+              "f1": 0.6004618937644342,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 50,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 48,
+              "empty_images_with_false_positives": 46,
+              "empty_image_false_positive_rate": 0.41818181818181815
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 50,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 48,
+              "empty_images_with_false_positives": 46,
+              "empty_image_false_positive_rate": 0.41818181818181815
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "owlv2_threshold_0.550",
+      "model": "owlv2",
+      "threshold": 0.55,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 271,
+            "fp": 27,
+            "fn": 80,
+            "precision": 0.9093959731543624,
+            "recall": 0.7720797720797721,
+            "f1": 0.8351309707241911,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 23,
+            "empty_images_with_false_positives": 23,
+            "empty_image_false_positive_rate": 0.2072072072072072
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 213,
+            "fp": 85,
+            "fn": 138,
+            "precision": 0.714765100671141,
+            "recall": 0.6068376068376068,
+            "f1": 0.6563944530046225,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 23,
+            "empty_images_with_false_positives": 23,
+            "empty_image_false_positive_rate": 0.2072072072072072
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 97,
+              "fp": 1,
+              "fn": 31,
+              "precision": 0.9897959183673469,
+              "recall": 0.7578125,
+              "f1": 0.8584070796460177,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 89,
+              "fp": 9,
+              "fn": 39,
+              "precision": 0.9081632653061225,
+              "recall": 0.6953125,
+              "f1": 0.7876106194690266,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 174,
+              "fp": 4,
+              "fn": 45,
+              "precision": 0.9775280898876404,
+              "recall": 0.7945205479452054,
+              "f1": 0.8765743073047859,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 124,
+              "fp": 54,
+              "fn": 95,
+              "precision": 0.6966292134831461,
+              "recall": 0.5662100456621004,
+              "f1": 0.6246851385390428,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 22,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 22,
+              "empty_images_with_false_positives": 22,
+              "empty_image_false_positive_rate": 0.2
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 22,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 22,
+              "empty_images_with_false_positives": 22,
+              "empty_image_false_positive_rate": 0.2
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "owlv2_threshold_0.300",
+      "model": "owlv2",
+      "threshold": 0.3,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 316,
+            "fp": 99,
+            "fn": 35,
+            "precision": 0.7614457831325301,
+            "recall": 0.9002849002849003,
+            "f1": 0.825065274151436,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 58,
+            "empty_images_with_false_positives": 54,
+            "empty_image_false_positive_rate": 0.4864864864864865
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 237,
+            "fp": 178,
+            "fn": 114,
+            "precision": 0.5710843373493976,
+            "recall": 0.6752136752136753,
+            "f1": 0.618798955613577,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 58,
+            "empty_images_with_false_positives": 54,
+            "empty_image_false_positive_rate": 0.4864864864864865
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 117,
+              "fp": 10,
+              "fn": 11,
+              "precision": 0.9212598425196851,
+              "recall": 0.9140625,
+              "f1": 0.9176470588235294,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 106,
+              "fp": 21,
+              "fn": 22,
+              "precision": 0.8346456692913385,
+              "recall": 0.828125,
+              "f1": 0.8313725490196079,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 199,
+              "fp": 29,
+              "fn": 20,
+              "precision": 0.8728070175438597,
+              "recall": 0.908675799086758,
+              "f1": 0.8903803131991052,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 131,
+              "fp": 97,
+              "fn": 88,
+              "precision": 0.5745614035087719,
+              "recall": 0.5981735159817352,
+              "f1": 0.5861297539149888,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 60,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 57,
+              "empty_images_with_false_positives": 53,
+              "empty_image_false_positive_rate": 0.4818181818181818
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 60,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 57,
+              "empty_images_with_false_positives": 53,
+              "empty_image_false_positive_rate": 0.4818181818181818
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "owlv2_threshold_0.600",
+      "model": "owlv2",
+      "threshold": 0.6,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 254,
+            "fp": 19,
+            "fn": 97,
+            "precision": 0.9304029304029304,
+            "recall": 0.7236467236467237,
+            "f1": 0.8141025641025641,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 15,
+            "empty_images_with_false_positives": 15,
+            "empty_image_false_positive_rate": 0.13513513513513514
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 204,
+            "fp": 69,
+            "fn": 147,
+            "precision": 0.7472527472527473,
+            "recall": 0.5811965811965812,
+            "f1": 0.6538461538461539,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 15,
+            "empty_images_with_false_positives": 15,
+            "empty_image_false_positive_rate": 0.13513513513513514
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 89,
+              "fp": 1,
+              "fn": 39,
+              "precision": 0.9888888888888889,
+              "recall": 0.6953125,
+              "f1": 0.8165137614678899,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 83,
+              "fp": 7,
+              "fn": 45,
+              "precision": 0.9222222222222223,
+              "recall": 0.6484375,
+              "f1": 0.7614678899082569,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 165,
+              "fp": 3,
+              "fn": 54,
+              "precision": 0.9821428571428571,
+              "recall": 0.7534246575342466,
+              "f1": 0.8527131782945736,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": 0.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 121,
+              "fp": 47,
+              "fn": 98,
+              "precision": 0.7202380952380952,
+              "recall": 0.5525114155251142,
+              "f1": 0.6253229974160207,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": 0.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 15,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 15,
+              "empty_images_with_false_positives": 15,
+              "empty_image_false_positive_rate": 0.13636363636363635
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 15,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 15,
+              "empty_images_with_false_positives": 15,
+              "empty_image_false_positive_rate": 0.13636363636363635
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "owlv2_threshold_0.250",
+      "model": "owlv2",
+      "threshold": 0.25,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 319,
+            "fp": 120,
+            "fn": 32,
+            "precision": 0.7266514806378133,
+            "recall": 0.9088319088319088,
+            "f1": 0.8075949367088607,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 70,
+            "empty_images_with_false_positives": 63,
+            "empty_image_false_positive_rate": 0.5675675675675675
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 240,
+            "fp": 199,
+            "fn": 111,
+            "precision": 0.5466970387243736,
+            "recall": 0.6837606837606838,
+            "f1": 0.6075949367088608,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 70,
+            "empty_images_with_false_positives": 63,
+            "empty_image_false_positive_rate": 0.5675675675675675
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 119,
+              "fp": 12,
+              "fn": 9,
+              "precision": 0.9083969465648855,
+              "recall": 0.9296875,
+              "f1": 0.918918918918919,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 108,
+              "fp": 23,
+              "fn": 20,
+              "precision": 0.8244274809160306,
+              "recall": 0.84375,
+              "f1": 0.833976833976834,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 200,
+              "fp": 36,
+              "fn": 19,
+              "precision": 0.847457627118644,
+              "recall": 0.91324200913242,
+              "f1": 0.8791208791208791,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 132,
+              "fp": 104,
+              "fn": 87,
+              "precision": 0.559322033898305,
+              "recall": 0.6027397260273972,
+              "f1": 0.5802197802197803,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 72,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 69,
+              "empty_images_with_false_positives": 62,
+              "empty_image_false_positive_rate": 0.5636363636363636
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 72,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 69,
+              "empty_images_with_false_positives": 62,
+              "empty_image_false_positive_rate": 0.5636363636363636
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "owlv2_threshold_0.200",
+      "model": "owlv2",
+      "threshold": 0.2,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 326,
+            "fp": 151,
+            "fn": 25,
+            "precision": 0.6834381551362684,
+            "recall": 0.9287749287749287,
+            "f1": 0.7874396135265701,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 81,
+            "empty_images_with_false_positives": 67,
+            "empty_image_false_positive_rate": 0.6036036036036037
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 245,
+            "fp": 232,
+            "fn": 106,
+            "precision": 0.5136268343815513,
+            "recall": 0.698005698005698,
+            "f1": 0.5917874396135265,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 81,
+            "empty_images_with_false_positives": 67,
+            "empty_image_false_positive_rate": 0.6036036036036037
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 121,
+              "fp": 17,
+              "fn": 7,
+              "precision": 0.8768115942028986,
+              "recall": 0.9453125,
+              "f1": 0.9097744360902256,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 110,
+              "fp": 28,
+              "fn": 18,
+              "precision": 0.7971014492753623,
+              "recall": 0.859375,
+              "f1": 0.8270676691729323,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 205,
+              "fp": 50,
+              "fn": 14,
+              "precision": 0.803921568627451,
+              "recall": 0.9360730593607306,
+              "f1": 0.8649789029535865,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 135,
+              "fp": 120,
+              "fn": 84,
+              "precision": 0.5294117647058824,
+              "recall": 0.6164383561643836,
+              "f1": 0.569620253164557,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 84,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 80,
+              "empty_images_with_false_positives": 66,
+              "empty_image_false_positive_rate": 0.6
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 84,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 80,
+              "empty_images_with_false_positives": 66,
+              "empty_image_false_positive_rate": 0.6
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "owlv2_threshold_0.150",
+      "model": "owlv2",
+      "threshold": 0.15,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 330,
+            "fp": 204,
+            "fn": 21,
+            "precision": 0.6179775280898876,
+            "recall": 0.9401709401709402,
+            "f1": 0.7457627118644068,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 95,
+            "empty_images_with_false_positives": 71,
+            "empty_image_false_positive_rate": 0.6396396396396397
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 246,
+            "fp": 288,
+            "fn": 105,
+            "precision": 0.4606741573033708,
+            "recall": 0.7008547008547008,
+            "f1": 0.5559322033898305,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 95,
+            "empty_images_with_false_positives": 71,
+            "empty_image_false_positive_rate": 0.6396396396396397
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 122,
+              "fp": 27,
+              "fn": 6,
+              "precision": 0.8187919463087249,
+              "recall": 0.953125,
+              "f1": 0.8808664259927798,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 110,
+              "fp": 39,
+              "fn": 18,
+              "precision": 0.738255033557047,
+              "recall": 0.859375,
+              "f1": 0.7942238267148014,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 208,
+              "fp": 79,
+              "fn": 11,
+              "precision": 0.7247386759581882,
+              "recall": 0.9497716894977168,
+              "f1": 0.8221343873517787,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 136,
+              "fp": 151,
+              "fn": 83,
+              "precision": 0.4738675958188153,
+              "recall": 0.6210045662100456,
+              "f1": 0.5375494071146245,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 98,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 94,
+              "empty_images_with_false_positives": 70,
+              "empty_image_false_positive_rate": 0.6363636363636364
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 98,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 94,
+              "empty_images_with_false_positives": 70,
+              "empty_image_false_positive_rate": 0.6363636363636364
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "dino_threshold_0.300",
+      "model": "dino",
+      "threshold": 0.3,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 281,
+            "fp": 139,
+            "fn": 70,
+            "precision": 0.669047619047619,
+            "recall": 0.8005698005698005,
+            "f1": 0.728923476005188,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 114,
+            "empty_images_with_false_positives": 100,
+            "empty_image_false_positive_rate": 0.9009009009009009
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 254,
+            "fp": 166,
+            "fn": 97,
+            "precision": 0.6047619047619047,
+            "recall": 0.7236467236467237,
+            "f1": 0.6588845654993515,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 114,
+            "empty_images_with_false_positives": 100,
+            "empty_image_false_positive_rate": 0.9009009009009009
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 113,
+              "fp": 7,
+              "fn": 15,
+              "precision": 0.9416666666666667,
+              "recall": 0.8828125,
+              "f1": 0.9112903225806451,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 110,
+              "fp": 10,
+              "fn": 18,
+              "precision": 0.9166666666666666,
+              "recall": 0.859375,
+              "f1": 0.8870967741935484,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 168,
+              "fp": 16,
+              "fn": 51,
+              "precision": 0.9130434782608695,
+              "recall": 0.7671232876712328,
+              "f1": 0.8337468982630273,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 144,
+              "fp": 40,
+              "fn": 75,
+              "precision": 0.782608695652174,
+              "recall": 0.6575342465753424,
+              "f1": 0.7146401985111662,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 116,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 113,
+              "empty_images_with_false_positives": 99,
+              "empty_image_false_positive_rate": 0.9
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 116,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 113,
+              "empty_images_with_false_positives": 99,
+              "empty_image_false_positive_rate": 0.9
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "dino_threshold_0.325",
+      "model": "dino",
+      "threshold": 0.325,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 263,
+            "fp": 115,
+            "fn": 88,
+            "precision": 0.6957671957671958,
+            "recall": 0.7492877492877493,
+            "f1": 0.7215363511659808,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 99,
+            "empty_images_with_false_positives": 93,
+            "empty_image_false_positive_rate": 0.8378378378378378
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 239,
+            "fp": 139,
+            "fn": 112,
+            "precision": 0.6322751322751323,
+            "recall": 0.6809116809116809,
+            "f1": 0.6556927297668038,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 99,
+            "empty_images_with_false_positives": 93,
+            "empty_image_false_positive_rate": 0.8378378378378378
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 108,
+              "fp": 4,
+              "fn": 20,
+              "precision": 0.9642857142857143,
+              "recall": 0.84375,
+              "f1": 0.9,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 106,
+              "fp": 6,
+              "fn": 22,
+              "precision": 0.9464285714285714,
+              "recall": 0.828125,
+              "f1": 0.8833333333333333,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 155,
+              "fp": 10,
+              "fn": 64,
+              "precision": 0.9393939393939394,
+              "recall": 0.7077625570776256,
+              "f1": 0.8072916666666666,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 133,
+              "fp": 32,
+              "fn": 86,
+              "precision": 0.806060606060606,
+              "recall": 0.6073059360730594,
+              "f1": 0.6927083333333334,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 101,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 98,
+              "empty_images_with_false_positives": 92,
+              "empty_image_false_positive_rate": 0.8363636363636363
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 101,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 98,
+              "empty_images_with_false_positives": 92,
+              "empty_image_false_positive_rate": 0.8363636363636363
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "dino_threshold_0.275",
+      "model": "dino",
+      "threshold": 0.275,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 288,
+            "fp": 172,
+            "fn": 63,
+            "precision": 0.6260869565217392,
+            "recall": 0.8205128205128205,
+            "f1": 0.7102342786683107,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 132,
+            "empty_images_with_false_positives": 104,
+            "empty_image_false_positive_rate": 0.9369369369369369
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 258,
+            "fp": 202,
+            "fn": 93,
+            "precision": 0.5608695652173913,
+            "recall": 0.7350427350427351,
+            "f1": 0.6362515413070283,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 132,
+            "empty_images_with_false_positives": 104,
+            "empty_image_false_positive_rate": 0.9369369369369369
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 116,
+              "fp": 12,
+              "fn": 12,
+              "precision": 0.90625,
+              "recall": 0.90625,
+              "f1": 0.90625,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 112,
+              "fp": 16,
+              "fn": 16,
+              "precision": 0.875,
+              "recall": 0.875,
+              "f1": 0.875,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 171,
+              "fp": 26,
+              "fn": 48,
+              "precision": 0.868020304568528,
+              "recall": 0.7808219178082192,
+              "f1": 0.8221153846153846,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 145,
+              "fp": 52,
+              "fn": 74,
+              "precision": 0.7360406091370558,
+              "recall": 0.6621004566210046,
+              "f1": 0.6971153846153846,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 1,
+              "fp": 134,
+              "fn": 3,
+              "precision": 0.007407407407407408,
+              "recall": 0.25,
+              "f1": 0.014388489208633094,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 131,
+              "empty_images_with_false_positives": 103,
+              "empty_image_false_positive_rate": 0.9363636363636364
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 1,
+              "fp": 134,
+              "fn": 3,
+              "precision": 0.007407407407407408,
+              "recall": 0.25,
+              "f1": 0.014388489208633094,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 131,
+              "empty_images_with_false_positives": 103,
+              "empty_image_false_positive_rate": 0.9363636363636364
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "dino_threshold_0.350",
+      "model": "dino",
+      "threshold": 0.35,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 236,
+            "fp": 96,
+            "fn": 115,
+            "precision": 0.7108433734939759,
+            "recall": 0.6723646723646723,
+            "f1": 0.6910688140556369,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 87,
+            "empty_images_with_false_positives": 83,
+            "empty_image_false_positive_rate": 0.7477477477477478
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 214,
+            "fp": 118,
+            "fn": 137,
+            "precision": 0.6445783132530121,
+            "recall": 0.6096866096866097,
+            "f1": 0.6266471449487555,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 87,
+            "empty_images_with_false_positives": 83,
+            "empty_image_false_positive_rate": 0.7477477477477478
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 98,
+              "fp": 1,
+              "fn": 30,
+              "precision": 0.98989898989899,
+              "recall": 0.765625,
+              "f1": 0.8634361233480177,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 96,
+              "fp": 3,
+              "fn": 32,
+              "precision": 0.9696969696969697,
+              "recall": 0.75,
+              "f1": 0.8458149779735683,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 138,
+              "fp": 7,
+              "fn": 81,
+              "precision": 0.9517241379310345,
+              "recall": 0.6301369863013698,
+              "f1": 0.7582417582417582,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 118,
+              "fp": 27,
+              "fn": 101,
+              "precision": 0.8137931034482758,
+              "recall": 0.5388127853881278,
+              "f1": 0.6483516483516484,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 88,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 86,
+              "empty_images_with_false_positives": 82,
+              "empty_image_false_positive_rate": 0.7454545454545455
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 88,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 86,
+              "empty_images_with_false_positives": 82,
+              "empty_image_false_positive_rate": 0.7454545454545455
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "dino_threshold_0.250",
+      "model": "dino",
+      "threshold": 0.25,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 291,
+            "fp": 217,
+            "fn": 60,
+            "precision": 0.5728346456692913,
+            "recall": 0.8290598290598291,
+            "f1": 0.6775320139697323,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 150,
+            "empty_images_with_false_positives": 107,
+            "empty_image_false_positive_rate": 0.963963963963964
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 261,
+            "fp": 247,
+            "fn": 90,
+            "precision": 0.5137795275590551,
+            "recall": 0.7435897435897436,
+            "f1": 0.6076833527357393,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 150,
+            "empty_images_with_false_positives": 107,
+            "empty_image_false_positive_rate": 0.963963963963964
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 116,
+              "fp": 23,
+              "fn": 12,
+              "precision": 0.8345323741007195,
+              "recall": 0.90625,
+              "f1": 0.8689138576779026,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 112,
+              "fp": 27,
+              "fn": 16,
+              "precision": 0.8057553956834532,
+              "recall": 0.875,
+              "f1": 0.8389513108614233,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 174,
+              "fp": 42,
+              "fn": 45,
+              "precision": 0.8055555555555556,
+              "recall": 0.7945205479452054,
+              "f1": 0.8,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 148,
+              "fp": 68,
+              "fn": 71,
+              "precision": 0.6851851851851852,
+              "recall": 0.6757990867579908,
+              "f1": 0.6804597701149425,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 1,
+              "fp": 152,
+              "fn": 3,
+              "precision": 0.006535947712418301,
+              "recall": 0.25,
+              "f1": 0.012738853503184714,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 149,
+              "empty_images_with_false_positives": 106,
+              "empty_image_false_positive_rate": 0.9636363636363636
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 1,
+              "fp": 152,
+              "fn": 3,
+              "precision": 0.006535947712418301,
+              "recall": 0.25,
+              "f1": 0.012738853503184714,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 149,
+              "empty_images_with_false_positives": 106,
+              "empty_image_false_positive_rate": 0.9636363636363636
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "owlv2_threshold_0.100",
+      "model": "owlv2",
+      "threshold": 0.1,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 336,
+            "fp": 327,
+            "fn": 15,
+            "precision": 0.5067873303167421,
+            "recall": 0.9572649572649573,
+            "f1": 0.6627218934911243,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 118,
+            "empty_images_with_false_positives": 76,
+            "empty_image_false_positive_rate": 0.6846846846846847
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 250,
+            "fp": 413,
+            "fn": 101,
+            "precision": 0.3770739064856712,
+            "recall": 0.7122507122507122,
+            "f1": 0.4930966469428008,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 118,
+            "empty_images_with_false_positives": 76,
+            "empty_image_false_positive_rate": 0.6846846846846847
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 124,
+              "fp": 45,
+              "fn": 4,
+              "precision": 0.7337278106508875,
+              "recall": 0.96875,
+              "f1": 0.835016835016835,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 112,
+              "fp": 57,
+              "fn": 16,
+              "precision": 0.6627218934911243,
+              "recall": 0.875,
+              "f1": 0.7542087542087542,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 210,
+              "fp": 158,
+              "fn": 9,
+              "precision": 0.5706521739130435,
+              "recall": 0.958904109589041,
+              "f1": 0.7155025553662692,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 137,
+              "fp": 231,
+              "fn": 82,
+              "precision": 0.37228260869565216,
+              "recall": 0.6255707762557078,
+              "f1": 0.46678023850085176,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 2,
+              "fp": 124,
+              "fn": 2,
+              "precision": 0.015873015873015872,
+              "recall": 0.5,
+              "f1": 0.03076923076923077,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 117,
+              "empty_images_with_false_positives": 75,
+              "empty_image_false_positive_rate": 0.6818181818181818
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 1,
+              "fp": 125,
+              "fn": 3,
+              "precision": 0.007936507936507936,
+              "recall": 0.25,
+              "f1": 0.015384615384615385,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 117,
+              "empty_images_with_false_positives": 75,
+              "empty_image_false_positive_rate": 0.6818181818181818
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "dino_threshold_0.375",
+      "model": "dino",
+      "threshold": 0.375,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 187,
+            "fp": 66,
+            "fn": 164,
+            "precision": 0.7391304347826086,
+            "recall": 0.5327635327635327,
+            "f1": 0.6192052980132451,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 63,
+            "empty_images_with_false_positives": 61,
+            "empty_image_false_positive_rate": 0.5495495495495496
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 167,
+            "fp": 86,
+            "fn": 184,
+            "precision": 0.6600790513833992,
+            "recall": 0.4757834757834758,
+            "f1": 0.5529801324503312,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 63,
+            "empty_images_with_false_positives": 61,
+            "empty_image_false_positive_rate": 0.5495495495495496
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 73,
+              "fp": 0,
+              "fn": 55,
+              "precision": 1.0,
+              "recall": 0.5703125,
+              "f1": 0.7263681592039801,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 71,
+              "fp": 2,
+              "fn": 57,
+              "precision": 0.9726027397260274,
+              "recall": 0.5546875,
+              "f1": 0.7064676616915423,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 114,
+              "fp": 4,
+              "fn": 105,
+              "precision": 0.9661016949152542,
+              "recall": 0.5205479452054794,
+              "f1": 0.6765578635014837,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 96,
+              "fp": 22,
+              "fn": 123,
+              "precision": 0.8135593220338984,
+              "recall": 0.4383561643835616,
+              "f1": 0.56973293768546,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 62,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 62,
+              "empty_images_with_false_positives": 60,
+              "empty_image_false_positive_rate": 0.5454545454545454
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 62,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 62,
+              "empty_images_with_false_positives": 60,
+              "empty_image_false_positive_rate": 0.5454545454545454
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "dino_threshold_0.400",
+      "model": "dino",
+      "threshold": 0.4,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 126,
+            "fp": 48,
+            "fn": 225,
+            "precision": 0.7241379310344828,
+            "recall": 0.358974358974359,
+            "f1": 0.48,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 45,
+            "empty_images_with_false_positives": 43,
+            "empty_image_false_positive_rate": 0.38738738738738737
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 111,
+            "fp": 63,
+            "fn": 240,
+            "precision": 0.6379310344827587,
+            "recall": 0.3162393162393162,
+            "f1": 0.4228571428571429,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 45,
+            "empty_images_with_false_positives": 43,
+            "empty_image_false_positive_rate": 0.38738738738738737
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 47,
+              "fp": 0,
+              "fn": 81,
+              "precision": 1.0,
+              "recall": 0.3671875,
+              "f1": 0.5371428571428571,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 45,
+              "fp": 2,
+              "fn": 83,
+              "precision": 0.9574468085106383,
+              "recall": 0.3515625,
+              "f1": 0.5142857142857142,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 79,
+              "fp": 4,
+              "fn": 140,
+              "precision": 0.9518072289156626,
+              "recall": 0.3607305936073059,
+              "f1": 0.5231788079470199,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 66,
+              "fp": 17,
+              "fn": 153,
+              "precision": 0.7951807228915663,
+              "recall": 0.3013698630136986,
+              "f1": 0.4370860927152318,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 44,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 44,
+              "empty_images_with_false_positives": 42,
+              "empty_image_false_positive_rate": 0.38181818181818183
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 44,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 44,
+              "empty_images_with_false_positives": 42,
+              "empty_image_false_positive_rate": 0.38181818181818183
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "dino_threshold_0.450",
+      "model": "dino",
+      "threshold": 0.45,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 57,
+            "fp": 11,
+            "fn": 294,
+            "precision": 0.8382352941176471,
+            "recall": 0.1623931623931624,
+            "f1": 0.2720763723150358,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 10,
+            "empty_images_with_false_positives": 9,
+            "empty_image_false_positive_rate": 0.08108108108108109
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 50,
+            "fp": 18,
+            "fn": 301,
+            "precision": 0.7352941176470589,
+            "recall": 0.14245014245014245,
+            "f1": 0.2386634844868735,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 10,
+            "empty_images_with_false_positives": 9,
+            "empty_image_false_positive_rate": 0.08108108108108109
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 24,
+              "fp": 0,
+              "fn": 104,
+              "precision": 1.0,
+              "recall": 0.1875,
+              "f1": 0.3157894736842105,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 23,
+              "fp": 1,
+              "fn": 105,
+              "precision": 0.9583333333333334,
+              "recall": 0.1796875,
+              "f1": 0.3026315789473684,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 33,
+              "fp": 2,
+              "fn": 186,
+              "precision": 0.9428571428571428,
+              "recall": 0.1506849315068493,
+              "f1": 0.25984251968503935,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 27,
+              "fp": 8,
+              "fn": 192,
+              "precision": 0.7714285714285715,
+              "recall": 0.1232876712328767,
+              "f1": 0.2125984251968504,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 9,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 9,
+              "empty_images_with_false_positives": 8,
+              "empty_image_false_positive_rate": 0.07272727272727272
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 9,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 9,
+              "empty_images_with_false_positives": 8,
+              "empty_image_false_positive_rate": 0.07272727272727272
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "dino_threshold_0.500",
+      "model": "dino",
+      "threshold": 0.5,
+      "nms_threshold": 0.5,
+      "metrics": {
+        "overall": {
+          "0.5": {
+            "iou_threshold": 0.5,
+            "photos": 400,
+            "tp": 21,
+            "fp": 2,
+            "fn": 330,
+            "precision": 0.9130434782608695,
+            "recall": 0.05982905982905983,
+            "f1": 0.11229946524064172,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 1,
+            "empty_images_with_false_positives": 1,
+            "empty_image_false_positive_rate": 0.009009009009009009
+          },
+          "0.75": {
+            "iou_threshold": 0.75,
+            "photos": 400,
+            "tp": 20,
+            "fp": 3,
+            "fn": 331,
+            "precision": 0.8695652173913043,
+            "recall": 0.05698005698005698,
+            "f1": 0.10695187165775401,
+            "errors": 0,
+            "empty_images": 111,
+            "false_positives_on_empty": 1,
+            "empty_images_with_false_positives": 1,
+            "empty_image_false_positive_rate": 0.009009009009009009
+          }
+        },
+        "matching": "maximum-cardinality bipartite matching independently per image",
+        "zero_division": 0.0,
+        "failures": "Failed images count as empty predictions and retain their false negatives",
+        "groups": {
+          "Lepidoptera_other": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 115,
+              "tp": 8,
+              "fp": 0,
+              "fn": 120,
+              "precision": 1.0,
+              "recall": 0.0625,
+              "f1": 0.11764705882352941,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 115,
+              "tp": 8,
+              "fp": 0,
+              "fn": 120,
+              "precision": 1.0,
+              "recall": 0.0625,
+              "f1": 0.11764705882352941,
+              "errors": 0,
+              "empty_images": 0,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": null
+            }
+          },
+          "Papilionoidea": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 171,
+              "tp": 13,
+              "fp": 2,
+              "fn": 206,
+              "precision": 0.8666666666666667,
+              "recall": 0.0593607305936073,
+              "f1": 0.1111111111111111,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 171,
+              "tp": 12,
+              "fp": 3,
+              "fn": 207,
+              "precision": 0.8,
+              "recall": 0.0547945205479452,
+              "f1": 0.10256410256410256,
+              "errors": 0,
+              "empty_images": 1,
+              "false_positives_on_empty": 1,
+              "empty_images_with_false_positives": 1,
+              "empty_image_false_positive_rate": 1.0
+            }
+          },
+          "non_Lepidoptera": {
+            "0.5": {
+              "iou_threshold": 0.5,
+              "photos": 114,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": 0.0
+            },
+            "0.75": {
+              "iou_threshold": 0.75,
+              "photos": 114,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "errors": 0,
+              "empty_images": 110,
+              "false_positives_on_empty": 0,
+              "empty_images_with_false_positives": 0,
+              "empty_image_false_positive_rate": 0.0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "cross_validation": {
+    "kind": "five-fold internal stratified threshold selection",
+    "seed": 20261119,
+    "fold_photo_ids": [
+      [
+        701222772,
+        745289992,
+        733970161,
+        692190758,
+        472312542,
+        730987289,
+        729511131,
+        717180647,
+        715627134,
+        708076937,
+        709798596,
+        722057196,
+        714920358,
+        665647577,
+        742631490,
+        742423476,
+        738426737,
+        684139005,
+        749098417,
+        713153834,
+        416851406,
+        721987647,
+        710264383,
+        421963973,
+        717292688,
+        635088765,
+        500434687,
+        549346597,
+        673218044,
+        29843110,
+        708894249,
+        706276773,
+        431014562,
+        170124260,
+        452886221,
+        703512128,
+        745420213,
+        748140800,
+        693240017,
+        698152853,
+        760169499,
+        757256539,
+        760546858,
+        691359392,
+        753226472,
+        750953020,
+        704486620,
+        754907743,
+        757892994,
+        760883817,
+        751596760,
+        748854172,
+        670748865,
+        760883696,
+        674662533,
+        748962365,
+        762333071,
+        755752967,
+        760054010,
+        762456844,
+        757178232,
+        757257127,
+        763259498,
+        763369874,
+        761180312,
+        759636233,
+        760115735,
+        763046315,
+        761784154,
+        762636682,
+        751005602,
+        763042340,
+        760381149,
+        760627754,
+        760123365,
+        761317999,
+        763469565,
+        760000082,
+        762595961,
+        762890085,
+        763175862
+      ],
+      [
+        746226727,
+        726801339,
+        714586769,
+        710419401,
+        749984059,
+        686360426,
+        699064853,
+        541855291,
+        744307828,
+        697481445,
+        720136738,
+        737707497,
+        744681605,
+        666768684,
+        542650885,
+        704131091,
+        705011854,
+        747981938,
+        731986989,
+        500638228,
+        544638411,
+        726602390,
+        761287454,
+        82787813,
+        709589777,
+        740969798,
+        704461154,
+        748571694,
+        433046281,
+        756490910,
+        712704241,
+        690838025,
+        716563801,
+        696505553,
+        754900916,
+        757483064,
+        716608572,
+        752666989,
+        748791820,
+        757484408,
+        760884141,
+        697757788,
+        701391854,
+        759412781,
+        746804923,
+        698121088,
+        692566512,
+        728348251,
+        750296812,
+        755320090,
+        746843028,
+        730441641,
+        757136907,
+        751173149,
+        607422457,
+        757136888,
+        751064430,
+        763572747,
+        752657715,
+        761096223,
+        754969354,
+        749290917,
+        760564191,
+        756172998,
+        761325171,
+        762327783,
+        760041552,
+        753639043,
+        763508496,
+        750943298,
+        763560124,
+        760693773,
+        762649767,
+        756103864,
+        763488541,
+        759374600,
+        762068444,
+        760352583,
+        762195567,
+        750684805
+      ],
+      [
+        724054290,
+        695191581,
+        529652691,
+        738586287,
+        723999958,
+        708913066,
+        538164797,
+        505119252,
+        422092310,
+        738309084,
+        71442224,
+        553175571,
+        692725537,
+        651002380,
+        723650894,
+        752807218,
+        444166487,
+        716845910,
+        728139887,
+        751022291,
+        746831029,
+        703557163,
+        740558932,
+        689185308,
+        751752044,
+        750142614,
+        696315724,
+        29033462,
+        734071117,
+        759057617,
+        739307353,
+        422385034,
+        728999135,
+        753933220,
+        689775907,
+        735908013,
+        745838017,
+        737901709,
+        761015673,
+        761478605,
+        748836968,
+        749183023,
+        752848869,
+        750258914,
+        753317552,
+        752850088,
+        757135974,
+        700954448,
+        705475929,
+        721534542,
+        744133526,
+        746615665,
+        753838198,
+        671842209,
+        759485966,
+        721424752,
+        651808240,
+        762553743,
+        761189701,
+        763375889,
+        760103925,
+        761851558,
+        761922033,
+        763252796,
+        763519753,
+        763014203,
+        761378913,
+        760040111,
+        762237195,
+        760041989,
+        763165853,
+        759739356,
+        763253108,
+        759296663,
+        757916005,
+        761833309,
+        762144057,
+        763257185,
+        763036739,
+        752850094
+      ],
+      [
+        126524088,
+        752203128,
+        528520525,
+        755952018,
+        761781912,
+        745047164,
+        705477212,
+        752706564,
+        696384997,
+        692746934,
+        730425291,
+        489431006,
+        537388812,
+        705331511,
+        726604218,
+        560697544,
+        713706541,
+        487529773,
+        757235844,
+        541722649,
+        757071891,
+        179539788,
+        757435799,
+        532325400,
+        716646687,
+        728896065,
+        696461790,
+        721614635,
+        698490659,
+        746294250,
+        734867425,
+        752946584,
+        747575189,
+        741550915,
+        748138149,
+        757482078,
+        760883970,
+        753736945,
+        756784582,
+        703289123,
+        726025703,
+        758281712,
+        689667787,
+        648449850,
+        726642194,
+        693373050,
+        759075730,
+        721802976,
+        760883303,
+        697964590,
+        762110512,
+        761919057,
+        668290332,
+        717420483,
+        759076307,
+        754897787,
+        757293442,
+        763253261,
+        753278839,
+        763141721,
+        754821983,
+        763213550,
+        759743849,
+        755813232,
+        763186859,
+        748360818,
+        762152299,
+        756112091,
+        763213906,
+        761135901,
+        760796052,
+        763437956,
+        763261376,
+        762549061,
+        763278389,
+        761475911,
+        757278959,
+        758881192,
+        750342929,
+        753006255
+      ],
+      [
+        424214672,
+        732260190,
+        718714836,
+        759374552,
+        732157139,
+        757582988,
+        722511872,
+        729768624,
+        713041775,
+        482439494,
+        713875015,
+        521325743,
+        755452426,
+        712614367,
+        704023495,
+        486360253,
+        335350958,
+        703674208,
+        702324394,
+        708141705,
+        706966436,
+        695708596,
+        755331432,
+        727495151,
+        758100779,
+        727106475,
+        745806899,
+        709874040,
+        699560663,
+        747198694,
+        224869408,
+        705431849,
+        704052548,
+        734277988,
+        762077565,
+        598513534,
+        758363945,
+        753062103,
+        727760951,
+        707210745,
+        761037993,
+        746766190,
+        684397419,
+        735311086,
+        687692517,
+        731988296,
+        754910405,
+        717836986,
+        749705314,
+        751558886,
+        760884062,
+        757129839,
+        731145183,
+        757072844,
+        758676433,
+        756644975,
+        757336016,
+        759301387,
+        759024833,
+        750934944,
+        763102252,
+        762762642,
+        763288991,
+        759962690,
+        762969478,
+        757505172,
+        759434268,
+        763214367,
+        760792390,
+        755369648,
+        761935400,
+        763042543,
+        760723382,
+        761074067,
+        757423460,
+        757039535,
+        762692510,
+        762764428,
+        763540953
+      ]
+    ],
+    "results": {
+      "dino": {
+        "folds": [
+          {
+            "fold": 0,
+            "test_size": 81,
+            "chosen": "dino_threshold_0.300",
+            "training_f1": 0.7278582930756844,
+            "test": {
+              "tp": 55,
+              "fp": 32,
+              "fn": 8,
+              "f1": 0.7333333333333333
+            }
+          },
+          {
+            "fold": 1,
+            "test_size": 80,
+            "chosen": "dino_threshold_0.325",
+            "training_f1": 0.7692307692307693,
+            "test": {
+              "tp": 53,
+              "fp": 24,
+              "fn": 53,
+              "f1": 0.5792349726775956
+            }
+          },
+          {
+            "fold": 2,
+            "test_size": 80,
+            "chosen": "dino_threshold_0.300",
+            "training_f1": 0.7151898734177216,
+            "test": {
+              "tp": 55,
+              "fp": 24,
+              "fn": 5,
+              "f1": 0.7913669064748201
+            }
+          },
+          {
+            "fold": 3,
+            "test_size": 80,
+            "chosen": "dino_threshold_0.300",
+            "training_f1": 0.7202572347266881,
+            "test": {
+              "tp": 57,
+              "fp": 28,
+              "fn": 7,
+              "f1": 0.7651006711409396
+            }
+          },
+          {
+            "fold": 4,
+            "test_size": 79,
+            "chosen": "dino_threshold_0.300",
+            "training_f1": 0.7186009538950715,
+            "test": {
+              "tp": 55,
+              "fp": 29,
+              "fn": 3,
+              "f1": 0.7746478873239436
+            }
+          }
+        ],
+        "pooled_out_of_fold": {
+          "tp": 275,
+          "fp": 137,
+          "fn": 76,
+          "f1": 0.7208387942332897
+        }
+      },
+      "owlv2": {
+        "folds": [
+          {
+            "fold": 0,
+            "test_size": 81,
+            "chosen": "owlv2_threshold_0.450",
+            "training_f1": 0.855595667870036,
+            "test": {
+              "tp": 55,
+              "fp": 10,
+              "fn": 8,
+              "f1": 0.859375
+            }
+          },
+          {
+            "fold": 1,
+            "test_size": 80,
+            "chosen": "owlv2_threshold_0.500",
+            "training_f1": 0.8796680497925311,
+            "test": {
+              "tp": 72,
+              "fp": 6,
+              "fn": 34,
+              "f1": 0.782608695652174
+            }
+          },
+          {
+            "fold": 2,
+            "test_size": 80,
+            "chosen": "owlv2_threshold_0.450",
+            "training_f1": 0.8530973451327434,
+            "test": {
+              "tp": 51,
+              "fp": 6,
+              "fn": 9,
+              "f1": 0.8717948717948718
+            }
+          },
+          {
+            "fold": 3,
+            "test_size": 80,
+            "chosen": "owlv2_threshold_0.450",
+            "training_f1": 0.8545780969479354,
+            "test": {
+              "tp": 54,
+              "fp": 7,
+              "fn": 10,
+              "f1": 0.864
+            }
+          },
+          {
+            "fold": 4,
+            "test_size": 79,
+            "chosen": "owlv2_threshold_0.400",
+            "training_f1": 0.8433734939759037,
+            "test": {
+              "tp": 58,
+              "fp": 12,
+              "fn": 0,
+              "f1": 0.90625
+            }
+          }
+        ],
+        "pooled_out_of_fold": {
+          "tp": 290,
+          "fp": 41,
+          "fn": 61,
+          "f1": 0.8504398826979472
+        }
+      }
+    },
+    "limitation": "Posthoc internal diagnostic after inspection of all 400 main labels; not an untouched external test. Nearby scenes/authors are not grouped."
+  },
+  "paired_bootstrap": {
+    "replicates": 2000,
+    "seed": 19011,
+    "strata": "source_taxon_group x gold nonempty, fixed counts",
+    "candidate": "owlv2_threshold_0.450",
+    "baseline": "dino_threshold_0.350",
+    "paired_f1_difference_95_percentile_interval": [
+      0.11232374291826873,
+      0.22550338676542067
+    ],
+    "candidate_f1_95_percentile_interval": [
+      0.8168561469144151,
+      0.8942327235772358
+    ],
+    "fraction_difference_positive": 1.0,
+    "limitation": "Conditional on this fixed gold and inspected dataset; does not include label uncertainty, author/scene dependence, or model/threshold selection uncertainty."
+  },
+  "class_prevalence_sensitivity": {
+    "method": "Reweight observed positive-image and empty-image rates without using exam data; within-class difficulty held fixed.",
+    "scenarios": [
+      {
+        "positive_image_fraction": 0.25,
+        "models": {
+          "dino_threshold_0.350": 0.37003919906769783,
+          "owlv2_threshold_0.400": 0.6174648197615179,
+          "owlv2_threshold_0.450": 0.6489278635353475,
+          "owlv2_threshold_0.500": 0.679206256867688
+        }
+      },
+      {
+        "positive_image_fraction": 0.5,
+        "models": {
+          "dino_threshold_0.350": 0.5738507541155982,
+          "owlv2_threshold_0.400": 0.7838124424661206,
+          "owlv2_threshold_0.450": 0.7963832035185141,
+          "owlv2_threshold_0.500": 0.8044299275288354
+        }
+      },
+      {
+        "positive_image_fraction": 0.7225,
+        "models": {
+          "dino_threshold_0.350": 0.6910688140556369,
+          "owlv2_threshold_0.400": 0.8547249647390692,
+          "owlv2_threshold_0.450": 0.8563049853372434,
+          "owlv2_threshold_0.500": 0.852852852852853
+        }
+      },
+      {
+        "positive_image_fraction": 0.9,
+        "models": {
+          "dino_threshold_0.350": 0.7598586408442873,
+          "owlv2_threshold_0.400": 0.8904280244921612,
+          "owlv2_threshold_0.450": 0.8858453867154168,
+          "owlv2_threshold_0.500": 0.8762291841676136
+        }
+      }
+    ]
+  },
+  "recommended_candidate": "owlv2_threshold_0.450",
+  "recommendation_reason": "Large improvement versus submitted DINO.35, broad OWLv2 .40-.50 plateau, and unchanged inference/one-factor workflow. Confirm frozen parameters and validate automatic exam output before any new submission."
+}

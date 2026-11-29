@@ -1,0 +1,59 @@
+{
+  "checked_at_utc": "2026-11-16T20:31:16.524321+00:00",
+  "ready": true,
+  "checks": {
+    "main_source_sha_matches_import_provenance": true,
+    "exam_source_sha_matches_import_provenance": true,
+    "main_400_unique_in_original_order": true,
+    "exam_400_unique_in_original_order": true,
+    "main_all_decoded_matching_source": true,
+    "main_all_cc0_api_confirmed": true,
+    "exam_all_decoded": true,
+    "supplementary_20_to_30_unique": true,
+    "supplementary_all_decoded_cc0": true,
+    "no_exact_cross_dataset_overlap": true,
+    "gold_separate_from_main_exam": true
+  },
+  "cross_dataset_overlap": {
+    "main__exam": {
+      "photo_id": [],
+      "observation_id": [],
+      "photo_url": [],
+      "sha256": [],
+      "decoded_pixels_sha256": []
+    },
+    "main__supplementary": {
+      "photo_id": [],
+      "observation_id": [],
+      "photo_url": [],
+      "sha256": [],
+      "decoded_pixels_sha256": []
+    },
+    "exam__supplementary": {
+      "photo_id": [],
+      "observation_id": [],
+      "photo_url": [],
+      "sha256": [],
+      "decoded_pixels_sha256": []
+    }
+  },
+  "gold_separation": {
+    "photo_ids": [
+      "764145911",
+      "764266647",
+      "764266938",
+      "764272983",
+      "764367055"
+    ],
+    "main_overlap": [],
+    "exam_overlap": [],
+    "all_in_supplementary": true
+  },
+  "exif_rotated_counts": {
+    "main": 0,
+    "exam": 6,
+    "supplementary": 0
+  },
+  "source_labels": "Observation taxonomy and life stage are metadata only, not photograph annotations or ground truth",
+  "source_files_unchanged": "Original main CSV and Contest JSONL are preserved byte-for-byte; source provenance SHA256s are retained"
+}

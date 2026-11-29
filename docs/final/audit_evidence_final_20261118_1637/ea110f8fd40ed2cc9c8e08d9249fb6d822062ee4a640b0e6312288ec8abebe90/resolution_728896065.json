@@ -1,0 +1,65 @@
+{
+  "schema_version": 2,
+  "kind": "ambiguity_resolution",
+  "photo_id": 728896065,
+  "item_key": "bbox:728896065:1",
+  "revision": 1,
+  "source_sha256": "c72bf8c704c7f69f348b367861b4c9f3d58939bd6e61f717568078b510696042",
+  "boxes_xyxy_sha256": "26bcaca3614e45220eb734824f5351ddbf19b9fbef320b7aee52121a037cf73d",
+  "boxes_xyxy_normalized": [
+    [
+      0.4584949253238716,
+      0.4986069319068316,
+      0.7463074511098275,
+      0.5877632898696088
+    ],
+    [
+      0.4664163709877053,
+      0.32148296742078086,
+      0.6882168495750475,
+      0.4118280768230618
+    ],
+    [
+      0.28452668275677123,
+      0.3461770633085374,
+      0.44823318274645707,
+      0.4180945216801791
+    ],
+    [
+      0.25944262227448067,
+      0.41155657091912073,
+      0.46011510613280526,
+      0.454350430446048
+    ]
+  ],
+  "recorded_by": "Codex assistant (/root)",
+  "reviewer_kind": "assistant",
+  "recorded_at_utc": "2026-11-18T13:55:27.725008+00:00",
+  "decision": "retain_current_boxes_with_remaining_uncertainty",
+  "confirmed_error_remains": false,
+  "reason": "Сохраняю текущую разметку после повторного визуального разбора и двух независимых человеческих принятий. Подтверждённой ошибки, требующей новой геометрии, не установлено. Остаточная неопределённость: Белая часть за травой принадлежит отдельной четвёртой бабочке или верхней левой особи? Фотография остаётся в полном наборе и в метриках; решение не означает доказанную правильность классификации.",
+  "unresolved_question": "Белая часть за травой принадлежит отдельной четвёртой бабочке или верхней левой особи?",
+  "uncertainty_type": "instance_count",
+  "final_consensus_event_id": 2294,
+  "history_event_ids": [
+    478,
+    1543,
+    1985,
+    2294
+  ],
+  "history_anchor": {
+    "id": 2883,
+    "at": "2026-11-18T13:54:57.911422+00:00",
+    "kind": "assignment_processed"
+  },
+  "raw_assignments_file": {
+    "path": "docs/preview/ambiguity_source_20261118_135527/raw_assignments.jsonl",
+    "sha256": "3705b425ed68d43cff81f7f60ac300998b5d82ad73cb34e1b109151db37cac9e"
+  },
+  "visual_report_files": [
+    {
+      "path": "docs/preview/final_reaudit_001/review_results.json",
+      "sha256": "cb623ff1a29bbc8875c35b624cb347f2357aaec69e0dacb19805069b526242b7"
+    }
+  ]
+}

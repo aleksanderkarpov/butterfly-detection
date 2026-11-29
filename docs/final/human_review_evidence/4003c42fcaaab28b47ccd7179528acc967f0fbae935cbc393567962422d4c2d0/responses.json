@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "human_review_responses",
+  "packet_id": "1ff118e1-e255-4ae4-8388-9fbccccca4e3",
+  "packet_sha256": "3221aeb18842ae091e3918f74cae14820b01ae9b9876bacfa071a6a03844565d",
+  "reviewer": "тимофей",
+  "reviewer_kind": "human",
+  "exported_at_utc": "2026-11-18T14:35:30.730Z",
+  "answers": [
+    {
+      "photo_id": 693240017,
+      "item_key": "bbox:693240017:1",
+      "source_sha256": "3cd36333d0061869f231a112453dcf6592fcbcf26104f85f5041b04a60870f2b",
+      "current_boxes_sha256": "dadc8b1caf93f1e28cbce7d8f07ba1269920cbd906e1e1a9256af87f1aeabc77",
+      "proposed_boxes_sha256": "dadc8b1caf93f1e28cbce7d8f07ba1269920cbd906e1e1a9256af87f1aeabc77",
+      "source_or_overlay_viewed": true,
+      "decision": "keep_current",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T14:35:23.625Z"
+    }
+  ]
+}

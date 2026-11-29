@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "kind": "ambiguity_resolution",
+  "photo_id": 728999135,
+  "item_key": "bbox:728999135:1",
+  "revision": 1,
+  "source_sha256": "bbe3d4affe9105c0386baea6ffbbd112255c953d22e899bd1ab6812e3cc8826d",
+  "boxes_xyxy_sha256": "a75920dfebcaac514d86acb7c4e91725db941b0b4f90970c99650e29a9b5d472",
+  "boxes_xyxy_normalized": [
+    [
+      0.4045089318822308,
+      0.2920034845032691,
+      0.5753782550152032,
+      0.3714079739572921
+    ]
+  ],
+  "recorded_by": "Codex assistant (/root)",
+  "reviewer_kind": "assistant",
+  "recorded_at_utc": "2026-11-18T13:55:27.725008+00:00",
+  "decision": "retain_current_boxes_with_remaining_uncertainty",
+  "confirmed_error_remains": false,
+  "reason": "Сохраняю текущую разметку после повторного визуального разбора и двух независимых человеческих принятий. Подтверждённой ошибки, требующей новой геометрии, не установлено. Остаточная неопределённость: Где заканчивается размытое крыло и начинается тёмная тень справа? Фотография остаётся в полном наборе и в метриках; решение не означает доказанную правильность классификации.",
+  "unresolved_question": "Где заканчивается размытое крыло и начинается тёмная тень справа?",
+  "uncertainty_type": "boundary",
+  "final_consensus_event_id": 1665,
+  "history_event_ids": [
+    557,
+    1035,
+    1491,
+    1665
+  ],
+  "history_anchor": {
+    "id": 2883,
+    "at": "2026-11-18T13:54:57.911422+00:00",
+    "kind": "assignment_processed"
+  },
+  "raw_assignments_file": {
+    "path": "docs/preview/ambiguity_source_20261118_135527/raw_assignments.jsonl",
+    "sha256": "3705b425ed68d43cff81f7f60ac300998b5d82ad73cb34e1b109151db37cac9e"
+  },
+  "visual_report_files": [
+    {
+      "path": "docs/preview/main_008/review_results.json",
+      "sha256": "dfcb0e339d22a0325d1897f30d6fa485b7d26ccb850e2f7c951ab57d7f7dc83c"
+    }
+  ]
+}

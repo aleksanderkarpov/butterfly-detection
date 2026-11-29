@@ -1,0 +1,178 @@
+{
+  "observed_at_utc": "2026-11-18 16:35:50 UTC",
+  "kind": "live_api_pool_and_assignment_status_readback",
+  "actual_debits_verified": false,
+  "data": {
+    "requester": {
+      "id": "1e8eb3ab38994fd1a53eda0a0bbe3edc",
+      "public_name": {
+        "EN": "ШАД-837"
+      },
+      "balance": 3.91
+    },
+    "pools": [
+      {
+        "id": "6868397",
+        "project_id": "11863",
+        "status": "CLOSED",
+        "last_close_reason": "COMPLETED",
+        "last_started": "2026-11-17T11:04:39.519",
+        "last_stopped": "2026-11-17T15:00:30.019",
+        "last_closed": null,
+        "role": "bbox_exam",
+        "assignment_status_counts": {
+          "EXPIRED": 46,
+          "SKIPPED": 6,
+          "ACCEPTED": 30
+        },
+        "assignment_count": 82,
+        "identity_matches": true,
+        "configured_settings_match": true
+      },
+      {
+        "id": "6868398",
+        "project_id": "11864",
+        "status": "CLOSED",
+        "last_close_reason": "COMPLETED",
+        "last_started": "2026-11-18T12:05:38.250",
+        "last_stopped": "2026-11-18T12:54:00.144",
+        "last_closed": null,
+        "role": "review_exam",
+        "assignment_status_counts": {
+          "EXPIRED": 37,
+          "ACCEPTED": 30,
+          "SKIPPED": 4
+        },
+        "assignment_count": 71,
+        "identity_matches": true,
+        "configured_settings_match": true
+      },
+      {
+        "id": "6868395",
+        "project_id": "11863",
+        "status": "CLOSED",
+        "last_close_reason": "COMPLETED",
+        "last_started": "2026-11-18T12:31:15.167",
+        "last_stopped": "2026-11-18T13:37:30.042",
+        "last_closed": null,
+        "role": "bbox",
+        "assignment_status_counts": {
+          "ACCEPTED": 421,
+          "SKIPPED": 1,
+          "EXPIRED": 5
+        },
+        "assignment_count": 427,
+        "identity_matches": true,
+        "configured_settings_match": true
+      },
+      {
+        "id": "6868396",
+        "project_id": "11864",
+        "status": "CLOSED",
+        "last_close_reason": "COMPLETED",
+        "last_started": "2026-11-18T12:33:08.195",
+        "last_stopped": "2026-11-18T14:10:30.042",
+        "last_closed": null,
+        "role": "review",
+        "assignment_status_counts": {
+          "ACCEPTED": 431,
+          "EXPIRED": 12,
+          "SKIPPED": 5
+        },
+        "assignment_count": 448,
+        "identity_matches": true,
+        "configured_settings_match": true
+      }
+    ],
+    "local": {
+      "run_id": "6e9a376c-08dc-4ab7-9d18-239e0af76b12",
+      "resources": [
+        {
+          "key": "bbox_project",
+          "id": "11863",
+          "status": "complete"
+        },
+        {
+          "key": "review_project",
+          "id": "11864",
+          "status": "complete"
+        },
+        {
+          "key": "cohort_skill",
+          "id": "21556",
+          "status": "complete"
+        },
+        {
+          "key": "bbox_skill",
+          "id": "21557",
+          "status": "complete"
+        },
+        {
+          "key": "review_skill",
+          "id": "21558",
+          "status": "complete"
+        },
+        {
+          "key": "bbox_pool",
+          "id": "6868395",
+          "status": "complete"
+        },
+        {
+          "key": "review_pool",
+          "id": "6868396",
+          "status": "complete"
+        },
+        {
+          "key": "bbox_exam_pool",
+          "id": "6868397",
+          "status": "complete"
+        },
+        {
+          "key": "review_exam_pool",
+          "id": "6868398",
+          "status": "complete"
+        }
+      ],
+      "items": {
+        "accepted": 400,
+        "rework": 162
+      },
+      "cohorts": {
+        "bbox": 28,
+        "review": 24
+      },
+      "outbox": {
+        "complete": 649
+      },
+      "gross_committed_rub": "846.09",
+      "budget_cap_rub": "850.00",
+      "pilot_approved": true,
+      "pilot_selection": {
+        "metadata_hash": "32cb7afcc17bb45c33f7cbbdc1e74b1e244108068eb55e2d584b176e317b7b26",
+        "photo_ids": [
+          "421963973",
+          "696384997",
+          "732260190",
+          "708913066",
+          "717180647",
+          "757071891",
+          "82787813",
+          "731988296",
+          "721802976",
+          "761037993",
+          "759075730",
+          "748854172",
+          "753838198",
+          "668290332",
+          "755813232",
+          "754821983",
+          "763046315",
+          "762549061",
+          "763508496",
+          "762595961"
+        ],
+        "sha256": "d6b9a4d7af55da2bb0ac699bba54d1e6b0abae70ef284847db05b1bce881f8fc"
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "created_at_utc": "2026-11-16T20:37:22.528381+00:00",
+  "seed": 25,
+  "photo_ids": [
+    757071891,
+    748854172,
+    717180647,
+    708913066,
+    753838198,
+    721802976,
+    696384997,
+    763046315,
+    762549061,
+    762595961,
+    755813232,
+    82787813,
+    754821983,
+    761037993,
+    759075730,
+    731988296,
+    732260190,
+    668290332,
+    763508496,
+    421963973
+  ],
+  "design_counts": {
+    "Papilionoidea": 7,
+    "Lepidoptera_other": 7,
+    "non_Lepidoptera": 6
+  },
+  "note": "Source categories only; pilot includes20 of main400. Actual butterfly presence is determined by bbox and review. Full manifest/order unchanged.",
+  "rows": [
+    {
+      "photo_id": 757071891,
+      "source_taxon_group": "Papilionoidea",
+      "local_path": "images/757071891.jpg"
+    },
+    {
+      "photo_id": 748854172,
+      "source_taxon_group": "Lepidoptera_other",
+      "local_path": "images/748854172.jpg"
+    },
+    {
+      "photo_id": 717180647,
+      "source_taxon_group": "Papilionoidea",
+      "local_path": "images/717180647.jpg"
+    },
+    {
+      "photo_id": 708913066,
+      "source_taxon_group": "Papilionoidea",
+      "local_path": "images/708913066.jpg"
+    },
+    {
+      "photo_id": 753838198,
+      "source_taxon_group": "Lepidoptera_other",
+      "local_path": "images/753838198.jpg"
+    },
+    {
+      "photo_id": 721802976,
+      "source_taxon_group": "Lepidoptera_other",
+      "local_path": "images/721802976.jpg"
+    },
+    {
+      "photo_id": 696384997,
+      "source_taxon_group": "Papilionoidea",
+      "local_path": "images/696384997.jpg"
+    },
+    {
+      "photo_id": 763046315,
+      "source_taxon_group": "non_Lepidoptera",
+      "local_path": "images/763046315.jpg"
+    },
+    {
+      "photo_id": 762549061,
+      "source_taxon_group": "non_Lepidoptera",
+      "local_path": "images/762549061.jpg"
+    },
+    {
+      "photo_id": 762595961,
+      "source_taxon_group": "non_Lepidoptera",
+      "local_path": "images/762595961.jpg"
+    },
+    {
+      "photo_id": 755813232,
+      "source_taxon_group": "non_Lepidoptera",
+      "local_path": "images/755813232.jpg"
+    },
+    {
+      "photo_id": 82787813,
+      "source_taxon_group": "Papilionoidea",
+      "local_path": "images/82787813.jpg"
+    },
+    {
+      "photo_id": 754821983,
+      "source_taxon_group": "non_Lepidoptera",
+      "local_path": "images/754821983.jpg"
+    },
+    {
+      "photo_id": 761037993,
+      "source_taxon_group": "Lepidoptera_other",
+      "local_path": "images/761037993.jpg"
+    },
+    {
+      "photo_id": 759075730,
+      "source_taxon_group": "Lepidoptera_other",
+      "local_path": "images/759075730.jpg"
+    },
+    {
+      "photo_id": 731988296,
+      "source_taxon_group": "Lepidoptera_other",
+      "local_path": "images/731988296.jpg"
+    },
+    {
+      "photo_id": 732260190,
+      "source_taxon_group": "Papilionoidea",
+      "local_path": "images/732260190.jpg"
+    },
+    {
+      "photo_id": 668290332,
+      "source_taxon_group": "Lepidoptera_other",
+      "local_path": "images/668290332.jpg"
+    },
+    {
+      "photo_id": 763508496,
+      "source_taxon_group": "non_Lepidoptera",
+      "local_path": "images/763508496.jpg"
+    },
+    {
+      "photo_id": 421963973,
+      "source_taxon_group": "Papilionoidea",
+      "local_path": "images/421963973.jpg"
+    }
+  ]
+}

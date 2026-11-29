@@ -1,0 +1,21 @@
+{
+  "snapshot_utc": "2026-11-18T09:55:09.480795+00:00",
+  "kind": "bbox_exam_results_snapshot",
+  "exam_pool_id": "6868397",
+  "submitted": 30,
+  "score_distribution": {
+    "5/5": 21,
+    "4/5": 7,
+    "1/5": 2
+  },
+  "passed": 28,
+  "failed": 2,
+  "accepted_for_payment": 30,
+  "reward_rub": 15,
+  "commission_rub": 6,
+  "total_paid_rub": 21,
+  "pass_rule": "4 of 5 correct; exact count and one-to-one IoU>=0.7 for each bbox example",
+  "gold_provenance": "assistant_visual_review",
+  "main_dataset_gold": false,
+  "evidence": "Original local exam audit and platform sync; final raw assignments are retained separately in the private course export"
+}

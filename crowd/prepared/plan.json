@@ -1,0 +1,42 @@
+{
+  "offline_only": true,
+  "projects": 2,
+  "main_pools_created_upfront": [
+    "bbox",
+    "review"
+  ],
+  "exam_pools": 2,
+  "streaming": "Every 3 completed bbox images -> review suite with overlap2 while bbox remains open. Explicit flush for tails.",
+  "budget": {
+    "cap_rub": "850.00",
+    "commission_pct": "40",
+    "main_images": 400,
+    "bbox_page_rub": "0.75",
+    "review_page_rub": "0.60",
+    "review_images_per_page": 3,
+    "review_overlap": 2,
+    "max_reworks": 80,
+    "max_exam_assignments": 60,
+    "exam_images_per_page": 5,
+    "note": "Reserve exact gross page costs before upload; partial review pages still cost0.60; unknown/rejected outcomes never release reservations automatically."
+  },
+  "gates": [
+    "Team login/group requester binding and existing project inventory review",
+    "Verified five-image gold for each role",
+    "Pilot/UI/QC/commission review",
+    "Explicit launch; moderation READY can start spending",
+    "Pilot approval before main expansion"
+  ],
+  "api_not_live_validated": true,
+  "ongoing_controls": {
+    "role": "review",
+    "separate_from_main_export": true,
+    "every_regular_review_pages": 10,
+    "max_pages": 14,
+    "planned_pages": 14,
+    "overlap": 2,
+    "max_gross_rub": "23.52",
+    "planned_total_gross_rub": "840",
+    "failure_action": "qualification0 plus manual audit of related automatic decisions"
+  }
+}

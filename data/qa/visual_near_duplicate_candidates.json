@@ -1,0 +1,12 @@
+{
+  "method": "assistant visual review of contact sheet main_04.jpg; no automatic deduplication",
+  "pairs": [
+    {
+      "first": "422092310",
+      "second": "422385034",
+      "reason": "Similar banana-feeding scene with a blue butterfly, but different framing; possible same scene/subject, not an exact duplicate",
+      "status": "manual_review_candidate_only",
+      "source_rows_removed": 0
+    }
+  ]
+}

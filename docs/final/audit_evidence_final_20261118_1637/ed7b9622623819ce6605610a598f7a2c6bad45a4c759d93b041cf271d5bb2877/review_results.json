@@ -1,0 +1,679 @@
+{
+  "assigned_to": "root",
+  "audit_performed": true,
+  "audited_images": 25,
+  "instruction": "Save actual findings to a separate review_results.json after viewing. Keep all binding fields. Do not infer verdicts from rendering or human votes.",
+  "items": [
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:760041989:0",
+      "photo_id": 760041989,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "c360821f658e29a92dbd5be22f799479bb4f7fd79b3976543fb5e09c8cfa84ee",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/760041989_overlay.jpg",
+          "sha256": "ce60ac7a40037963dc739f9110b49681a557b5e6dd662b8c2fdfbc0a7b9b2c65",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.6973213232112654,
+          "left": 0.25216935378162275,
+          "top": 0.17228493883491328,
+          "width": 0.5285096342902085
+        }
+      ],
+      "boxes_xyxy_sha256": "c8758260ac45b4670869acc1bb8a5caf5bc6f602db140cc2d93cc2cb0a44e291",
+      "corrected_boxes": null,
+      "item_key": "bbox:760546858:0",
+      "photo_id": 760546858,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "8b3fbd1e459a5d42c86161d57041bd0897c43535eeb07da611f2e1bd77191733",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/760546858_overlay.jpg",
+          "sha256": "f9d286bb9c0a6c2baf9ac836f3e4a651763e660e15f10bca89425de064198787",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.6243165637414939,
+          "left": 0.07006313056817512,
+          "top": 0.1269716398536758,
+          "width": 0.881703935335418
+        }
+      ],
+      "boxes_xyxy_sha256": "e75a9c8acfb3e0af4c74f8c563959481e2ee9e825eb47aff30206571e51e5e16",
+      "corrected_boxes": null,
+      "item_key": "bbox:760884141:0",
+      "photo_id": 760884141,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "ecea19c3a400ee2bf8824a5a7d32f447af39322fac28d13789572f32eed9e428",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/760884141_overlay.jpg",
+          "sha256": "7ca63a4132ce4e0974259a2d8980d87abd30574270ae571fb70fa0a23f6d239b",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:761189701:0",
+      "photo_id": 761189701,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "becdbd7665aeb989b6077b5151816408efc279cce9b94e8f3010d2fac567fbf0",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/761189701_overlay.jpg",
+          "sha256": "17937897d3389d0a22b172cce8389a00f5fbfe5bb3a0e36f26594399223731f6",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:761317999:0",
+      "photo_id": 761317999,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "fd5d5a073d7cfb54098e10ab61bcf3cd72b51de23f7e3802c9f737790662dd85",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/761317999_overlay.jpg",
+          "sha256": "9609f6d32b054d961e91b26402c02e50981b630d9e352ed36f3874721bf8af36",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:761325171:0",
+      "photo_id": 761325171,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "e3fd9197384451c94c8467d1f9e486ccfa1e1cc19f2232a152b55d58a35599f8",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/761325171_overlay.jpg",
+          "sha256": "7f81e4bfb8a4a5674b7e8897b8bd631bec6579dff5fb52d81f1245d913ff8dd9",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.6331655824229778,
+          "left": 0.10953910903180955,
+          "top": 0.14680250398919847,
+          "width": 0.7202901001446743
+        }
+      ],
+      "boxes_xyxy_sha256": "3673802be5a2f04f80ae0d21f3c28305e7343e9502389b8d767fcfb1c8cffa13",
+      "corrected_boxes": null,
+      "item_key": "bbox:761478605:0",
+      "photo_id": 761478605,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "512498571a3bb16440f7268b547bf73c24aeaead5ebfa06fed324d8b1fde734d",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/761478605_overlay.jpg",
+          "sha256": "9a3e4543d9985d0c1aadfe70022fbb9ac9f9c56e8485de560cc1fff22e6a295e",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:761784154:0",
+      "photo_id": 761784154,
+      "reason": "Очень низкое разрешение206×364. Длинное насекомое с узкими сложенными крыльями и тонкими усиками больше похоже на сетчатокрылое/ручейника; убедительных чешуйчатых крыльев и опушения мотылька не видно. Пустая разметка двух исполнителей сохранена. Класс по этому кадру не установлен окончательно; подтверждённого пропуска целевого объекта не найдено.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "bfd23028a52921a36eb4dbf55da998fd0e2cff529b58f2fa8b615d96bc5907da",
+      "verdict": "reviewed_ambiguous",
+      "visual_uncertainty": true,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "medium",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/761784154_overlay.jpg",
+          "sha256": "a15e4bf7484f9e6890ba9fa76cbc0b76081efeab034d56f33e8b374cd9b6caf0",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:761833309:0",
+      "photo_id": 761833309,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "814335ad3632e81611050270aa9aa074020b8833c8dd8eedd1b924ad5ff67668",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/761833309_overlay.jpg",
+          "sha256": "baf4019f65fbca251ca9e20f38c98d25fc78e072a408c5115a5a7873a45be794",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:761851558:0",
+      "photo_id": 761851558,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "53dd47fcc473646b37138fd4f64c584755db946d5df0f383d94ad4b589aa39f8",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/761851558_overlay.jpg",
+          "sha256": "878cd84543af65465723330d5d4abde969a0504d1eac03d736420b44cd46288a",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.7954688483322844,
+          "left": 0.11160058737151249,
+          "top": 0.01368785399622404,
+          "width": 0.6075099643381582
+        }
+      ],
+      "boxes_xyxy_sha256": "f0b32718b79f59a21ecbd2c90c32f95efff9465ed8f7a0b3ba7728da1886eae6",
+      "corrected_boxes": null,
+      "item_key": "bbox:761919057:0",
+      "photo_id": 761919057,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "f6ef3280e2593fe0f2c78ba8b8ea4c878d1c24009368e87f8fb334a788f7f562",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/761919057_overlay.jpg",
+          "sha256": "74e4be98d8f3508fd9d71a235995760e54d7df86e5036363964be01104f0c413",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:761922033:0",
+      "photo_id": 761922033,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "665499c4d5c4bce73adf8c1cae379880ec90f0105d2a63f3bba1cbaa350945f8",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/761922033_overlay.jpg",
+          "sha256": "c23fe681573f2238857ee6e0cd1089fec660f576a367b56827b5ddbde6e2edc7",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:761935400:0",
+      "photo_id": 761935400,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "4ae0529a02dc5a0781777353e60503b7cf72a333ce1c7f3958d1052de43e7e28",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/761935400_overlay.jpg",
+          "sha256": "b789de5280af41c18d698a11183814824e2515c64786f4cf9e584001c1c29e09",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.29201903787908584,
+          "left": 0.41968671180140715,
+          "top": 0.43409511072650747,
+          "width": 0.23080667286163103
+        }
+      ],
+      "boxes_xyxy_sha256": "c4b9337b2d4c3e3fb66c96ec22c8769a411c7f4a9e351abb010f8c5920ae1b4e",
+      "corrected_boxes": null,
+      "item_key": "bbox:762110512:0",
+      "photo_id": 762110512,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "4f39faeb520ad2238dd1dfae39f004a94cf763dcef85d5882c96b10fc5ee2724",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/762110512_overlay.jpg",
+          "sha256": "8bb458087cffa02db8eac11fca8d95975f86ccaedd85540ff8f66e202d073de1",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762144057:0",
+      "photo_id": 762144057,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "51ea10e6bc30bbe6672f48f7103f14e2fc8ad00c476d9c8cba5b7856ce3e40c2",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/762144057_overlay.jpg",
+          "sha256": "8b6838dd5bd97167b9529e8a81cb5a30016c00a6a3c3ae118e2089c80824b8fd",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762152299:0",
+      "photo_id": 762152299,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "f38855918aa3d8000f8d3e3b61184a95a212c6f2f9c2817337b1f857d98820bd",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/762152299_overlay.jpg",
+          "sha256": "78c4825667646e7278234b66b83e89e1a5de82ca6a7280f92dd76ece140cedf3",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762327783:0",
+      "photo_id": 762327783,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "6cfe78a0f3dc34f3e8f06cf2cbaac108c0145ca61f1caf40e789fe4909c80dac",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/762327783_overlay.jpg",
+          "sha256": "b0d5239b2729c3ad3aef94c1b6148c8997e62a24e829dc84c898e2e08fd938ee",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762553743:0",
+      "photo_id": 762553743,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "e872723255435fe3650ff890bf7c619c7b5d447c0fefa4e627b4f20d919472dc",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/762553743_overlay.jpg",
+          "sha256": "48fce19bfc90d1a1d4f88c7fde4345b82d746e4105bab10600f33d6c93fd8f22",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762692510:0",
+      "photo_id": 762692510,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "d9f05a5112c75ef263b5e0c84a32302e4a7f5aeae909c8cee7f1ef2cb616bc3e",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/762692510_overlay.jpg",
+          "sha256": "a0ff7700c05c12c1b14e044ccd338d260f5b28e3daace08d75cb0eadaffa2366",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762762642:0",
+      "photo_id": 762762642,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "9575a940ae84a12f9f25813a2767575e00e86837c68cbf3d39585518222b87a7",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/762762642_overlay.jpg",
+          "sha256": "bc1d0165fe73da9500c6868274089d7c66be087d19aeb6ded4f7dc3e847d2bb4",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762764428:0",
+      "photo_id": 762764428,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "ac526bc9187d3c2610c87ea9cf81b2974987d10dbc02bbcc37df03229af8507d",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/762764428_overlay.jpg",
+          "sha256": "541b0463080b5d616d77ac9c16b439a456afacf0dfb09dca3956c5983e442caa",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762890085:0",
+      "photo_id": 762890085,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "869110e97b7cd19795a27478b7538f108b5de1527ae2248112e175b8f9c2be03",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/762890085_overlay.jpg",
+          "sha256": "867684a5dd523986013d93c4f2f5ff833ccd9b930e17393b5dca4c1f47b4035c",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762969478:0",
+      "photo_id": 762969478,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "30fcacc83e5c9f34b40aefa3528e655d86d5847ef1043473d3f91fa410f35577",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/762969478_overlay.jpg",
+          "sha256": "e8564db9eea275e1b0459c06f560b4e021a76d5702a0c4a11e01ff02a25845b2",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:763036739:0",
+      "photo_id": 763036739,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "65038f9f66793427462c323104673ee2af93d2a176191080865459c0b67cf832",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/763036739_overlay.jpg",
+          "sha256": "bbdf190abbde902bb5f5c38fe73e9dc8ef776c417555d78836ffc096f4290910",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:763042543:1",
+      "photo_id": 763042543,
+      "reason": "Полный текущий overlay просмотрен: существенных пропусков, лишних рамок или обрезания не найдено; нецелевые насекомые и растения оставлены без рамок.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "6e8aac76f9f6b3e652d0f4a66f1827e505b5c0d384f94a4c508ceed43fc9f12b",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/main_013/render_full/763042543_overlay.jpg",
+          "sha256": "cd3a403a8577e382aeea0b1c1980bf403596c475f4c183c1590cd719217d21c5",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    }
+  ],
+  "snapshot_sha256": "bdfb3f23d718c0bb46c97906994970337e83a5f9660c1e85414c07d13b2decfa",
+  "status": "VISUAL_AUDIT_COMPLETE",
+  "completed_at_utc": "2026-11-18T13:40:42.770703+00:00",
+  "model_predictions_used": false,
+  "annotations_modified": false,
+  "database_modified": false,
+  "summary": {
+    "correct": 24,
+    "reviewed_ambiguous": 1,
+    "proposed_corrections": 0
+  }
+}

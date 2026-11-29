@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "kind": "assistant_team_adjudication_receipt",
+  "packet_sha256": "88bec75a9880e3dd9ad3020d94e24348d002c61dcb481f3a813dae227a74c557",
+  "draft_file_sha256": "e57d0e81caec8fa8fc13661acf2b8a55e7f9d1c25be62ccf5425972a96e5e2d1",
+  "verdicts_file_sha256": "86d51a3b5a22c5413cb9dcd95774117286e3663d6afe302586e1e4af87389a5c",
+  "received_at_utc": "2026-11-18T16:26:56.247594+00:00",
+  "received_via": "browser_download",
+  "actual_user_draft_received": true,
+  "user_authorized_assistant_adjudication": true,
+  "authorization_reference": "Actual user message in the current Codex conversation 01a16f6f-6ff8-7b90-a3a5-f8d7f4830499 on 2026-11-18, following the user message about having selected answers but not wanting to type text. Draft downloaded from the user Chrome tab using its explicit download control.",
+  "authorization_quote": "ну просто из моих данных сделай вердикт и доделываем",
+  "confirmed_by": "Codex",
+  "independent_human_verification": false
+}

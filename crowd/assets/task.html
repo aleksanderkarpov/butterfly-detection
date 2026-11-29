@@ -1,0 +1,18 @@
+<div class="butterfly-task">
+  <p class="purpose"></p>
+  <details class="instruction-examples">
+    <summary>Примеры правильных рамок</summary>
+    <div class="instruction-example-grid">
+      <figure><img class="instruction-example-image" data-example="single" alt="Одна взрослая бабочка с рамкой вокруг всей видимой части"><figcaption>Одна бабочка — одна рамка. Включите крылья, тело, усики и лапки; листья не выделяйте.</figcaption></figure>
+      <figure><img class="instruction-example-image" data-example="pair" alt="Две перекрывающиеся бабочки, каждая в отдельной рамке"><figcaption>Две бабочки — две рамки, даже при перекрытии. На краю снимка заканчивайте рамку по видимой части. Цвета только для пояснения.</figcaption></figure>
+    </div>
+  </details>
+  <div class="controls"><button type="button" data-action="zoom-out">−</button><button type="button" data-action="zoom-in">+</button><button type="button" data-action="fit">Вся фотография</button><button type="button" data-action="overlay">Скрыть/показать рамки</button><button type="button" data-action="clear">Удалить все рамки</button><button type="button" data-action="retry">Повторить загрузку</button></div>
+  <p class="loading" role="status">Загрузка фотографии…</p>
+  <div class="viewport"><div class="surface"><img class="photo" alt="Фотография для поиска бабочек" draggable="false"><svg class="boxes" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg></div></div>
+  <div class="box-list"></div>
+  <div class="bbox-controls"><label><input type="checkbox" class="empty"> Бабочек нет на всей фотографии</label><label><input type="checkbox" class="uncertain"> Не уверен(а), нужна ручная проверка</label><label class="bbox-reason-label" style="display:none">В чём сомнение? <textarea class="bbox-reason" maxlength="2000"></textarea></label><label><input type="checkbox" class="load-error"> Фотография не загрузилась</label></div>
+  <div class="review-controls"><p class="candidate-status"></p><label>Решение <select class="decision"><option value="">Выберите…</option><option value="accept">Верно</option><option value="rework">Переделать</option><option value="uncertain">Нужна ручная проверка</option><option value="load_error">Фотография не загрузилась</option></select></label><label>Объяснение <textarea class="reason" maxlength="2000"></textarea></label></div>
+  <label class="checked-label"><input type="checkbox" class="checked"> Я проверил(а) всю фотографию; при ошибке загрузки — повторил(а) попытку</label>
+  <p class="error" role="alert"></p>
+</div>

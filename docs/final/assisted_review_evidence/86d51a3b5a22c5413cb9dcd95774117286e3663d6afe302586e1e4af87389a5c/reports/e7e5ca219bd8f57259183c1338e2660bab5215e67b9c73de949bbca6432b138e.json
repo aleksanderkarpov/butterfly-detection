@@ -1,0 +1,1067 @@
+{
+  "assigned_to": "deadlines",
+  "audit_performed": true,
+  "audited_images": 26,
+  "items": [
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:760627754:0",
+      "photo_id": 760627754,
+      "reason": "Пустой ответ корректен: на жёлтом цветке муха с крупными глазами и прозрачными крыльями, не взрослая бабочка. Других целей нет.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "b2353f2e5dba9cb5a02362a7618155d71606d1f7fa1b133f31c2ef49740c9e1d",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/760627754.jpg",
+        "render/760627754_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:760693773:0",
+      "photo_id": 760693773,
+      "reason": "Пустой ответ корректен: на камне у воды стрекоза с длинным брюшком и прозрачными жилкованными крыльями. Взрослых бабочек не видно.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "ffbcdbb0156b1e21fda8fc49e6bda6af932f75bae2fabe2f80ba34228213fdb1",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/760693773.jpg",
+        "render/760693773_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:760723382:0",
+      "photo_id": 760723382,
+      "reason": "Пустой ответ корректен: на древесине стрекоза с четырьмя прозрачными крыльями, крупными глазами и длинным брюшком; целевых бабочек нет.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "6716f2827af85b180fb30add7daea66639f7536386cfcd405901240f59b9fd7e",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/760723382.jpg",
+        "render/760723382_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.8034365141574393,
+          "left": 0.17323352618811466,
+          "top": 0.058913018285825285,
+          "width": 0.6646789560496091
+        }
+      ],
+      "boxes_xyxy_sha256": "0e74b484f9662731df93bdb5ae7ad6f6ed9750c7551ba6a2053a46282ced44e0",
+      "corrected_boxes": null,
+      "item_key": "bbox:760883970:0",
+      "photo_id": 760883970,
+      "reason": "Одна взрослая ночная бабочка на ткани. Рамка включает крылья, тело, усики/передние лапки и боковые придатки; существенных срезов и других целей не видно.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "bce81413a3981e42cfc19019bedc725ad47fa0f42bd3a53daa62006c363b5ee1",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/760883970.jpg",
+        "render/760883970_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:761074067:0",
+      "photo_id": 761074067,
+      "reason": "Пустой ответ корректен: на кончике листа красная стрекоза, не взрослая бабочка. Других целей не видно.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "daa03ca995c469e48af05e0e2818e6d1ffc9614367772667ca72ef5a4ad86179",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/761074067.jpg",
+        "render/761074067_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.6293513747394092,
+          "left": 0.29118822160002517,
+          "top": 0.12193682885576053,
+          "width": 0.41677415295561077
+        }
+      ],
+      "boxes_xyxy_sha256": "b4350917a597de8c537af653db94de14d62530c39d43dcc21db2be9840887abd",
+      "corrected_boxes": null,
+      "item_key": "bbox:761287454:0",
+      "photo_id": 761287454,
+      "reason": "Одна пёстрая взрослая бабочка на растении. Все видимые крылья, тело и различимый усик внутри рамки; скрытые части не достраивались.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "bfca5adc25df35c6416cdf2456e77a38dab29c0da05030d71e13286effaaa54e",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/761287454.jpg",
+        "render/761287454_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.6002135383662954,
+          "left": 0.29477049217916224,
+          "top": 0.1408751008350287,
+          "width": 0.4120953918478744
+        }
+      ],
+      "boxes_xyxy_sha256": "3760e62a51fdb4a86c4181f56e729164a15513f7dfe7283d998961f57c87cb2d",
+      "corrected_boxes": [],
+      "item_key": "bbox:761378913:0",
+      "photo_id": 761378913,
+      "reason": "Единственная рамка выделяет сетчатокрылое, похожее на коричневую златоглазку. На полном изображении и нативной детали различимы плотная прозрачная сетка жилок, удлинённая передняя часть тела и длинные нитевидные усики. Это не взрослая бабочка; других целей нет. Предложен пустой список рамок.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "efe157f4824bd5d7a362992f07d95e1332f5f53dafffcae12e729e5fb28c9310",
+      "verdict": "extra_box",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": true,
+      "requires_fresh_independent_human_review": true,
+      "evidence": [
+        "paired/761378913.jpg",
+        "render/761378913_overlay.jpg",
+        "details/761378913_wing_detail.jpg",
+        "candidate_render/761378913_overlay.jpg"
+      ],
+      "candidate_path": "candidates/761378913.boxes.json",
+      "candidate_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "candidate_overlay_viewed": true,
+      "confirmed_error_remains": true,
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:761475911:0",
+      "photo_id": 761475911,
+      "reason": "Пустой ответ корректен: на листе стрекоза с прозрачными крыльями и длинным сегментированным брюшком, не бабочка.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "85941b51e1fd536f4d9d0f766c2c4e7c4ac346f532a69869aecc8207e5e03389",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/761475911.jpg",
+        "render/761475911_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:763214367:0",
+      "photo_id": 763214367,
+      "reason": "Пустой ответ корректен: в кадре цветущий зелёный побег на фоне одежды; взрослых бабочек не видно.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "8ae798cdfd7aa534e45361e34ecbc0d1863ec5d4f48efa27743ec6a10993eba0",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/763214367.jpg",
+        "render/763214367_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.5895230648944488,
+          "left": 0.13154808444096952,
+          "top": 0.178948397185301,
+          "width": 0.7756059421422986
+        }
+      ],
+      "boxes_xyxy_sha256": "ee0715d41e62b8de22b46d137cdb80b9105a6fc1ed4b9ff18df64871f4add676",
+      "corrected_boxes": null,
+      "item_key": "bbox:541855291:0",
+      "photo_id": 541855291,
+      "reason": "Одна белая взрослая бабочка на фиолетовом цветке. Рамка охватывает крылья, тело, оба длинных усика и различимые лапки; дополнительных целей нет.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "fc22ff85f397e5c77a8252547d32096e7d39fd5b2101437bf34ccbbe07e94f3b",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/541855291.jpg",
+        "render/541855291_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.5028949478806459,
+          "left": 0.467792570812893,
+          "top": 0.27151206219055346,
+          "width": 0.39701441334877
+        }
+      ],
+      "boxes_xyxy_sha256": "5ec64a779678d87fe6a7ca4a7dee5967ef9048bf9d8ac3034b7be6346cd405b8",
+      "corrected_boxes": null,
+      "item_key": "bbox:635088765:0",
+      "photo_id": 635088765,
+      "reason": "Одна взрослая бабочка с хвостиками на крыльях. Крылья, тело, усики и различимые придатки внутри рамки, существенных срезов нет.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "3562405d0c1758e09501e86a9f4e0db147a3227a6d9554036e1fd76e026c8fd0",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/635088765.jpg",
+        "render/635088765_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.3235859580838948,
+          "left": 0.2572838977663087,
+          "top": 0.3705442788888449,
+          "width": 0.4473852851729256
+        }
+      ],
+      "boxes_xyxy_sha256": "31627da2b8be37d59bbf60902dfefa742ab0aa6b8acefd0be53eaf3df200f47a",
+      "corrected_boxes": null,
+      "item_key": "bbox:704052548:0",
+      "photo_id": 704052548,
+      "reason": "Одна пёстрая взрослая бабочка на досках. Видимые крылья, тело, усики и лапки охвачены, дополнительные цели отсутствуют.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "50be014613dff70d8a6107a7efb2e76daedc96f6bcb98d2a987113cd20f7bfef",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/704052548.jpg",
+        "render/704052548_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.10341945429892829,
+          "left": 0.36887865051645985,
+          "top": 0.613904418729917,
+          "width": 0.29962101508508576
+        }
+      ],
+      "boxes_xyxy_sha256": "0abb5fcb25e97d0e3684727bb929781d8dab0a6668895ef60e33a6020f72cc4b",
+      "corrected_boxes": null,
+      "item_key": "bbox:712704241:0",
+      "photo_id": 712704241,
+      "reason": "Одна взрослая бабочка в полёте над землёй. Видимые крылья и тело внутри рамки; тень ниже не является отдельным объектом.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "6e84faa1173f8955c0bb9c96f97fd6c04e5b55a02fad0b8c5b224284cc97d416",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/712704241.jpg",
+        "render/712704241_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.42604050285152084,
+          "left": 0.2014229637751245,
+          "top": 0.24503739233841382,
+          "width": 0.637495640035797
+        }
+      ],
+      "boxes_xyxy_sha256": "c0dfd78804019e62638c5551ed3cc41f307f6ddf33edc05f5ad37313f1827328",
+      "corrected_boxes": null,
+      "item_key": "bbox:726642194:0",
+      "photo_id": 726642194,
+      "reason": "Одна крупная ночная бабочка с розово-коричневым рисунком на тёмной поверхности. Рамка включает крылья, тело, длинные лапки и усики; нижняя тень не требует увеличения рамки.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "7946c96a3b9e90facff3735daa591848d5a4a30974f77bdb6ccb4f35fbefb658",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/726642194.jpg",
+        "render/726642194_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.9759398496240602,
+          "left": 0.08352130325814536,
+          "top": 0.018703007518796992,
+          "width": 0.7238095238095238
+        }
+      ],
+      "boxes_xyxy_sha256": "8756a7efb670ddb0088362ebb8569ac96f0e262e6430b892c6ae2743b5399b46",
+      "corrected_boxes": null,
+      "item_key": "bbox:738309084:0",
+      "photo_id": 738309084,
+      "reason": "Одна чёрно-белая взрослая бабочка на пальцах. Рамка охватывает видимые крылья, тело, усики и лапки, включая длинные тонкие части; у нижнего края кадра существенного дополнительного среза рамкой не видно.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "6f986a98227f334b07a18d77fc9cf431bd731bf8f710d30a2eb5466b2dd955ff",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/738309084.jpg",
+        "render/738309084_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.6918404873790375,
+          "left": 0.18395477355014928,
+          "top": 0.10037333531454894,
+          "width": 0.5630438925236614
+        }
+      ],
+      "boxes_xyxy_sha256": "df7fab0e3a261749c2e0b3cbe49e6be8311e34576ca0bda01dcd9e01e898f169",
+      "corrected_boxes": null,
+      "item_key": "bbox:744307828:0",
+      "photo_id": 744307828,
+      "reason": "Одна пёстрая взрослая бабочка на фиолетовых цветках. Усики и длинные светлые лапки включены вместе с крыльями и телом.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "24708abc779beb7ffc0f76b544a9e2e0fdf04cab2a613588fe32c1f5c9fefe16",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/744307828.jpg",
+        "render/744307828_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.5967421385984137,
+          "left": 0.13887700443242687,
+          "top": 0.2763052805587028,
+          "width": 0.7404035390960587
+        }
+      ],
+      "boxes_xyxy_sha256": "c5ac0bccce687b7e5edf5416158b4ac92504a15e3b7270899c895a767a6aff93",
+      "corrected_boxes": null,
+      "item_key": "bbox:755752967:0",
+      "photo_id": 755752967,
+      "reason": "Одна светло-коричневая ночная бабочка на белой поверхности. Крылья, голова и очевидные лапки включены. На нативном кропе тонкая диагональная линия от области верхней лапки/края головы влево-вверх может быть придатком либо посторонним волосом на поверхности; уверенно связать её с телом не получается. Косметическое расширение не предлагается, но эта локальная неопределённость границы сохранена.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "76947a856244dc543e8e9a67fbada6398def2f557959b5497118637b8e7160a4",
+      "verdict": "needs_review",
+      "visual_uncertainty": true,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "medium",
+      "needs_independent_review": true,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/755752967.jpg",
+        "render/755752967_overlay.jpg",
+        "details/755752967_head.jpg"
+      ],
+      "retained_geometry_xyxy": [
+        [
+          0.13887700443242687,
+          0.2763052805587028,
+          0.8792805435284856,
+          0.8730474191571166
+        ]
+      ],
+      "additional_assistant_review": {
+        "reviewed_by": "Codex assistant /root/registration",
+        "actually_viewed": "details/755752967_head.jpg",
+        "finding": "No confident continuous emergence from the head; line approaches upper wing behind head, similar loose hairs nearby. Do not enlarge without evidence. Fine boundary uncertainty, not confirmed clipping.",
+        "human_verification": false
+      },
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.8324661892378669,
+          "left": 0.2079777236253883,
+          "top": 0.028175778963207197,
+          "width": 0.5678087273913148
+        }
+      ],
+      "boxes_xyxy_sha256": "a48b17dd0a610dc22b3170f1a439393dda27c6828d7abc68e4cfa0423c439a9a",
+      "corrected_boxes": null,
+      "item_key": "bbox:759076307:0",
+      "photo_id": 759076307,
+      "reason": "Одна зелёная взрослая ночная бабочка на стене. Рамка включает оба крыла с бахромой и видимую центральную часть тела; дополнительных целей нет.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "552486e81250d8714888bd761df1c12c1f677edf8f8716dc06b106fd66ca6c99",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/759076307.jpg",
+        "render/759076307_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.7322436849925706,
+          "left": 0.20196879643387816,
+          "top": 0.14316493313521544,
+          "width": 0.700148588410104
+        }
+      ],
+      "boxes_xyxy_sha256": "aab4c05833f5cf8dde142ae611e70bb82262501ef0c5db72ba02a0217550c20d",
+      "corrected_boxes": null,
+      "item_key": "bbox:761781912:0",
+      "photo_id": 761781912,
+      "reason": "Одна пёстрая бабочка на жёлтом цветке. Оба длинных усика, крылья, тело и две выступающие правые лапки включены.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "2f6d58e3efec192a72d1b071b410664104af5d8faea9e0080dbcf10e0bdc3c86",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/761781912.jpg",
+        "render/761781912_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762649767:0",
+      "photo_id": 762649767,
+      "reason": "Пустой ответ корректен: на ветке несколько цикадовых насекомых с крышевидными жилкованными крыльями и характерными ногами, не взрослые бабочки.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "f4e685feeb0983ae810c4b65d8fd3db2c70eb84cc5fc2e5b75a6cb21e17ddc0f",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/762649767.jpg",
+        "render/762649767_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.8200015064334963,
+          "left": 0.04988012625495075,
+          "top": 0.1302440360920083,
+          "width": 0.7559791681592637
+        }
+      ],
+      "boxes_xyxy_sha256": "30edbaa74dedb79e94db85160e40b92fb10f6af8ca28a43604d6395487d157c2",
+      "corrected_boxes": null,
+      "item_key": "bbox:431014562:0",
+      "photo_id": 431014562,
+      "reason": "Одна белая взрослая бабочка на листе. Видимые крылья, тело, лапки и длинные усики охвачены; существенного пропуска или среза не видно. Микросдвиги по размытому контуру не предлагаются.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "be5c592c79a86ede33652fbcf18700147821b08fc1718cb3dbdbcd8f47cf03a0",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/431014562.jpg",
+        "render/431014562_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.30630406926334086,
+          "left": 0.36908398975738943,
+          "top": 0.2802053937505181,
+          "width": 0.5083754899446331
+        }
+      ],
+      "boxes_xyxy_sha256": "d46913110e12565837b13840fd779c0de1ddfdb33e5de5d75238eeffaea62c11",
+      "corrected_boxes": null,
+      "item_key": "bbox:521325743:0",
+      "photo_id": 521325743,
+      "reason": "Одна чёрно-жёлтая взрослая бабочка среди розовых цветов. Рамка охватывает видимые крылья, тело и различимые придатки, включая хвостики.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "2833b445c94621f0fff9513cd5daf52b3c820176d59eb63aabf7c2fc8c79b1eb",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/521325743.jpg",
+        "render/521325743_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.6444986799537968,
+          "left": 0.2902711457612982,
+          "top": 0.19245726598525695,
+          "width": 0.4561403995495664
+        }
+      ],
+      "boxes_xyxy_sha256": "6f68d320b1a30d0f2e8c5a4b340405d6f71be33f36958cad95f3bfa21e4f5b93",
+      "corrected_boxes": null,
+      "item_key": "bbox:722511872:0",
+      "photo_id": 722511872,
+      "reason": "Одна небольшая взрослая голубянка сбоку на цветке. Рамка включает крылья, голову, усики и нижние лапки; дополнительных целей нет.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "cf7ed9dfbaa319302649367b1c43a4388146f92b611f21c56955c27e175f7b72",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/722511872.jpg",
+        "render/722511872_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": [
+        {
+          "left": 0.07631389488840892,
+          "top": 0.1857451403887689,
+          "width": 0.7278617710583154,
+          "height": 0.5953923686105111
+        }
+      ],
+      "item_key": "bbox:731145183:2",
+      "photo_id": 731145183,
+      "reason": "Текущий пустой ответ ревизии2 пропускает одну явную взрослую пальцекрылку. На заново просмотренном полном оригинале и нативной детали различимы характерные расщеплённые узкие крылья с чешуйчатым рисунком, T-образная поза, тело, длинные лапки и усики. Это подтверждённое визуальное несоответствие класса/наличия, а не только остаточная неопределённость. Предложена одна рамка по видимым частям; некоторые мелкие края размыты. Текущие человеческие accept не использованы как доказательство отсутствия объекта.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 2,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "d9ddfbf86f22227374ddc70ee29b423d69fca142e03f7905d039bcda276b1a7c",
+      "verdict": "missed_object",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": true,
+      "requires_fresh_independent_human_review": true,
+      "evidence": [
+        "paired/731145183.jpg",
+        "render/731145183_overlay.jpg",
+        "details/731145183_target_native.jpg",
+        "candidate_render/731145183_overlay.jpg"
+      ],
+      "candidate_path": "candidates/731145183.boxes.json",
+      "candidate_sha256": "667d3ead00ea133d67966faddcff0877cd31b2da6077c6de5f3c8c03b122fb13",
+      "candidate_overlay_viewed": true,
+      "geometry_edge_confidence": "medium because thin appendages and fringe are blurred; adult target presence is high confidence",
+      "confirmed_error_remains": true,
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.2058180925494047,
+          "left": 0.31886806348271163,
+          "top": 0.44688842518718547,
+          "width": 0.41241668814670257
+        }
+      ],
+      "boxes_xyxy_sha256": "e37738b14b8ec8a642451c43036f9fe35b9040f15f56934c92cffa7c76984927",
+      "corrected_boxes": [],
+      "item_key": "bbox:754969354:1",
+      "photo_id": 754969354,
+      "reason": "Текущая рамка ревизии1 выделяет зелёную цикадку: широкая клиновидная голова, продольно-жилкованные сложенные крылья и характерные прыгательные ноги. Это явно не взрослая бабочка; иных целей не видно. Предложен пустой список рамок.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "bde21b4371c6443efcabe5b9da7ae2e9a28c55a39d453a2b1eb4dee6e531ecd3",
+      "verdict": "extra_box",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": true,
+      "requires_fresh_independent_human_review": true,
+      "evidence": [
+        "paired/754969354.jpg",
+        "render/754969354_overlay.jpg",
+        "candidate_render/754969354_overlay.jpg"
+      ],
+      "candidate_path": "candidates/754969354.boxes.json",
+      "candidate_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "candidate_overlay_viewed": true,
+      "confirmed_error_remains": true,
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:762195567:0",
+      "photo_id": 762195567,
+      "reason": "Пустой ответ корректен: виден красный цветок на стебле и паутина, взрослых бабочек в кадре нет.",
+      "reviewed_by": "Codex assistant /root/deadlines",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "5c4dea2842d8a6618a19dfbdc355719975c9f4b6914613a8a5fcee6089baab1e",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "original_viewed": true,
+      "overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "actual_reaudit_of_current_revision": true,
+      "visual_view_method": "Fresh whole original and current overlay inspected side by side, max850x950 each; new native detail crops inspected where listed.",
+      "confidence": "high",
+      "needs_independent_review": false,
+      "requires_fresh_independent_human_review": false,
+      "evidence": [
+        "paired/762195567.jpg",
+        "render/762195567_overlay.jpg"
+      ],
+      "binding_check": {
+        "current": true,
+        "same_item": true,
+        "same_box_sha256": true,
+        "same_source_sha256": true,
+        "two_current_qualified_nonblocked_accepting_reviewers": true
+      }
+    }
+  ],
+  "snapshot_sha256": "08ee1ad17509f1842c982af49242d0c4cd00c68c6cde77933c497346193321e1",
+  "status": "actual_post_replacement_audit_with_three_confirmed_class_findings_and_one_local_uncertainty",
+  "created_at_utc": "2026-11-18T13:57:51.101061+00:00",
+  "database_modified": false,
+  "annotations_modified": false,
+  "api_used": false,
+  "model_predictions_used": false,
+  "reviewer_selection_checks": "Exactly two independent current accepting votes; completed review assignments; synced review role score>=0.8; no current QC block; not bbox author.",
+  "note": "Every original and current overlay viewed anew; accepted human decisions were not used as a visual verdict.",
+  "counts": {
+    "correct": 22,
+    "extra_box": 2,
+    "needs_review": 1,
+    "missed_object": 1
+  },
+  "validated_at_utc": "2026-11-18T13:58:43.065799+00:00",
+  "all_bindings_current": true
+}

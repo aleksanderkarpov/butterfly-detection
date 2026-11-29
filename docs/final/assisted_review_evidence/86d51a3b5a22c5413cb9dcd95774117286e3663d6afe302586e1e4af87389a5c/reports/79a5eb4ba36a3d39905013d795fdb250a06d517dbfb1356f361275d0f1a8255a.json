@@ -1,0 +1,623 @@
+{
+  "assigned_to": "root",
+  "audit_performed": true,
+  "audited_images": 19,
+  "instruction": "Save actual findings to a separate review_results.json after viewing. Keep all binding fields. Do not infer verdicts from rendering or human votes.",
+  "items": [
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.7250127836997994,
+          "left": 0.2620615473410814,
+          "top": 0.08417574637139598,
+          "width": 0.35595665975811325
+        }
+      ],
+      "boxes_xyxy_sha256": "a82c20b799ce282ba5ab43da03b2c5fdca6ddc794c0769fb52a2f9f45e0b6809",
+      "corrected_boxes": null,
+      "item_key": "bbox:751752044:1",
+      "photo_id": 751752044,
+      "reason": "Одна крупная бабочка; текущая рамка охватывает кончики крыльев, усики и видимые лапки.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "a8af83657a81fde0d3e4dea6369cc7ba18b4408d621edba1d473b0079519a8fd",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/751752044_overlay.jpg",
+          "sha256": "cbf0af9b4b2c7736ac100ff25c6b27f00f5722907307baa5cf50b8fab301b84b",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.5404688842518719,
+          "left": 0.22512407844648966,
+          "top": 0.2457837240702099,
+          "width": 0.5559258575330238
+        }
+      ],
+      "boxes_xyxy_sha256": "fb6f357f1a8cb34a11adee8a724f28eed25f47b93d283b62f251501b28197e74",
+      "corrected_boxes": null,
+      "item_key": "bbox:752203128:1",
+      "photo_id": 752203128,
+      "reason": "Одна раскрытая бабочка на земле; несмотря на расфокус, видимый силуэт целиком внутри тесной рамки.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "3d9994c44dcce9ba98434a9f840c609c19c789f94befabe466a38c039448644e",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/752203128_overlay.jpg",
+          "sha256": "09a106d380b781cab0126d00da1eb44e2025c6027b5b0c76daf94fddef0e8514",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.5714285714285714,
+          "left": 0.2223620725823369,
+          "top": 0.17479546884833227,
+          "width": 0.5739458779106357
+        }
+      ],
+      "boxes_xyxy_sha256": "e735194150c8ce9750919c23200c1de319b680ed04977799cfb36a78696b2119",
+      "corrected_boxes": null,
+      "item_key": "bbox:752666989:1",
+      "photo_id": 752666989,
+      "reason": "Один крупный мотылёк на сетке; рамка охватывает обе пары крыльев, голову и видимые тонкие части.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "8c616ffff0bb9f8e9833d0fa969c321d5134da3b1832efff7d5a3bf2c4560a53",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/752666989_overlay.jpg",
+          "sha256": "ea3d6990bebe7c640d70fa60e087423045daa0190ec5787f8a8ab50eb493338b",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.46886446886446886,
+          "left": 0.076171875,
+          "top": 0.24175824175824176,
+          "width": 0.8154296875
+        }
+      ],
+      "boxes_xyxy_sha256": "77582e8db5ce978bff757f50c017dbf2112ed73c7ae66755a78fb88cd060a1ce",
+      "corrected_boxes": null,
+      "item_key": "bbox:752848869:1",
+      "photo_id": 752848869,
+      "reason": "Один тёмный раскрытый мотылёк; рамка включает весь различимый силуэт, существенное обрезание не установлено.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "16a83d9c7158347e5c9607e24b0ce0e5acbfa7a17f05527b71be0cf163b53703",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/752848869_overlay.jpg",
+          "sha256": "074bc6f7986f0d3588c5a5b409baeead90b699f3485433942f75d448e975e4f2",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.542170260834208,
+          "left": 0.09746994297438007,
+          "top": 0.23735958853000955,
+          "width": 0.8060597462594732
+        }
+      ],
+      "boxes_xyxy_sha256": "cc6d32713b343995f372c819bbd585bd090fe716bdaf931cf016e6b3fb1ddf65",
+      "corrected_boxes": null,
+      "item_key": "bbox:754900916:1",
+      "photo_id": 754900916,
+      "reason": "Один светлый мотылёк; рамка включает крылья, длинный нижний усик и вытянутые вверх и влево лапки.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "42a21c1564b57b5f1692e1cacd94aab66eacdabcc8382d59ed43b8b87e5f3bad",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/754900916_overlay.jpg",
+          "sha256": "d2af554ae846febe2f3dfdaad29ad722cb8808b2e4820f0a87a261c335b793dd",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.6962890625,
+          "left": 0.014322916666666666,
+          "top": 0.1962890625,
+          "width": 0.9498180279482391
+        }
+      ],
+      "boxes_xyxy_sha256": "e2371e4617592a896fbb6ca1496d53934f62ad170600aa9d979e051dc6208010",
+      "corrected_boxes": null,
+      "item_key": "bbox:755320090:1",
+      "photo_id": 755320090,
+      "reason": "Один взрослый мотылёк; рамка включает оба длинных усика, крылья и видимые лапки.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "5b8631ca17fdd4242cc365044509ab492e0a2e38b78b91395d8096478002eefc",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/755320090_overlay.jpg",
+          "sha256": "b68cd2f52c3581a15c18f29005066ae7acd3392f0cc01306bcc72a3c703cec97",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:756172998:1",
+      "photo_id": 756172998,
+      "reason": "На коре виден нецелевой клоп с жёстким щитком; пустая разметка соответствует изображению.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "26db3d37d3f57396c32feba01d944b148039a4206ab690ac08ef04d9f58fe20d",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/756172998_overlay.jpg",
+          "sha256": "03178697ba90aaade4abbb886cb375948e0cb5a9fb219aa6f00fcf502d03c36e",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:757178232:1",
+      "photo_id": 757178232,
+      "reason": "На листе видна зелёная цикадка с клиновидным телом; бабочек и мотыльков нет.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "ae596d6c149b1840f2c74ff13d415516ecc501f230b20fc4ae029ab6311787a2",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/757178232_overlay.jpg",
+          "sha256": "1c97170d6c6f6b3e64a9ef2f61c1bbb7823eda808a065a8947dd14559d5ac590",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.9713876337404361,
+          "left": 0.24934639319512464,
+          "top": 0.011685282926230514,
+          "width": 0.47722502485547
+        }
+      ],
+      "boxes_xyxy_sha256": "40c465d8c59570e639bc518260ef99ca133ac8ce5f463c86b4be3274d38d1bca",
+      "corrected_boxes": null,
+      "item_key": "bbox:757336016:1",
+      "photo_id": 757336016,
+      "reason": "Один мотылёк на сетке. Исправленная нижняя граница включает бахрому крыла; рамка охватывает лапки и усики, существенной ошибки нет.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "94016fad6a4f690d15176307d04144037905b207c1f4287c37924bb24c942d8b",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/757336016_overlay.jpg",
+          "sha256": "360d583c33e3c83873b68f7b50dca3e0b25647d8719e186e7145223322fc88fa",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.4257659073055774,
+          "left": 0,
+          "top": 0.15308326787117046,
+          "width": 0.9147135416666666
+        }
+      ],
+      "boxes_xyxy_sha256": "3f72d74c48bd92d64444eec10c1e011b8149971a24da0f8f5f74f2690e6b8b66",
+      "corrected_boxes": null,
+      "item_key": "bbox:757582988:1",
+      "photo_id": 757582988,
+      "reason": "Одна жёлтая бабочка; рамка охватывает видимые крылья и усики, левая граница у края фотографии.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "7cda4846e655d2d4a626ef5400e417859e923a78bf1979e5e8318d690b356aaf",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/757582988_overlay.jpg",
+          "sha256": "6f6c0aba21fa0548bd76f1396dd1bfd695bee2d80d025017e967f65dd78fe344",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.1932443047918303,
+          "left": 0.3644278606965174,
+          "top": 0.5191476826394344,
+          "width": 0.123592563498298
+        }
+      ],
+      "boxes_xyxy_sha256": "2c6542a8da82b39298a1a0092c66e49ce947ac0e29f1345a07292291e05c88a2",
+      "corrected_boxes": null,
+      "item_key": "bbox:758676433:1",
+      "photo_id": 758676433,
+      "reason": "Один светлый мотылёк на сетке. Верхняя тёмная область является тенью; существенной ошибки рамки не найдено.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "ec402c0e427157e61b30f4c524453236892e5475123d2d2cf8c766e126af7039",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/758676433_overlay.jpg",
+          "sha256": "c86c640cf760cb1ca20ecd1017458b5a9a803bafa0bf86e314cb194fc71d9e1d",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.47265625,
+          "left": 0.09765625,
+          "top": 0.185546875,
+          "width": 0.6783854166666666
+        }
+      ],
+      "boxes_xyxy_sha256": "a6e9c43f6fb3aeb873e91ff13d40f75987cc8178fb021a015c0af515eca2e5b4",
+      "corrected_boxes": null,
+      "item_key": "bbox:761015673:1",
+      "photo_id": 761015673,
+      "reason": "Один взрослый мотылёк. После просмотра полного overlay и увеличенного оригинального фрагмента явного обрезания не найдено. Слева сохранена размытая светлая область; без надёжного отделения дальнего крыла от отражения не предлагаю ещё сужать рамку. Текущая геометрия остаётся кандидатом с остаточной неопределённостью.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "fbb5f208d6376aa3ca0e24c24923fae55ee61753c1a35963317374704ba73f0a",
+      "verdict": "needs_review",
+      "visual_uncertainty": true,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "medium",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/761015673_overlay.jpg",
+          "sha256": "4d9e44b15ad78e90d293a42429474fb1eb999c6c15aa9749849a466249baf456",
+          "kind": "actually_viewed_current_overlay"
+        },
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/details/761015673.jpg",
+          "sha256": "8f9d025e081bddec42c11727ada9bfd65545d603f7fdf765a5e2d76e11de08e8",
+          "kind": "actually_viewed_source_detail_2x"
+        }
+      ],
+      "unresolved_question": "Слева размытая светлая часть: дальнее крыло/лапка либо отражение, уверенно разделить по этому снимку нельзя."
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:763213550:1",
+      "photo_id": 763213550,
+      "reason": "Растения и жёлтый цветок, видимых взрослых чешуекрылых нет; пустая разметка верна.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "2692bce145e732f95cf6a93c1685e3ef275ef6e1afd9638ac06f66d71136e86a",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/763213550_overlay.jpg",
+          "sha256": "8cd25447a532960e0708964b757eab6567cb91345574b3911efbb23b33103a29",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:763253108:1",
+      "photo_id": 763253108,
+      "reason": "Растения и плоская жёлтая ловушка, взрослых чешуекрылых не найдено; рамки не нужны.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 1,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "01a50e4780988defee3f981cce62a9b7a99103fce66b5ed1261df71621c257f6",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/763253108_overlay.jpg",
+          "sha256": "b616930f72713683076b9a5315bede840e7d055856c4216cf20e3197f38da09a",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.8672640235669572,
+          "left": 0.08540183112919633,
+          "top": 0.057248066773045295,
+          "width": 0.8154628687690743
+        }
+      ],
+      "boxes_xyxy_sha256": "e2166c44c1ec398c938a138ceb6287366a7b78eba4ef2a99bb0cf69f3c2f9bc1",
+      "corrected_boxes": null,
+      "item_key": "bbox:537388812:0",
+      "photo_id": 537388812,
+      "reason": "Одна бабочка сбоку на цветке; текущая рамка включает хвост крыла, усики и видимые лапки.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "88f50a506cf9c11e5dc31554053bab79a4560a02956a43ce256b50783b807b47",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/537388812_overlay.jpg",
+          "sha256": "ecb206606dc7feafef2a218a7719002b7113d40eb63e920e75101caa88ce50e3",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.3509071374524746,
+          "left": 0.2624066168623266,
+          "top": 0.4004268910867046,
+          "width": 0.44738522003401815
+        }
+      ],
+      "boxes_xyxy_sha256": "116ca25e21e54e5901643b324113658378fd2975698b2b96244b077b7d7f2993",
+      "corrected_boxes": [
+        {
+          "left": 0.2624066168623266,
+          "top": 0.3947136563876652,
+          "width": 0.44738522003401815,
+          "height": 0.26607929515418505
+        }
+      ],
+      "item_key": "bbox:689185308:0",
+      "photo_id": 689185308,
+      "reason": "Бабочка частично закрыта цветком. Увеличенный фрагмент показывает нижний край видимого крыла около y=740, а исходная рамка тянется до y=852, включая большой участок только цветка. Предложена нижняя граница y=750 с небольшим запасом и верхняя y=448 для усика; скрытые части не достраиваются.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "8fa5ace921d24acb7ed9f03aa7eedb982f0bdd55e266c73d4dcf8671bad6778c",
+      "verdict": "boundary",
+      "visual_uncertainty": true,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "medium",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/689185308_overlay.jpg",
+          "sha256": "910f71274cf81728115045043eb16216d6bbb241e8643ab2331c13eccd60385d",
+          "kind": "actually_viewed_current_overlay"
+        },
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/details/689185308.jpg",
+          "sha256": "0cb44bc41b6498ad4c6446050d7a8ec2ce6bce1f264d135c64b18a22d1731285",
+          "kind": "actually_viewed_source_detail_2x"
+        },
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/candidates/689185308_overlay.jpg",
+          "sha256": "cb3d2aed05294d2fcf6a552df3dd879c3e4c251c7605c80cef79ba98d9b61929",
+          "kind": "actually_viewed_proposed_overlay"
+        }
+      ],
+      "proposed_boxes_xyxy_normalized": [
+        [
+          0.2624066168623266,
+          0.3947136563876652,
+          0.7097918368963447,
+          0.6607929515418502
+        ]
+      ],
+      "candidate_boxes_file": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/candidates/689185308.boxes.json",
+      "requires_fresh_independent_human_review": true,
+      "uncertainty_description": "Нижние части тела закрыты цветком; рамка ограничивается только видимыми частями.",
+      "proposed_overlay_viewed": true
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.10406229675332668,
+          "left": 0.4331241540543866,
+          "top": 0.44989365255145986,
+          "width": 0.37124927490376
+        }
+      ],
+      "boxes_xyxy_sha256": "2d00344b997d748b9dc8c3dc347bd531e45518be210ca842483f948a6691af03",
+      "corrected_boxes": null,
+      "item_key": "bbox:696505553:0",
+      "photo_id": 696505553,
+      "reason": "Одна жёлто-чёрная бабочка среди травы; на малодетальном снимке видимый силуэт охвачен рамкой.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "d0a4418e18541fa2101a55a53dea526352cf1df129eef8532817551d33fc09f3",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/696505553_overlay.jpg",
+          "sha256": "a950c13e2e59890000fcc70e0779789b988800923125d8b42f5d837f5f6e9afd",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [
+        {
+          "height": 0.2807810686868057,
+          "left": 0.14300616284137774,
+          "top": 0.28571664351349574,
+          "width": 0.6239747253433856
+        }
+      ],
+      "boxes_xyxy_sha256": "2437b8b135f7f14a6b64df0d48a191610ff99fd1eb5d0447a24d36e3c4da579f",
+      "corrected_boxes": null,
+      "item_key": "bbox:739307353:0",
+      "photo_id": 739307353,
+      "reason": "Одна оранжевая бабочка на земле; рамка включает оба усика и нижние края крыльев.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "87479335f59c8b301e540f6ef00fd96b31a5c7aacab22b39db31be03035454a9",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/739307353_overlay.jpg",
+          "sha256": "b20e4750e1f94b20d8ffb74cd7c58edec36cfd885c0a2b6d4c0d4f732eec3459",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    },
+    {
+      "boxes_before_audit": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "corrected_boxes": null,
+      "item_key": "bbox:750342929:0",
+      "photo_id": 750342929,
+      "reason": "Белое насекомое с прозрачными сетчатыми крыльями и длинными лапками, не взрослое чешуекрылое; пустая разметка соответствует видимым признакам.",
+      "reviewed_by": "Codex assistant (/root)",
+      "reviewer_kind": "assistant",
+      "revision": 0,
+      "source_or_overlay_viewed": true,
+      "source_sha256": "7d5449f792f55c5549351f2e8b79e95814546f0d1de3f81a92065b4ee57ee362",
+      "verdict": "correct",
+      "visual_uncertainty": false,
+      "overlay_full_resolution_viewed": true,
+      "source_full_resolution_viewed": false,
+      "confidence": "high",
+      "additional_evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_reaudit_005/render/750342929_overlay.jpg",
+          "sha256": "6679d552fa25af4c82f0648d850ae19244be7fe5ddf57eac6e78856cd1e4459c",
+          "kind": "actually_viewed_current_overlay"
+        }
+      ]
+    }
+  ],
+  "snapshot_sha256": "681631fdceceed233915eb71c3b773a85a48399a480d853167e4ac3256821637",
+  "status": "VISUAL_AUDIT_COMPLETED",
+  "completed_at_utc": "2026-11-18T14:08:46.182259+00:00",
+  "database_modified": false,
+  "annotations_modified": false,
+  "model_predictions_used": false,
+  "human_review_count_claimed_by_this_audit": 0
+}

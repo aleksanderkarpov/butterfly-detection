@@ -1,0 +1,51 @@
+{
+  "reviewer_kind": "assistant_visual_review",
+  "human_review": false,
+  "target_photo_id": 717180647,
+  "observation_id": 391403198,
+  "retrieved_utc": "2026-11-18T11:01:06.638236+00:00",
+  "observation_url": "https://www.inaturalist.org/observations/391403198",
+  "api_url": "https://api.inaturalist.org/v1/observations/391403198",
+  "description": null,
+  "comments": [],
+  "identification_text_comments": [],
+  "photos": [
+    {
+      "photo_id": 717180647,
+      "license_code": "cc0",
+      "source_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/717180647/original.jpg",
+      "original_dimensions": {
+        "width": 1542,
+        "height": 2048
+      },
+      "sha256": "436061168cb7c4dc3cf8d2c15fc7cb0743b10674c470c6491c8dde89f87e3995",
+      "local_path": "data/images/717180647.jpg"
+    },
+    {
+      "photo_id": 717180699,
+      "license_code": "cc0",
+      "source_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/717180699/original.jpg",
+      "original_dimensions": {
+        "width": 1542,
+        "height": 2048
+      },
+      "sha256": "559d9cc6de600d56c6c71cc83e3a0a479c71f0bc23500f4c2f4ed96611b506cd",
+      "local_path": "docs/preview/717180647_source_review_20261118/717180699_original.jpg"
+    },
+    {
+      "photo_id": 717181257,
+      "license_code": "cc0",
+      "source_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/717181257/original.jpg",
+      "original_dimensions": {
+        "width": 1536,
+        "height": 2048
+      },
+      "sha256": "824e92281c3ca73d84555ad77f997b78acf94bf76d36a5162416e587ca68b7dc",
+      "local_path": "docs/preview/717180647_source_review_20261118/717181257_original.jpg"
+    }
+  ],
+  "model_predictions_used": false,
+  "annotations_changed": false,
+  "database_changed": false,
+  "conclusion": "Second partially occluded butterfly is strongly supported by wing-like lobes with black spots and pale fringe below the flower. Adjacent images preserve the same features while upper butterfly changes wing position. No frame fully reveals the lower body/head; series reinforces, but is not a fully unobscured confirmation. Recommend candidate second bbox and fresh independent human review, not automatic final acceptance."
+}

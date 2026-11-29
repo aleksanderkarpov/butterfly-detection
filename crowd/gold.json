@@ -1,0 +1,316 @@
+{
+  "verified": true,
+  "verified_by": "Codex assistant visual review of source photographs, 2026-11-16",
+  "annotation_provenance": "AI-assisted visual annotation, not independent human crowd review. These five examples are disjoint from main and Contest datasets. Team should inspect before paid exam launch.",
+  "created_at": "2026-11-16T20:03:48.302119+00:00",
+  "bbox": [
+    {
+      "key": "gold-b1",
+      "photo_id": 764266647,
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764266647/original.jpg",
+      "width": 2048,
+      "height": 1365,
+      "boxes": [
+        [
+          0.1494141,
+          0.1684982,
+          0.7446289,
+          0.9589744
+        ]
+      ],
+      "pixel_boxes": [
+        [
+          306,
+          230,
+          1525,
+          1309
+        ]
+      ],
+      "observation_url": "https://www.inaturalist.org/observations/415088801",
+      "license": "cc0",
+      "sha256": "43f11aa6f2dead8f45890757b6e39c79a9b8d31e0bbeeff82137147145961ce3",
+      "local_path": "../../data/supplementary/images/764266647.jpg",
+      "annotation_method": "assistant_visual_review",
+      "note": "Одна взрослая бабочка, включены оба усика и видимые лапки."
+    },
+    {
+      "key": "gold-b2",
+      "photo_id": 764266938,
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764266938/original.jpg",
+      "width": 2048,
+      "height": 1829,
+      "boxes": [
+        [
+          0.3300781,
+          0.3635867,
+          0.7402344,
+          0.7676326
+        ]
+      ],
+      "pixel_boxes": [
+        [
+          676,
+          665,
+          1516,
+          1404
+        ]
+      ],
+      "observation_url": "https://www.inaturalist.org/observations/415089030",
+      "license": "cc0",
+      "sha256": "0cb7837cebed4f5c7b2b0a7a33ea234c4cc083498045c08b5d70de35a99a8b98",
+      "local_path": "../../data/supplementary/images/764266938.jpg",
+      "annotation_method": "assistant_visual_review",
+      "note": "Одна взрослая бабочка на земле; муравей внизу справа не размечается."
+    },
+    {
+      "key": "gold-b3",
+      "photo_id": 764272983,
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764272983/original.jpg",
+      "width": 1535,
+      "height": 2048,
+      "boxes": [
+        [
+          0.2032573,
+          0.0507812,
+          0.8130293,
+          0.9550781
+        ]
+      ],
+      "pixel_boxes": [
+        [
+          312,
+          104,
+          1248,
+          1956
+        ]
+      ],
+      "observation_url": "https://www.inaturalist.org/observations/415092150",
+      "license": "cc0",
+      "sha256": "cb22dc1899c61f2e03941dca1aa7ca7c922f799215d06404441930181d4b7b18",
+      "local_path": "../../data/supplementary/images/764272983.jpg",
+      "annotation_method": "assistant_visual_review",
+      "note": "Взрослая бабочка рядом с пустой оболочкой куколки; оболочка отдельно не размечается. Рамка включает видимые лапки и усик."
+    },
+    {
+      "key": "gold-b4",
+      "photo_id": 764145911,
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764145911/original.jpg",
+      "width": 1536,
+      "height": 2048,
+      "boxes": [
+        [
+          0.0794271,
+          0.328125,
+          0.9492188,
+          0.84375
+        ]
+      ],
+      "pixel_boxes": [
+        [
+          122,
+          672,
+          1458,
+          1728
+        ]
+      ],
+      "observation_url": "https://www.inaturalist.org/observations/415030143",
+      "license": "cc0",
+      "sha256": "5c16e2f766f73112e18f3cf51ed04012a452746b24db3741d39b64540573b5dc",
+      "local_path": "../../data/supplementary/images/764145911.jpg",
+      "annotation_method": "assistant_visual_review",
+      "note": "Взрослая ночная бабочка; включены видимые тонкие конечности."
+    },
+    {
+      "key": "gold-b5",
+      "photo_id": 764367055,
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764367055/original.jpg",
+      "width": 1840,
+      "height": 1380,
+      "boxes": [],
+      "pixel_boxes": [],
+      "observation_url": "https://www.inaturalist.org/observations/415138159",
+      "license": "cc0",
+      "sha256": "b6a6f5744f627d74745af4560244fb70d707f133a2ed95646a12e8c94414bf0d",
+      "local_path": "../../data/supplementary/images/764367055.jpg",
+      "annotation_method": "assistant_visual_review",
+      "note": "На фотографии стрекоза, взрослых бабочек не видно; подтверждён пустой ответ."
+    }
+  ],
+  "review": [
+    {
+      "key": "gold-r1",
+      "photo_id": 764266647,
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764266647/original.jpg",
+      "width": 2048,
+      "height": 1365,
+      "boxes": [
+        [
+          0.1494141,
+          0.1684982,
+          0.7446289,
+          0.9589744
+        ]
+      ],
+      "pixel_boxes": [
+        [
+          306,
+          230,
+          1525,
+          1309
+        ]
+      ],
+      "observation_url": "https://www.inaturalist.org/observations/415088801",
+      "license": "cc0",
+      "sha256": "43f11aa6f2dead8f45890757b6e39c79a9b8d31e0bbeeff82137147145961ce3",
+      "local_path": "../../data/supplementary/images/764266647.jpg",
+      "annotation_method": "assistant_visual_review",
+      "note": "Одна взрослая бабочка, включены оба усика и видимые лапки.",
+      "candidate_boxes": [
+        [
+          0.1494141,
+          0.1684982,
+          0.7446289,
+          0.9589744
+        ]
+      ],
+      "candidate_status": "ok",
+      "expected_decision": "accept"
+    },
+    {
+      "key": "gold-r2",
+      "photo_id": 764266938,
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764266938/original.jpg",
+      "width": 2048,
+      "height": 1829,
+      "boxes": [
+        [
+          0.3300781,
+          0.3635867,
+          0.7402344,
+          0.7676326
+        ]
+      ],
+      "pixel_boxes": [
+        [
+          676,
+          665,
+          1516,
+          1404
+        ]
+      ],
+      "observation_url": "https://www.inaturalist.org/observations/415089030",
+      "license": "cc0",
+      "sha256": "0cb7837cebed4f5c7b2b0a7a33ea234c4cc083498045c08b5d70de35a99a8b98",
+      "local_path": "../../data/supplementary/images/764266938.jpg",
+      "annotation_method": "assistant_visual_review",
+      "note": "Одна взрослая бабочка на земле; муравей внизу справа не размечается.",
+      "candidate_boxes": [],
+      "candidate_status": "empty",
+      "expected_decision": "rework",
+      "review_error": "Пропущена единственная бабочка."
+    },
+    {
+      "key": "gold-r3",
+      "photo_id": 764272983,
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764272983/original.jpg",
+      "width": 1535,
+      "height": 2048,
+      "boxes": [
+        [
+          0.2032573,
+          0.0507812,
+          0.8130293,
+          0.9550781
+        ]
+      ],
+      "pixel_boxes": [
+        [
+          312,
+          104,
+          1248,
+          1956
+        ]
+      ],
+      "observation_url": "https://www.inaturalist.org/observations/415092150",
+      "license": "cc0",
+      "sha256": "cb22dc1899c61f2e03941dca1aa7ca7c922f799215d06404441930181d4b7b18",
+      "local_path": "../../data/supplementary/images/764272983.jpg",
+      "annotation_method": "assistant_visual_review",
+      "note": "Взрослая бабочка рядом с пустой оболочкой куколки; оболочка отдельно не размечается. Рамка включает видимые лапки и усик.",
+      "candidate_boxes": [
+        [
+          0.2032573,
+          0.0507812,
+          0.8130293,
+          0.9550781
+        ],
+        [
+          0.09,
+          0.26,
+          0.43,
+          0.59
+        ]
+      ],
+      "candidate_status": "ok",
+      "expected_decision": "rework",
+      "review_error": "Лишняя рамка на оболочке куколки."
+    },
+    {
+      "key": "gold-r4",
+      "photo_id": 764145911,
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764145911/original.jpg",
+      "width": 1536,
+      "height": 2048,
+      "boxes": [
+        [
+          0.0794271,
+          0.328125,
+          0.9492188,
+          0.84375
+        ]
+      ],
+      "pixel_boxes": [
+        [
+          122,
+          672,
+          1458,
+          1728
+        ]
+      ],
+      "observation_url": "https://www.inaturalist.org/observations/415030143",
+      "license": "cc0",
+      "sha256": "5c16e2f766f73112e18f3cf51ed04012a452746b24db3741d39b64540573b5dc",
+      "local_path": "../../data/supplementary/images/764145911.jpg",
+      "annotation_method": "assistant_visual_review",
+      "note": "Взрослая ночная бабочка; включены видимые тонкие конечности.",
+      "candidate_boxes": [
+        [
+          0.0794271,
+          0.328125,
+          0.9492188,
+          0.84375
+        ]
+      ],
+      "candidate_status": "ok",
+      "expected_decision": "accept"
+    },
+    {
+      "key": "gold-r5",
+      "photo_id": 764367055,
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764367055/original.jpg",
+      "width": 1840,
+      "height": 1380,
+      "boxes": [],
+      "pixel_boxes": [],
+      "observation_url": "https://www.inaturalist.org/observations/415138159",
+      "license": "cc0",
+      "sha256": "b6a6f5744f627d74745af4560244fb70d707f133a2ed95646a12e8c94414bf0d",
+      "local_path": "../../data/supplementary/images/764367055.jpg",
+      "annotation_method": "assistant_visual_review",
+      "note": "На фотографии стрекоза, взрослых бабочек не видно; подтверждён пустой ответ.",
+      "candidate_boxes": [],
+      "candidate_status": "empty",
+      "expected_decision": "accept"
+    }
+  ]
+}

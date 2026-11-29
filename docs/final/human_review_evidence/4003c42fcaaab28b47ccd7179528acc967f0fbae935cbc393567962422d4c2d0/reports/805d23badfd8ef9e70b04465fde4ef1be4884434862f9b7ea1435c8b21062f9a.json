@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "assigned_to": "deadlines",
+  "audit_performed": true,
+  "audited_images": 1,
+  "snapshot_file": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_tail_manual_001/snapshot.json",
+  "snapshot_sha256": "c92cc086e87ece7cdb2724c49ceed92b6206970049d82976cbbf1de3cd3b5307",
+  "reviewed_at_utc": "2026-11-18T14:22:15.719621+00:00",
+  "reviewer_kind": "assistant",
+  "not_human_adjudication": true,
+  "model_predictions_used": false,
+  "database_modified": false,
+  "annotations_modified": false,
+  "proposal_visual_qa_complete": true,
+  "is_gold": false,
+  "final_human_resolution": null,
+  "items": [
+    {
+      "photo_id": 693240017,
+      "item_key": "bbox:693240017:1",
+      "revision": 1,
+      "source_sha256": "3cd36333d0061869f231a112453dcf6592fcbcf26104f85f5041b04a60870f2b",
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/693240017.jpg",
+      "snapshot_file": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_tail_manual_001/snapshot.json",
+      "snapshot_sha256": "c92cc086e87ece7cdb2724c49ceed92b6206970049d82976cbbf1de3cd3b5307",
+      "boxes_xyxy_sha256": "dadc8b1caf93f1e28cbce7d8f07ba1269920cbd906e1e1a9256af87f1aeabc77",
+      "original_boxes_sha256": "dadc8b1caf93f1e28cbce7d8f07ba1269920cbd906e1e1a9256af87f1aeabc77",
+      "boxes_before_audit": [
+        {
+          "height": 0.9948415622697127,
+          "left": 0.008786343352227525,
+          "top": 0.0,
+          "width": 0.9730398872218355
+        }
+      ],
+      "boxes_before_audit_format": "normalized_ltwh",
+      "current_boxes_xyxy_normalized": [
+        [
+          0.008786343352227525,
+          0.0,
+          0.981826230574063,
+          0.9948415622697127
+        ]
+      ],
+      "corrected_boxes": null,
+      "verdict": "correct",
+      "reason": "Одна взрослая пальцекрылка на ткани. На полном исходнике отчётливо видны перистые разделённые крылья, тело и очень длинные усики и лапки: верхняя тонкая часть доходит до верхнего края кадра, нижняя лапка — почти до нижнего. Поэтому рамка почти во весь кадр обоснована, а форма насекомого не исключает его из класса взрослых ночных бабочек. Существенного обрезания или лишнего поля не обнаружено. Для решения капитана предлагается сохранить текущую геометрию; это предложение ассистента, не человеческое принятие.",
+      "confidence": "high",
+      "visual_uncertainty": false,
+      "reviewer_kind": "assistant",
+      "reviewed_by": "Codex assistant (/root/deadlines)",
+      "reviewed_at_utc": "2026-11-18T14:22:15.719621+00:00",
+      "source_or_overlay_viewed": true,
+      "full_frame_original_and_overlay_viewed": true,
+      "source_full_resolution_viewed": true,
+      "view_method": "Actual whole-frame original and current overlay viewed side-by-side, scaled to fit; 693240017 additionally inspected as full original.",
+      "requires_independent_human_resolution": true,
+      "final_human_resolution": null,
+      "human_review_count_claimed_by_this_audit": 0,
+      "is_gold": false,
+      "applied": false,
+      "model_predictions_used": false,
+      "evidence_files": [
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_tail_manual_001/paired/693240017.jpg",
+          "sha256": "d5cf51ac08f9c653dd60fe5b40095d036672f728197fa141ee1eb780b81d24df"
+        },
+        {
+          "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_tail_manual_001/render/693240017_overlay.jpg",
+          "sha256": "84240611f824c4ec5ef126c709601f67f807fd5b8e5c188077c44384697dbfae"
+        }
+      ],
+      "proposed_boxes_xyxy_normalized": [
+        [
+          0.008786343352227525,
+          0.0,
+          0.981826230574063,
+          0.9948415622697127
+        ]
+      ],
+      "proposal_changes_geometry": false,
+      "candidate_boxes_file": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/preview/final_tail_manual_001/693240017.boxes.json",
+      "candidate_boxes_file_sha256": "0aab816a1cc198799e5c9096b82791556cd4c7abe17ab81e043035d68a6c2427",
+      "proposed_boxes_sha256": "dadc8b1caf93f1e28cbce7d8f07ba1269920cbd906e1e1a9256af87f1aeabc77",
+      "proposed_overlay_viewed": true
+    }
+  ]
+}

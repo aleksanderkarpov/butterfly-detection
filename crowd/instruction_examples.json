@@ -1,0 +1,62 @@
+{
+  "annotation_method": "assistant_visual_review",
+  "usage": "instruction illustrations only, not exam/control gold",
+  "examples": [
+    {
+      "photo_id": 763478388,
+      "width": 601,
+      "height": 649,
+      "pixel_boxes": [
+        [
+          27,
+          138,
+          550,
+          574
+        ]
+      ]
+    },
+    {
+      "photo_id": 760750840,
+      "width": 564,
+      "height": 568,
+      "pixel_boxes": [
+        [
+          145,
+          90,
+          444,
+          371
+        ],
+        [
+          151,
+          308,
+          444,
+          568
+        ]
+      ],
+      "note": "Illustrates overlap and clipped antennae; not strict exam gold"
+    },
+    {
+      "photo_id": 764366475,
+      "width": 1840,
+      "height": 1380,
+      "pixel_boxes": [],
+      "note": "Dragonfly, not a target"
+    },
+    {
+      "photo_id": 764364139,
+      "width": 1536,
+      "height": 2048,
+      "pixel_boxes": [],
+      "note": "Cone, fingers, plants; no target"
+    },
+    {
+      "photo_id": 763918593,
+      "width": 2048,
+      "height": 1536,
+      "annotation_type": "ambiguity_example",
+      "boxes": null,
+      "pixel_boxes": null,
+      "note": "Adult moth is a target; a thin leg blends with the stone. Choose uncertain and explain the location if the visible boundary cannot be determined. No box is asserted; not an empty annotation and not exam/control gold."
+    }
+  ]
+}

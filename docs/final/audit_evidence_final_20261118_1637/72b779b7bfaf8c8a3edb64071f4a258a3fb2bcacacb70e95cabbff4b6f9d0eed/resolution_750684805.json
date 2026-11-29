@@ -1,0 +1,49 @@
+{
+  "photo_id": 750684805,
+  "item_key": "bbox:750684805:0",
+  "revision": 0,
+  "source_sha256": "3d72d5f10f741c89c7fd72ad9701ebc152d5920a8b96cd93aa4beaa591d811b4",
+  "boxes_xyxy_sha256": "60f9adfe20fdd1a1d6ba9da7cafe1a31d32f8771efdd7c0a6dcbdb30a4d8fe8e",
+  "schema_version": 2,
+  "kind": "ambiguity_resolution",
+  "boxes_xyxy_normalized": [
+    [
+      0.3313658261360184,
+      0.07295937154780902,
+      0.9007855561824574,
+      0.9166564379526206
+    ]
+  ],
+  "recorded_by": "Codex assistant (/root)",
+  "reviewer_kind": "assistant",
+  "recorded_at_utc": "2026-11-18T14:10:51.257640+00:00",
+  "decision": "retain_current_boxes_with_remaining_uncertainty",
+  "confirmed_error_remains": false,
+  "reason": "Сохраняю текущую геометрию с остаточной неопределённостью после фактического повторного визуального разбора и двух независимых человеческих принятий. Подтверждённой ошибки не установлено. Класс длинноусого бурого насекомого: моль или ручейник? Фотография остаётся в полном эталоне и метриках; это решение не доказывает правильность спорного признака.",
+  "unresolved_question": "Класс длинноусого бурого насекомого: моль или ручейник?",
+  "uncertainty_type": "class",
+  "final_consensus_event_id": 2643,
+  "history_event_ids": [
+    724,
+    1832,
+    2077,
+    2507,
+    2642,
+    2643
+  ],
+  "history_anchor": {
+    "id": 3164,
+    "at": "2026-11-18T14:10:50.536412+00:00",
+    "kind": "payment_accepted"
+  },
+  "raw_assignments_file": {
+    "path": "docs/preview/ambiguity_source_20261118_141051/raw_assignments.jsonl",
+    "sha256": "d07c0e2246602f0148b561ec26116ea17521a144f1dce561b45d596978b18d1f"
+  },
+  "visual_report_files": [
+    {
+      "path": "docs/preview/final_reaudit_002/review_results.json",
+      "sha256": "5df47d3ad12d4b82c8bc728ac37191ee8838556e0954376513fe6fa6364cc11c"
+    }
+  ]
+}

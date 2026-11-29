@@ -1,0 +1,13 @@
+{
+  "selection_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/models/selection_improved_20261119.json",
+  "selection_sha256": "44f11e8984a5f4782f32541375d6881e89e460da578ca2ff81ff0004734ea08e",
+  "selected": "owlv2_threshold_045_20261119",
+  "cache_dir": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/models/cache",
+  "validation": {
+    "count": 400,
+    "bytes": 41312,
+    "errors": 0
+  },
+  "predictions_sha256": "26175385458a6336e2cbd673f9768df85b05b3ea94b569d68e62ebcb9e6d9ef6",
+  "automatic_predictions_only": true
+}

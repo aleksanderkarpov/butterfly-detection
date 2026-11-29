@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "kind": "human_review_draft",
+  "packet_id": "9df04cd3-1946-496b-879c-a0745bddeff8",
+  "packet_sha256": "88bec75a9880e3dd9ad3020d94e24348d002c61dcb481f3a813dae227a74c557",
+  "reviewer": "тимофец",
+  "reviewer_kind": "human",
+  "exported_at_utc": "2026-11-18T16:11:15.823Z",
+  "answers": [
+    {
+      "photo_id": 179539788,
+      "item_key": "bbox:179539788:1",
+      "source_sha256": "7172bdc5cc9d3400da66fc1dd7f7685fb2cc0427d28ba997fc75f5773f53ecd2",
+      "current_boxes_sha256": "2ec56fbc2e2c8513db18b816f4803f2dd327e470939e0eb6165446c51f6f1f1e",
+      "proposed_boxes_sha256": "2ec56fbc2e2c8513db18b816f4803f2dd327e470939e0eb6165446c51f6f1f1e",
+      "source_or_overlay_viewed": true,
+      "decision": "keep_current",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T14:33:41.409Z"
+    },
+    {
+      "photo_id": 422385034,
+      "item_key": "bbox:422385034:0",
+      "source_sha256": "18d2c40c753829da63562f343a1bebfb439b2be905568aae85c3d10604f95912",
+      "current_boxes_sha256": "36a7aea091c0552c29bca82ff6f4797e088ce650be231bd1ec56cc94577d397a",
+      "proposed_boxes_sha256": "565b401f0ddc513fd3d765505d18fc578c57e8026564805b6e48fbfcec525e2a",
+      "source_or_overlay_viewed": false,
+      "decision": "accept_proposed",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:04:33.369Z"
+    },
+    {
+      "photo_id": 486360253,
+      "item_key": "bbox:486360253:0",
+      "source_sha256": "3a0bec42d2f16e57a4fe1ecdb1065845733a72190ce74585eefbfa1cc9d5a1f8",
+      "current_boxes_sha256": "e97522fa2ae09428dad33d5ce5d9f33eb9c2b2a7139d561ac4b71f84c05840e4",
+      "proposed_boxes_sha256": "ff5b207ad07d1e724417f57e6ee9686819ddd2f7ca238c6562c98e6ece3277f2",
+      "source_or_overlay_viewed": false,
+      "decision": "accept_proposed",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:04:39.011Z"
+    },
+    {
+      "photo_id": 529652691,
+      "item_key": "bbox:529652691:0",
+      "source_sha256": "793307ca1d68518357d094f83a9a4f249e6e2914a014fc6cf61055ec6ef7918d",
+      "current_boxes_sha256": "347269e98ea6d1437fff69852d0ff93c204970422e240198f9dcd7e04b20e07e",
+      "proposed_boxes_sha256": "f28cb83b853524e179b1fd7d26d37ca3429e0a10ac33464bf33f2fa33722dda2",
+      "source_or_overlay_viewed": false,
+      "decision": "accept_proposed",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:04:42.804Z"
+    },
+    {
+      "photo_id": 549346597,
+      "item_key": "bbox:549346597:0",
+      "source_sha256": "09adef8e818ff64af0fb3aa4d156a2d0ed52726861eb9ba1b1c6f22c4ad2d6d2",
+      "current_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "proposed_boxes_sha256": "225a21aa512c7937f410a26d44e6aa9b7331365f6472ddf038dc40e1625ce14f",
+      "source_or_overlay_viewed": false,
+      "decision": "accept_proposed",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:02:30.608Z"
+    },
+    {
+      "photo_id": 553175571,
+      "item_key": "bbox:553175571:0",
+      "source_sha256": "1d9eaedf6726604c43373fb40ce40b03e5b6c6dcbe1fe4fb3bd1e7caa2049883",
+      "current_boxes_sha256": "5515e047cd3893884b5732ab916dc07e4701c56ca1727c534581acaa9711efce",
+      "proposed_boxes_sha256": "9994449b1ca79ae56bf70ca93bf24cf63031d3b12b35311b14ad0b7dc1e38fa4",
+      "source_or_overlay_viewed": false,
+      "decision": "accept_proposed",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:04:46.363Z"
+    },
+    {
+      "photo_id": 689775907,
+      "item_key": "bbox:689775907:0",
+      "source_sha256": "67ca7614eeeb5d5ba3a61fb5788bb7004e3996468e231bbb44b55f19a8ef5fcd",
+      "current_boxes_sha256": "611deaebfa581dedd819a2d297ba09d7e59d108d01b489883648c21f75b6a6b8",
+      "proposed_boxes_sha256": "611deaebfa581dedd819a2d297ba09d7e59d108d01b489883648c21f75b6a6b8",
+      "source_or_overlay_viewed": false,
+      "decision": "keep_current",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:03:34.107Z"
+    },
+    {
+      "photo_id": 700954448,
+      "item_key": "bbox:700954448:1",
+      "source_sha256": "e32d1068b46e6968f0de9940077f14c3316639c85bc54774a78a1249aae13034",
+      "current_boxes_sha256": "22da7d8b29f8b4777fdf2c3201bb984257375b4f8251c2fa0f80487e8ae97399",
+      "proposed_boxes_sha256": "22da7d8b29f8b4777fdf2c3201bb984257375b4f8251c2fa0f80487e8ae97399",
+      "source_or_overlay_viewed": true,
+      "decision": "keep_current",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:03:49.492Z"
+    },
+    {
+      "photo_id": 704486620,
+      "item_key": "bbox:704486620:1",
+      "source_sha256": "7b86bb9990e62c7bf751285fb78096e7fd2d37c5c0d69a89514e949efd5833ec",
+      "current_boxes_sha256": "c9c5f963937cdfbee82bf31bc70fab75f18bec75d1100441fdf304bd84c919e4",
+      "proposed_boxes_sha256": "c9c5f963937cdfbee82bf31bc70fab75f18bec75d1100441fdf304bd84c919e4",
+      "source_or_overlay_viewed": false,
+      "decision": "keep_current",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:04:02.249Z"
+    },
+    {
+      "photo_id": 731145183,
+      "item_key": "bbox:731145183:2",
+      "source_sha256": "d9ddfbf86f22227374ddc70ee29b423d69fca142e03f7905d039bcda276b1a7c",
+      "current_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "proposed_boxes_sha256": "da64a8c114258b598da363bff72bb53d2f3fbc826151215b387183bd43202821",
+      "source_or_overlay_viewed": false,
+      "decision": "accept_proposed",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:02:43.748Z"
+    },
+    {
+      "photo_id": 752850094,
+      "item_key": "bbox:752850094:1",
+      "source_sha256": "25798b7ce59d1b9ff4421c2495f443bdacbf8e7f4b9eeb78a6fd27b4fa364bcd",
+      "current_boxes_sha256": "793b3446069a111fc027f55f38e7951136713a2122f9e0c78a87d1155d2bd254",
+      "proposed_boxes_sha256": "793b3446069a111fc027f55f38e7951136713a2122f9e0c78a87d1155d2bd254",
+      "source_or_overlay_viewed": false,
+      "decision": "uncertain",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:04:08.609Z"
+    },
+    {
+      "photo_id": 753006255,
+      "item_key": "bbox:753006255:0",
+      "source_sha256": "f29f9a77157fd1b4fdf25d2d78ca94b80056bd82b40774c872008fef343cd081",
+      "current_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "proposed_boxes_sha256": "eeb2160dc06bd221fcfdad0a4ef057fba07afe44cdd0f0956e512deb409c62c4",
+      "source_or_overlay_viewed": false,
+      "decision": "reject",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:02:59.938Z"
+    },
+    {
+      "photo_id": 754969354,
+      "item_key": "bbox:754969354:1",
+      "source_sha256": "bde21b4371c6443efcabe5b9da7ae2e9a28c55a39d453a2b1eb4dee6e531ecd3",
+      "current_boxes_sha256": "e37738b14b8ec8a642451c43036f9fe35b9040f15f56934c92cffa7c76984927",
+      "proposed_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_or_overlay_viewed": false,
+      "decision": "keep_current",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:03:06.468Z"
+    },
+    {
+      "photo_id": 760381149,
+      "item_key": "bbox:760381149:0",
+      "source_sha256": "3697f45bf38033e1b2d5cf74b02dfc1b12babbb5932baab150fe7cdc7b56fc6c",
+      "current_boxes_sha256": "b15ccca853d6bc37c42aea2551847ce50e23b9c4bafc62a732f2789da308020f",
+      "proposed_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_or_overlay_viewed": false,
+      "decision": "keep_current",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:03:18.958Z"
+    },
+    {
+      "photo_id": 761378913,
+      "item_key": "bbox:761378913:0",
+      "source_sha256": "efe157f4824bd5d7a362992f07d95e1332f5f53dafffcae12e729e5fb28c9310",
+      "current_boxes_sha256": "3760e62a51fdb4a86c4181f56e729164a15513f7dfe7283d998961f57c87cb2d",
+      "proposed_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_or_overlay_viewed": false,
+      "decision": "keep_current",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:03:23.724Z"
+    },
+    {
+      "photo_id": 763175862,
+      "item_key": "bbox:763175862:1",
+      "source_sha256": "eeb3b44a2baf95b863eff51adced9c579860e43b18f30ce98fe6ebf567d1cd84",
+      "current_boxes_sha256": "c5f066e4bb06dcce60b68dd70f2015949cb1f5e664717b247d0aae45da02511a",
+      "proposed_boxes_sha256": "c5f066e4bb06dcce60b68dd70f2015949cb1f5e664717b247d0aae45da02511a",
+      "source_or_overlay_viewed": false,
+      "decision": "uncertain",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:04:14.282Z"
+    },
+    {
+      "photo_id": 763252796,
+      "item_key": "bbox:763252796:1",
+      "source_sha256": "30bc8297a52ef65c262c1f2ce55ffd79c27906847df80994f54e4326286a279b",
+      "current_boxes_sha256": "84b337b0340fd4d8a3583455ec73c78df986134b8a751137db12ac0df972b20f",
+      "proposed_boxes_sha256": "84b337b0340fd4d8a3583455ec73c78df986134b8a751137db12ac0df972b20f",
+      "source_or_overlay_viewed": false,
+      "decision": "reject",
+      "comment": "",
+      "recorded_at_utc": "2026-11-18T16:04:26.507Z"
+    }
+  ]
+}

@@ -1,0 +1,2378 @@
+{
+  "annotations_modified": false,
+  "assigned_photo_ids": [
+    717836986,
+    728896065,
+    701391854,
+    422092310,
+    424214672,
+    433046281,
+    673218044,
+    708076937,
+    710264383,
+    713875015,
+    71442224,
+    735908013,
+    747198694,
+    754910405,
+    760115735,
+    698121088,
+    703674208,
+    722057196,
+    732157139,
+    750953020,
+    751005602,
+    751558886,
+    751596760,
+    753062103
+  ],
+  "assigned_to": "deadlines",
+  "audit_performed": false,
+  "database_access": "mode=ro; query_only; single read transaction; no WAL checkpoint",
+  "database_modified": false,
+  "database_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/crowd/run/state.sqlite",
+  "items": [
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.463607283259405,
+            "left": 0.22646739719517076,
+            "top": 0.1801494081348594,
+            "width": 0.5896835082877535
+          }
+        ],
+        "error": null,
+        "photo_id": 717836986
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9d26f5ff8931d16ba6ee",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "0bb7304ece24c8601b19b1cd60183021"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.22646739719517076,
+          0.1801494081348594,
+          0.8161509054829242,
+          0.6437566913942644
+        ]
+      ],
+      "boxes_xyxy_sha256": "4093e309b1c9695b075d8080c0b71c12a663ce5b253ae719b7e1ef16d679df46",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda69af5ff8931d16d8da9",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda69af5ff8931d16d8da9",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "1ea4f2d45c487604e2d13fb5599e5cb1"
+          },
+          "decision": "accept",
+          "item_key": "bbox:717836986:1",
+          "reason": "верно все",
+          "worker": "1ea4f2d45c487604e2d13fb5599e5cb1"
+        },
+        {
+          "assignment_id": "000068cdac--6afda65e743be06b822d7d19",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda65e743be06b822d7d19",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+          },
+          "decision": "accept",
+          "item_key": "bbox:717836986:1",
+          "reason": "Все правильно",
+          "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:717836986:1",
+      "phase": "main",
+      "photo_id": 717836986,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/717836986.jpg",
+      "source_sha256": "ed9a90c2e59cc5b7f85b6856fbec59abeab597c80fd9fea3816972eef3c78f30",
+      "source_taxon_group": "Lepidoptera_other",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.08915635796277721,
+            "left": 0.4584949253238716,
+            "top": 0.4986069319068316,
+            "width": 0.28781252578595595
+          },
+          {
+            "height": 0.09034510940228091,
+            "left": 0.4664163709877053,
+            "top": 0.32148296742078086,
+            "width": 0.2218004785873422
+          },
+          {
+            "height": 0.07191745837164165,
+            "left": 0.28452668275677123,
+            "top": 0.3461770633085374,
+            "width": 0.16370649998968584
+          },
+          {
+            "height": 0.04279385952692727,
+            "left": 0.25944262227448067,
+            "top": 0.41155657091912073,
+            "width": 0.2006724838583246
+          }
+        ],
+        "error": null,
+        "photo_id": 728896065
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9d79c203f934144f06e1",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "874570557fddf4de3660ceb2d7cd6509"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.4584949253238716,
+          0.4986069319068316,
+          0.7463074511098275,
+          0.5877632898696088
+        ],
+        [
+          0.4664163709877053,
+          0.32148296742078086,
+          0.6882168495750475,
+          0.4118280768230618
+        ],
+        [
+          0.28452668275677123,
+          0.3461770633085374,
+          0.44823318274645707,
+          0.4180945216801791
+        ],
+        [
+          0.25944262227448067,
+          0.41155657091912073,
+          0.46011510613280526,
+          0.454350430446048
+        ]
+      ],
+      "boxes_xyxy_sha256": "26bcaca3614e45220eb734824f5351ddbf19b9fbef320b7aee52121a037cf73d",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda64ddbc6782d147ce398",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda64ddbc6782d147ce398",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "007da63ae67cdd08634f4a0735752d53"
+          },
+          "decision": "accept",
+          "item_key": "bbox:728896065:1",
+          "reason": "",
+          "worker": "007da63ae67cdd08634f4a0735752d53"
+        },
+        {
+          "assignment_id": "000068cdac--6afda680f7cf255f9808f689",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda680f7cf255f9808f689",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          },
+          "decision": "accept",
+          "item_key": "bbox:728896065:1",
+          "reason": "",
+          "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:728896065:1",
+      "phase": "main",
+      "photo_id": 728896065,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/728896065.jpg",
+      "source_sha256": "c72bf8c704c7f69f348b367861b4c9f3d58939bd6e61f717568078b510696042",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 1,
+            "left": 0.22002932013927065,
+            "top": 0,
+            "width": 0.6673263698002565
+          },
+          {
+            "height": 0.24707405868986243,
+            "left": 0.08867509620670698,
+            "top": 0.0006841449409924988,
+            "width": 0.20406816932380428
+          },
+          {
+            "height": 0.15393261172331224,
+            "left": 0,
+            "top": 0,
+            "width": 0.05349092908191314
+          },
+          {
+            "height": 0.09765625,
+            "left": 0.10009765625,
+            "top": 0.5729166666666666,
+            "width": 0.0927734375
+          },
+          {
+            "height": 0.04296875,
+            "left": 0.865234375,
+            "top": 0.95703125,
+            "width": 0.0751953125
+          }
+        ],
+        "error": null,
+        "photo_id": 701391854
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9bf9fd79e27cb3060acd",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "d87cba0d82560521048d7aa5f0831bce"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.22002932013927065,
+          0,
+          0.8873556899395272,
+          1
+        ],
+        [
+          0.08867509620670698,
+          0.0006841449409924988,
+          0.2927432655305113,
+          0.24775820363085493
+        ],
+        [
+          0,
+          0,
+          0.05349092908191314,
+          0.15393261172331224
+        ],
+        [
+          0.10009765625,
+          0.5729166666666666,
+          0.19287109375,
+          0.6705729166666666
+        ],
+        [
+          0.865234375,
+          0.95703125,
+          0.9404296875,
+          1
+        ]
+      ],
+      "boxes_xyxy_sha256": "8681bea7429878b2d7364a1e9361df3b3ef052a3f50c8dd575b781906cba276e",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda6ade0a9eb7937dad7cd",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda6ade0a9eb7937dad7cd",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          },
+          "decision": "accept",
+          "item_key": "bbox:701391854:1",
+          "reason": "",
+          "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+        },
+        {
+          "assignment_id": "000068cdac--6afda6aa743be06b822d8a37",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda6aa743be06b822d8a37",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "e74cf7275dbe324e912e267f824dabb5"
+          },
+          "decision": "accept",
+          "item_key": "bbox:701391854:1",
+          "reason": "",
+          "worker": "e74cf7275dbe324e912e267f824dabb5"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:701391854:1",
+      "phase": "main",
+      "photo_id": 701391854,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/701391854.jpg",
+      "source_sha256": "d4c58347e5e74a71adbc7a1b888521a4dff91c1217c35f204b43f8b4b8a57391",
+      "source_taxon_group": "Lepidoptera_other",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.5881174084121514,
+            "left": 0.163003663003663,
+            "top": 0.17586822103282254,
+            "width": 0.46786182187642045
+          }
+        ],
+        "error": null,
+        "photo_id": 422092310
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9c1fe0a9eb7937d8fbca",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "d87cba0d82560521048d7aa5f0831bce"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.163003663003663,
+          0.17586822103282254,
+          0.6308654848800834,
+          0.763985629444974
+        ]
+      ],
+      "boxes_xyxy_sha256": "02828da45fc4223604c1aa3da01d9cdee9994b0cb0dcf0419eb8a638eed01789",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda668dbc6782d147ce821",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda668dbc6782d147ce821",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "007da63ae67cdd08634f4a0735752d53"
+          },
+          "decision": "accept",
+          "item_key": "bbox:422092310:1",
+          "reason": "",
+          "worker": "007da63ae67cdd08634f4a0735752d53"
+        },
+        {
+          "assignment_id": "000068cdac--6afda605f8344f4f4b4bbcf8",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda605f8344f4f4b4bbcf8",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+          },
+          "decision": "accept",
+          "item_key": "bbox:422092310:1",
+          "reason": "Все правильно",
+          "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:422092310:1",
+      "phase": "main",
+      "photo_id": 422092310,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/422092310.jpg",
+      "source_sha256": "cf4cab4654669b8091fe32c92eb81465eca29c0d26a1c32e56229fc53f7e78b6",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.5472931164123869,
+            "left": 0.2936185465765646,
+            "top": 0.2655353593506364,
+            "width": 0.5487140668143641
+          }
+        ],
+        "error": null,
+        "photo_id": 424214672
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9fadfd79e27cb3069d0b",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "8179b955d7706457ac3698566f59d9cf"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.2936185465765646,
+          0.2655353593506364,
+          0.8423326133909287,
+          0.8128284757630233
+        ]
+      ],
+      "boxes_xyxy_sha256": "7de44fd4be826c356c6e77f0aaf1daff356f427114acaf065b2c5c873d63e71f",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda64ddbc6782d147ce398",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda64ddbc6782d147ce398",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "007da63ae67cdd08634f4a0735752d53"
+          },
+          "decision": "accept",
+          "item_key": "bbox:424214672:1",
+          "reason": "",
+          "worker": "007da63ae67cdd08634f4a0735752d53"
+        },
+        {
+          "assignment_id": "000068cdac--6afda680f7cf255f9808f689",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda680f7cf255f9808f689",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          },
+          "decision": "accept",
+          "item_key": "bbox:424214672:1",
+          "reason": "",
+          "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:424214672:1",
+      "phase": "main",
+      "photo_id": 424214672,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/424214672.jpg",
+      "source_sha256": "305b2099e7397dcdd3a40ae58b31171bcfb8a11a04074bc931764f82e46f5526",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.567822353842028,
+            "left": 0.2822265625,
+            "top": 0.12630208333333334,
+            "width": 0.494140625
+          }
+        ],
+        "error": null,
+        "photo_id": 433046281
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9cb0c203f934144ee75f",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "dcf8790f083cff78824248cc5248a4ec"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.2822265625,
+          0.12630208333333334,
+          0.7763671875,
+          0.6941244371753613
+        ]
+      ],
+      "boxes_xyxy_sha256": "e377ecaa53ff5b562b5304ecb7e449a3aaef0f4d2ce51625e9e689dbcef7c4c0",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda668dbc6782d147ce821",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda668dbc6782d147ce821",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "007da63ae67cdd08634f4a0735752d53"
+          },
+          "decision": "accept",
+          "item_key": "bbox:433046281:1",
+          "reason": "",
+          "worker": "007da63ae67cdd08634f4a0735752d53"
+        },
+        {
+          "assignment_id": "000068cdac--6afda605f8344f4f4b4bbcf8",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda605f8344f4f4b4bbcf8",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+          },
+          "decision": "accept",
+          "item_key": "bbox:433046281:1",
+          "reason": "Все правильно",
+          "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:433046281:1",
+      "phase": "main",
+      "photo_id": 433046281,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/433046281.jpg",
+      "source_sha256": "fdbedbeb07599bb0ab4e59312b3b0b614befdc324957dd7d8cf10615bfbf5e2d",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.5623393316195373,
+            "left": 0.2125,
+            "top": 0.2506426735218509,
+            "width": 0.47148870585051694
+          }
+        ],
+        "error": null,
+        "photo_id": 673218044
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9d9adbc6782d147af059",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "dcf8790f083cff78824248cc5248a4ec"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.2125,
+          0.2506426735218509,
+          0.683988705850517,
+          0.8129820051413882
+        ]
+      ],
+      "boxes_xyxy_sha256": "4d62320e4a1e7c2d691990b2ed6a63bc6c4a3fccb0a300a3913ad6f38e58488c",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda64ddbc6782d147ce398",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda64ddbc6782d147ce398",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "007da63ae67cdd08634f4a0735752d53"
+          },
+          "decision": "accept",
+          "item_key": "bbox:673218044:1",
+          "reason": "",
+          "worker": "007da63ae67cdd08634f4a0735752d53"
+        },
+        {
+          "assignment_id": "000068cdac--6afda680f7cf255f9808f689",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda680f7cf255f9808f689",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          },
+          "decision": "accept",
+          "item_key": "bbox:673218044:1",
+          "reason": "",
+          "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:673218044:1",
+      "phase": "main",
+      "photo_id": 673218044,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/673218044.jpg",
+      "source_sha256": "8f30e1d9e958dc296f5ac0efdfc78a5b2d075f9ceb3e9214d5f971f7dfa20ed2",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.5418781554584511,
+            "left": 0.20791233283803864,
+            "top": 0.20141158989598812,
+            "width": 0.6248474744572126
+          }
+        ],
+        "error": null,
+        "photo_id": 708076937
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9df2e0a9eb7937d94221",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "874570557fddf4de3660ceb2d7cd6509"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.20791233283803864,
+          0.20141158989598812,
+          0.8327598072952512,
+          0.7432897453544391
+        ]
+      ],
+      "boxes_xyxy_sha256": "80730a0ede541ad6e14fd6d953a6f69fa448304c0172fe7bf8742980657fdf65",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda62f01316737e2a92912",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda62f01316737e2a92912",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "1ea4f2d45c487604e2d13fb5599e5cb1"
+          },
+          "decision": "accept",
+          "item_key": "bbox:708076937:1",
+          "reason": "верно все",
+          "worker": "1ea4f2d45c487604e2d13fb5599e5cb1"
+        },
+        {
+          "assignment_id": "000068cdac--6afda61401316737e2a92288",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda61401316737e2a92288",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "97a795b8c8f51237b6bc353fb5c52a9c"
+          },
+          "decision": "accept",
+          "item_key": "bbox:708076937:1",
+          "reason": "",
+          "worker": "97a795b8c8f51237b6bc353fb5c52a9c"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:708076937:1",
+      "phase": "main",
+      "photo_id": 708076937,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/708076937.jpg",
+      "source_sha256": "b076026e7ba2e4ed8944216551144e76a2e73a31f5ac3270a8fa37da71fe09e1",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.10936106983655275,
+            "left": 0.2994791666666667,
+            "top": 0.33573551263001483,
+            "width": 0.26753420629024266
+          }
+        ],
+        "error": null,
+        "photo_id": 710264383
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9c7716a8b159047e35e7",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "874570557fddf4de3660ceb2d7cd6509"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.2994791666666667,
+          0.33573551263001483,
+          0.5670133729569093,
+          0.4450965824665676
+        ]
+      ],
+      "boxes_xyxy_sha256": "1970839b9190fc46c0db8a909573c0cea05a6c96e663a7d2003455b5955323d7",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda6ade0a9eb7937dad7cd",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda6ade0a9eb7937dad7cd",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          },
+          "decision": "accept",
+          "item_key": "bbox:710264383:1",
+          "reason": "",
+          "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+        },
+        {
+          "assignment_id": "000068cdac--6afda6aa743be06b822d8a37",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda6aa743be06b822d8a37",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "e74cf7275dbe324e912e267f824dabb5"
+          },
+          "decision": "accept",
+          "item_key": "bbox:710264383:1",
+          "reason": "",
+          "worker": "e74cf7275dbe324e912e267f824dabb5"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:710264383:1",
+      "phase": "main",
+      "photo_id": 710264383,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/710264383.jpg",
+      "source_sha256": "dbd098589296c46fe9d167607e4c49874847aed77bd87fa7ea36251ddbcb083d",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.2880859375,
+            "left": 0.28496027927486817,
+            "top": 0.3857421875,
+            "width": 0.4604824290584652
+          }
+        ],
+        "error": null,
+        "photo_id": 713875015
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9d11743be06b822bafc8",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "dcf8790f083cff78824248cc5248a4ec"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.28496027927486817,
+          0.3857421875,
+          0.7454427083333334,
+          0.673828125
+        ]
+      ],
+      "boxes_xyxy_sha256": "46620217fbb7f64fba478735324413306ae2bd8bade3db0b3e7c5507103e2ac8",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda655f5ff8931d16d82ba",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda655f5ff8931d16d82ba",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          },
+          "decision": "accept",
+          "item_key": "bbox:713875015:1",
+          "reason": "",
+          "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+        },
+        {
+          "assignment_id": "000068cdac--6afda627dbc6782d147cdd84",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda627dbc6782d147cdd84",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          },
+          "decision": "accept",
+          "item_key": "bbox:713875015:1",
+          "reason": "",
+          "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:713875015:1",
+      "phase": "main",
+      "photo_id": 713875015,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/713875015.jpg",
+      "source_sha256": "77388cdc4ac6ac890eb5b5e62460d9da3528ad3f779e62df3794cafdb3b7860a",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.5790944978723609,
+            "left": 0.2295492487479132,
+            "top": 0.2412280701754386,
+            "width": 0.5550918196994992
+          }
+        ],
+        "error": null,
+        "photo_id": 71442224
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9aa7f5ff8931d16b4023",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "874570557fddf4de3660ceb2d7cd6509"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.2295492487479132,
+          0.2412280701754386,
+          0.7846410684474123,
+          0.8203225680477995
+        ]
+      ],
+      "boxes_xyxy_sha256": "b39f794eda7a080adcfa5aa6c4e37b1f18898f22988a591895e4cdcb79acd5dd",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afd9cfff8344f4f4b4a15a3",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afd9cfff8344f4f4b4a15a3",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "1ea4f2d45c487604e2d13fb5599e5cb1"
+          },
+          "decision": "accept",
+          "item_key": "bbox:71442224:1",
+          "reason": "верно все",
+          "worker": "1ea4f2d45c487604e2d13fb5599e5cb1"
+        },
+        {
+          "assignment_id": "000068cdac--6afd9d13f7cf255f980719d9",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afd9d13f7cf255f980719d9",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+          },
+          "decision": "accept",
+          "item_key": "bbox:71442224:1",
+          "reason": "Все правильно",
+          "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:71442224:1",
+      "phase": "main",
+      "photo_id": 71442224,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/71442224.jpg",
+      "source_sha256": "007b0c8e1a9e17d9072f19dde9532164c6a662c92a02e5951fc5193478d82bdd",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.31165747549019607,
+            "left": 0.3070713263846311,
+            "top": 0.47265625,
+            "width": 0.38585734723073783
+          }
+        ],
+        "error": null,
+        "photo_id": 735908013
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9b8401316737e2a7581d",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "83f0950365d3ad21cf24ee118b47965c"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.3070713263846311,
+          0.47265625,
+          0.6929286736153689,
+          0.7843137254901961
+        ]
+      ],
+      "boxes_xyxy_sha256": "5ab0ff7dfd5ae1b06e734a1828a8869e5e02bde9288724034992d0e2f581beef",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afd9e1dc203f934144f1e9d",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afd9e1dc203f934144f1e9d",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "674c9ed9e0bd8a4596df344bf9b9cc13"
+          },
+          "decision": "accept",
+          "item_key": "bbox:735908013:1",
+          "reason": "",
+          "worker": "674c9ed9e0bd8a4596df344bf9b9cc13"
+        },
+        {
+          "assignment_id": "000068cdac--6afd9e4c01316737e2a7c313",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afd9e4c01316737e2a7c313",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          },
+          "decision": "accept",
+          "item_key": "bbox:735908013:1",
+          "reason": "",
+          "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:735908013:1",
+      "phase": "main",
+      "photo_id": 735908013,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/735908013.jpg",
+      "source_sha256": "5ad9ecaa62829fce87dc0c94a72855f925fb437772f531ce024461bd636b5cbd",
+      "source_taxon_group": "Lepidoptera_other",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.42256631969736125,
+            "left": 0.2855755631082308,
+            "top": 0.23524988839023472,
+            "width": 0.4614947493917692
+          }
+        ],
+        "error": null,
+        "photo_id": 747198694
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9dde743be06b822bd0f6",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "cd58222fd71d31871b41341323918dc9"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.2855755631082308,
+          0.23524988839023472,
+          0.7470703125,
+          0.657816208087596
+        ]
+      ],
+      "boxes_xyxy_sha256": "1042600c606af063427f0d053f5981570d4a0ca7deac3f9baad2437acc910b0a",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda62f01316737e2a92912",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda62f01316737e2a92912",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "1ea4f2d45c487604e2d13fb5599e5cb1"
+          },
+          "decision": "accept",
+          "item_key": "bbox:747198694:1",
+          "reason": "все верно",
+          "worker": "1ea4f2d45c487604e2d13fb5599e5cb1"
+        },
+        {
+          "assignment_id": "000068cdac--6afda61401316737e2a92288",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda61401316737e2a92288",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "97a795b8c8f51237b6bc353fb5c52a9c"
+          },
+          "decision": "accept",
+          "item_key": "bbox:747198694:1",
+          "reason": "",
+          "worker": "97a795b8c8f51237b6bc353fb5c52a9c"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:747198694:1",
+      "phase": "main",
+      "photo_id": 747198694,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/747198694.jpg",
+      "source_sha256": "e4dec6a7f00115ec7c75c2fcc13df5e95ec85fa27c65cea984dd4930a6890ab9",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.4030683738012098,
+            "left": 0.1952469840916056,
+            "top": 0.3190104166666667,
+            "width": 0.6187278856601566
+          }
+        ],
+        "error": null,
+        "photo_id": 754910405
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9c36c203f934144ed418",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "874570557fddf4de3660ceb2d7cd6509"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.1952469840916056,
+          0.3190104166666667,
+          0.8139748697517621,
+          0.7220787904678765
+        ]
+      ],
+      "boxes_xyxy_sha256": "8ca103348cdf68d628cf36b5e2f2c3b16104e722a9c7cff3a89360dec46e9d12",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda655f5ff8931d16d82ba",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda655f5ff8931d16d82ba",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          },
+          "decision": "accept",
+          "item_key": "bbox:754910405:1",
+          "reason": "",
+          "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+        },
+        {
+          "assignment_id": "000068cdac--6afda627dbc6782d147cdd84",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda627dbc6782d147cdd84",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          },
+          "decision": "accept",
+          "item_key": "bbox:754910405:1",
+          "reason": "",
+          "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:754910405:1",
+      "phase": "main",
+      "photo_id": 754910405,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/754910405.jpg",
+      "source_sha256": "093e824c04d1b9e304f690da58ef50af78eca40435b52708ede1613b806e80a8",
+      "source_taxon_group": "Lepidoptera_other",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [],
+        "error": null,
+        "photo_id": 760115735
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9b62f8344f4f4b49d413",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "cd58222fd71d31871b41341323918dc9"
+      },
+      "boxes_xyxy_normalized": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afd9e9fdbc6782d147b1a94",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afd9e9fdbc6782d147b1a94",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "592fe18eb5ec1847849a7de3f045fd76"
+          },
+          "decision": "accept",
+          "item_key": "bbox:760115735:1",
+          "reason": "в",
+          "worker": "592fe18eb5ec1847849a7de3f045fd76"
+        },
+        {
+          "assignment_id": "000068cdac--6afd9ea7c203f934144f3499",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afd9ea7c203f934144f3499",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          },
+          "decision": "accept",
+          "item_key": "bbox:760115735:1",
+          "reason": "",
+          "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:760115735:1",
+      "phase": "main",
+      "photo_id": 760115735,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/760115735.jpg",
+      "source_sha256": "948068910445af983a8a5b0571d83db1b70a59bfb0a1d9c6c8f33755a82840e2",
+      "source_taxon_group": "non_Lepidoptera",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.7385666487025689,
+            "left": 0.13821259928052768,
+            "top": 0.1289289732407469,
+            "width": 0.6858097470881874
+          }
+        ],
+        "error": null,
+        "photo_id": 698121088
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afda097dbc6782d147b68a1",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "8179b955d7706457ac3698566f59d9cf"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.13821259928052768,
+          0.1289289732407469,
+          0.8240223463687151,
+          0.8674956219433159
+        ]
+      ],
+      "boxes_xyxy_sha256": "91a3040e61066f393cee29f0fb0286c89d143aaba059d74f8be20cb5795527ff",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda5e601316737e2a919d5",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda5e601316737e2a919d5",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          },
+          "decision": "accept",
+          "item_key": "bbox:698121088:1",
+          "reason": "",
+          "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+        },
+        {
+          "assignment_id": "000068cdac--6afda958f8344f4f4b4c6b7d",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda958f8344f4f4b4c6b7d",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+          },
+          "decision": "accept",
+          "item_key": "bbox:698121088:1",
+          "reason": "Слишком большая рамка",
+          "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+        }
+      ],
+      "invalidated_review_votes": [],
+      "item_key": "bbox:698121088:1",
+      "phase": "main",
+      "photo_id": 698121088,
+      "replacement_enqueued_evidence": null,
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/698121088.jpg",
+      "source_sha256": "ba73e5d709b996779ec9907a422caf37dba34973aec30beed8e8b65256dee4fa",
+      "source_taxon_group": "Lepidoptera_other",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.35770750988142297,
+            "left": 0.3592314118629908,
+            "top": 0.2875494071146245,
+            "width": 0.2715121136173768
+          }
+        ],
+        "error": null,
+        "photo_id": 703674208
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9e4f034bf3717768a272",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "dcf8790f083cff78824248cc5248a4ec"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.3592314118629908,
+          0.2875494071146245,
+          0.6307435254803676,
+          0.6452569169960475
+        ]
+      ],
+      "boxes_xyxy_sha256": "665348902db7c13ee6f4a685840c8f6a0ca411b6b16289b1d0819ff3173f73e4",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda36ffd79e27cb30758b8",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda36ffd79e27cb30758b8",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          },
+          "decision": "accept",
+          "item_key": "bbox:703674208:1",
+          "reason": "",
+          "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+        },
+        {
+          "assignment_id": "000068cdac--6afdaac4fd79e27cb308ef48",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afdaac4fd79e27cb308ef48",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "e74cf7275dbe324e912e267f824dabb5"
+          },
+          "decision": "accept",
+          "item_key": "bbox:703674208:1",
+          "reason": "",
+          "worker": "e74cf7275dbe324e912e267f824dabb5"
+        }
+      ],
+      "invalidated_review_votes": [
+        {
+          "assignment_id": "000068cdac--6afda34dfd79e27cb3075094",
+          "decision": "accept",
+          "item_key": "bbox:703674208:1",
+          "reason": "",
+          "worker": "d5cd4c81105812a9b082803b83232124"
+        }
+      ],
+      "item_key": "bbox:703674208:1",
+      "phase": "main",
+      "photo_id": 703674208,
+      "replacement_enqueued_evidence": {
+        "candidate_boxes": [
+          [
+            0.3592314118629908,
+            0.2875494071146245,
+            0.6307435254803676,
+            0.6452569169960475
+          ]
+        ],
+        "candidate_boxes_sha256": "665348902db7c13ee6f4a685840c8f6a0ca411b6b16289b1d0819ff3173f73e4",
+        "event_id": 2468,
+        "excluded_workers": [
+          "7c1dcf32c921210e5c43aa68c4781a6f",
+          "d5cd4c81105812a9b082803b83232124",
+          "dcf8790f083cff78824248cc5248a4ec"
+        ],
+        "invalidated_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda34dfd79e27cb3075094",
+            "decision": "accept",
+            "item_key": "bbox:703674208:1",
+            "reason": "",
+            "worker": "d5cd4c81105812a9b082803b83232124"
+          }
+        ],
+        "key": "bbox:703674208:1",
+        "photo_id": "703674208",
+        "reason": "Replace QC-invalid reviews with one distinct qualified reviewer on unchanged geometry",
+        "replacement_task_key": "review:bbox:703674208:1:replacement:2077",
+        "retained_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda36ffd79e27cb30758b8",
+            "decision": "accept",
+            "item_key": "bbox:703674208:1",
+            "reason": "",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          }
+        ],
+        "review_outbox_key": "review:replacement:642531192b7d28fb5c7390b9",
+        "reviewed_plan_sha256": "1994fb7e675f6caad47816d113d4c3c7f8def30972a1e70ddf3dcacedd9b8b82",
+        "reviewer": "Codex",
+        "revision": 1,
+        "source_assignment_id": "000068cdab--6afd9e4f034bf3717768a272",
+        "source_control_block_event_id": 2077,
+        "source_invalidation_event_ids": [
+          2077
+        ],
+        "task": {
+          "input_values": {
+            "author_user_id": "assistant:Codex",
+            "candidate_boxes": "[[0.3592314118629908,0.2875494071146245,0.6307435254803676,0.6452569169960475]]",
+            "candidate_status": "ok",
+            "height": 1012,
+            "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703674208/original.jpg",
+            "pid": "703674208",
+            "revision": 1,
+            "source_assignment_id": "000068cdab--6afd9e4f034bf3717768a272",
+            "task_key": "review:bbox:703674208:1:replacement:2077",
+            "width": 1197
+          }
+        }
+      },
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/703674208.jpg",
+      "source_sha256": "d00d5239cb0038571d46fad1a68f1cba0cc4083593c7e4807c9b36fa539b97fc",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.22509765625,
+            "left": 0.3958333333333333,
+            "top": 0.24609375,
+            "width": 0.39843750000000006
+          }
+        ],
+        "error": null,
+        "photo_id": 722057196
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9e44034bf3717768a0c9",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "dcf8790f083cff78824248cc5248a4ec"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.3958333333333333,
+          0.24609375,
+          0.7942708333333334,
+          0.47119140625
+        ]
+      ],
+      "boxes_xyxy_sha256": "b5a8f6ff13083a04ff755a1b9be56a127db68ff9e165e692390b412856710d1d",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda36ffd79e27cb30758b8",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda36ffd79e27cb30758b8",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          },
+          "decision": "accept",
+          "item_key": "bbox:722057196:1",
+          "reason": "",
+          "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+        },
+        {
+          "assignment_id": "000068cdac--6afdaac4fd79e27cb308ef48",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afdaac4fd79e27cb308ef48",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "e74cf7275dbe324e912e267f824dabb5"
+          },
+          "decision": "accept",
+          "item_key": "bbox:722057196:1",
+          "reason": "",
+          "worker": "e74cf7275dbe324e912e267f824dabb5"
+        }
+      ],
+      "invalidated_review_votes": [
+        {
+          "assignment_id": "000068cdac--6afda34dfd79e27cb3075094",
+          "decision": "accept",
+          "item_key": "bbox:722057196:1",
+          "reason": "",
+          "worker": "d5cd4c81105812a9b082803b83232124"
+        }
+      ],
+      "item_key": "bbox:722057196:1",
+      "phase": "main",
+      "photo_id": 722057196,
+      "replacement_enqueued_evidence": {
+        "candidate_boxes": [
+          [
+            0.3958333333333333,
+            0.24609375,
+            0.7942708333333334,
+            0.47119140625
+          ]
+        ],
+        "candidate_boxes_sha256": "b5a8f6ff13083a04ff755a1b9be56a127db68ff9e165e692390b412856710d1d",
+        "event_id": 2469,
+        "excluded_workers": [
+          "7c1dcf32c921210e5c43aa68c4781a6f",
+          "d5cd4c81105812a9b082803b83232124",
+          "dcf8790f083cff78824248cc5248a4ec"
+        ],
+        "invalidated_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda34dfd79e27cb3075094",
+            "decision": "accept",
+            "item_key": "bbox:722057196:1",
+            "reason": "",
+            "worker": "d5cd4c81105812a9b082803b83232124"
+          }
+        ],
+        "key": "bbox:722057196:1",
+        "photo_id": "722057196",
+        "reason": "Replace QC-invalid reviews with one distinct qualified reviewer on unchanged geometry",
+        "replacement_task_key": "review:bbox:722057196:1:replacement:2077",
+        "retained_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda36ffd79e27cb30758b8",
+            "decision": "accept",
+            "item_key": "bbox:722057196:1",
+            "reason": "",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          }
+        ],
+        "review_outbox_key": "review:replacement:642531192b7d28fb5c7390b9",
+        "reviewed_plan_sha256": "1994fb7e675f6caad47816d113d4c3c7f8def30972a1e70ddf3dcacedd9b8b82",
+        "reviewer": "Codex",
+        "revision": 1,
+        "source_assignment_id": "000068cdab--6afd9e44034bf3717768a0c9",
+        "source_control_block_event_id": 2077,
+        "source_invalidation_event_ids": [
+          2077
+        ],
+        "task": {
+          "input_values": {
+            "author_user_id": "assistant:Codex",
+            "candidate_boxes": "[[0.3958333333333333,0.24609375,0.7942708333333334,0.47119140625]]",
+            "candidate_status": "ok",
+            "height": 2048,
+            "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722057196/original.jpg",
+            "pid": "722057196",
+            "revision": 1,
+            "source_assignment_id": "000068cdab--6afd9e44034bf3717768a0c9",
+            "task_key": "review:bbox:722057196:1:replacement:2077",
+            "width": 1536
+          }
+        }
+      },
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/722057196.jpg",
+      "source_sha256": "01732b3157fbcc29c11ec5a189aaa580778563278eeee740a66ddca09c9acc59",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 1.0,
+            "left": 0.25390625,
+            "top": 0.0,
+            "width": 0.74609375
+          }
+        ],
+        "error": null,
+        "photo_id": 732157139
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9db7743be06b822bc8ae",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "dcf8790f083cff78824248cc5248a4ec"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.25390625,
+          0.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "boxes_xyxy_sha256": "305020d3243c666d9c232310784317f0852f7819ae2a0b0684f979b52c714196",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afdaa66f7cf255f9809d85b",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afdaa66f7cf255f9809d85b",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          },
+          "decision": "accept",
+          "item_key": "bbox:732157139:2",
+          "reason": "",
+          "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+        },
+        {
+          "assignment_id": "000068cdac--6afda450f5ff8931d16d1d24",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda450f5ff8931d16d1d24",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "e74cf7275dbe324e912e267f824dabb5"
+          },
+          "decision": "accept",
+          "item_key": "bbox:732157139:2",
+          "reason": "",
+          "worker": "e74cf7275dbe324e912e267f824dabb5"
+        }
+      ],
+      "invalidated_review_votes": [
+        {
+          "assignment_id": "000068cdac--6afda3e8f7cf255f98086e13",
+          "decision": "accept",
+          "item_key": "bbox:732157139:2",
+          "reason": "",
+          "worker": "d5cd4c81105812a9b082803b83232124"
+        }
+      ],
+      "item_key": "bbox:732157139:2",
+      "phase": "main",
+      "photo_id": 732157139,
+      "replacement_enqueued_evidence": {
+        "candidate_boxes": [
+          [
+            0.25390625,
+            0.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "candidate_boxes_sha256": "305020d3243c666d9c232310784317f0852f7819ae2a0b0684f979b52c714196",
+        "event_id": 2502,
+        "excluded_workers": [
+          "d5cd4c81105812a9b082803b83232124",
+          "dcf8790f083cff78824248cc5248a4ec",
+          "e74cf7275dbe324e912e267f824dabb5"
+        ],
+        "invalidated_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda3e8f7cf255f98086e13",
+            "decision": "accept",
+            "item_key": "bbox:732157139:2",
+            "reason": "",
+            "worker": "d5cd4c81105812a9b082803b83232124"
+          }
+        ],
+        "key": "bbox:732157139:2",
+        "photo_id": "732157139",
+        "reason": "Replace QC-invalid reviews with one distinct qualified reviewer on unchanged geometry",
+        "replacement_task_key": "review:bbox:732157139:2:replacement:2077",
+        "retained_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda450f5ff8931d16d1d24",
+            "decision": "accept",
+            "item_key": "bbox:732157139:2",
+            "reason": "",
+            "worker": "e74cf7275dbe324e912e267f824dabb5"
+          }
+        ],
+        "review_outbox_key": "review:replacement:e44af3f7c1c10c5fd6bb5e36",
+        "reviewed_plan_sha256": "1994fb7e675f6caad47816d113d4c3c7f8def30972a1e70ddf3dcacedd9b8b82",
+        "reviewer": "Codex",
+        "revision": 2,
+        "source_assignment_id": "000068cdab--6afd9db7743be06b822bc8ae",
+        "source_control_block_event_id": 2077,
+        "source_invalidation_event_ids": [
+          2077
+        ],
+        "task": {
+          "input_values": {
+            "author_user_id": "assistant:Codex",
+            "candidate_boxes": "[[0.25390625,0.0,1.0,1.0]]",
+            "candidate_status": "ok",
+            "height": 1536,
+            "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732157139/original.jpg",
+            "pid": "732157139",
+            "revision": 2,
+            "source_assignment_id": "000068cdab--6afd9db7743be06b822bc8ae",
+            "task_key": "review:bbox:732157139:2:replacement:2077",
+            "width": 2048
+          }
+        }
+      },
+      "revision": 2,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/732157139.jpg",
+      "source_sha256": "7ab5df77d652f15c1b9b81e094b32e6541ad6a4920a3740bbe399e63b11acef4",
+      "source_taxon_group": "Papilionoidea",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.52490234375,
+            "left": 0.14600550964187328,
+            "top": 0.23193359375,
+            "width": 0.6005509641873278
+          }
+        ],
+        "error": null,
+        "photo_id": 750953020
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9b10fd79e27cb305e5df",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "dcf8790f083cff78824248cc5248a4ec"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.14600550964187328,
+          0.23193359375,
+          0.7465564738292011,
+          0.7568359375
+        ]
+      ],
+      "boxes_xyxy_sha256": "d245e3d5de3bc85c713af3c5d4f96860d7fc65a78226079d86c13b8a79718709",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afdaa6501316737e2aa11f1",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afdaa6501316737e2aa11f1",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          },
+          "decision": "accept",
+          "item_key": "bbox:750953020:1",
+          "reason": "",
+          "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+        },
+        {
+          "assignment_id": "000068cdac--6afda13bf7cf255f9807cc68",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda13bf7cf255f9807cc68",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          },
+          "decision": "accept",
+          "item_key": "bbox:750953020:1",
+          "reason": "",
+          "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+        }
+      ],
+      "invalidated_review_votes": [
+        {
+          "assignment_id": "000068cdac--6afda4dcf8344f4f4b4b85c2",
+          "decision": "rework",
+          "item_key": "bbox:750953020:1",
+          "reason": "Нет бабочки",
+          "worker": "d5cd4c81105812a9b082803b83232124"
+        }
+      ],
+      "item_key": "bbox:750953020:1",
+      "phase": "main",
+      "photo_id": 750953020,
+      "replacement_enqueued_evidence": {
+        "candidate_boxes": [
+          [
+            0.14600550964187328,
+            0.23193359375,
+            0.7465564738292011,
+            0.7568359375
+          ]
+        ],
+        "candidate_boxes_sha256": "d245e3d5de3bc85c713af3c5d4f96860d7fc65a78226079d86c13b8a79718709",
+        "event_id": 2485,
+        "excluded_workers": [
+          "a01ad0b0206c84b2c4514d4e19fc3081",
+          "d5cd4c81105812a9b082803b83232124",
+          "dcf8790f083cff78824248cc5248a4ec"
+        ],
+        "invalidated_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda4dcf8344f4f4b4b85c2",
+            "decision": "rework",
+            "item_key": "bbox:750953020:1",
+            "reason": "Нет бабочки",
+            "worker": "d5cd4c81105812a9b082803b83232124"
+          }
+        ],
+        "key": "bbox:750953020:1",
+        "photo_id": "750953020",
+        "reason": "Replace QC-invalid reviews with one distinct qualified reviewer on unchanged geometry",
+        "replacement_task_key": "review:bbox:750953020:1:replacement:2077",
+        "retained_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda13bf7cf255f9807cc68",
+            "decision": "accept",
+            "item_key": "bbox:750953020:1",
+            "reason": "",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          }
+        ],
+        "review_outbox_key": "review:replacement:74a603a58c782d39d6dd0eac",
+        "reviewed_plan_sha256": "1994fb7e675f6caad47816d113d4c3c7f8def30972a1e70ddf3dcacedd9b8b82",
+        "reviewer": "Codex",
+        "revision": 1,
+        "source_assignment_id": "000068cdab--6afd9b10fd79e27cb305e5df",
+        "source_control_block_event_id": 2077,
+        "source_invalidation_event_ids": [
+          2150
+        ],
+        "task": {
+          "input_values": {
+            "author_user_id": "assistant:Codex",
+            "candidate_boxes": "[[0.14600550964187328,0.23193359375,0.7465564738292011,0.7568359375]]",
+            "candidate_status": "ok",
+            "height": 2048,
+            "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750953020/original.jpg",
+            "pid": "750953020",
+            "revision": 1,
+            "source_assignment_id": "000068cdab--6afd9b10fd79e27cb305e5df",
+            "task_key": "review:bbox:750953020:1:replacement:2077",
+            "width": 1815
+          }
+        }
+      },
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/750953020.jpg",
+      "source_sha256": "60938c30a676283bb2432579f4cdfb73a27784477c47a606445c6c875ff8f68d",
+      "source_taxon_group": "Lepidoptera_other",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [],
+        "error": null,
+        "photo_id": 751005602
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9accfd79e27cb305d850",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "dcf8790f083cff78824248cc5248a4ec"
+      },
+      "boxes_xyxy_normalized": [],
+      "boxes_xyxy_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda36ffd79e27cb30758b8",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda36ffd79e27cb30758b8",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          },
+          "decision": "accept",
+          "item_key": "bbox:751005602:1",
+          "reason": "",
+          "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+        },
+        {
+          "assignment_id": "000068cdac--6afdaa6f034bf371776afee4",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afdaa6f034bf371776afee4",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "e74cf7275dbe324e912e267f824dabb5"
+          },
+          "decision": "accept",
+          "item_key": "bbox:751005602:1",
+          "reason": "",
+          "worker": "e74cf7275dbe324e912e267f824dabb5"
+        }
+      ],
+      "invalidated_review_votes": [
+        {
+          "assignment_id": "000068cdac--6afda34dfd79e27cb3075094",
+          "decision": "accept",
+          "item_key": "bbox:751005602:1",
+          "reason": "",
+          "worker": "d5cd4c81105812a9b082803b83232124"
+        }
+      ],
+      "item_key": "bbox:751005602:1",
+      "phase": "main",
+      "photo_id": 751005602,
+      "replacement_enqueued_evidence": {
+        "candidate_boxes": [],
+        "candidate_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "event_id": 2471,
+        "excluded_workers": [
+          "7c1dcf32c921210e5c43aa68c4781a6f",
+          "d5cd4c81105812a9b082803b83232124",
+          "dcf8790f083cff78824248cc5248a4ec"
+        ],
+        "invalidated_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda34dfd79e27cb3075094",
+            "decision": "accept",
+            "item_key": "bbox:751005602:1",
+            "reason": "",
+            "worker": "d5cd4c81105812a9b082803b83232124"
+          }
+        ],
+        "key": "bbox:751005602:1",
+        "photo_id": "751005602",
+        "reason": "Replace QC-invalid reviews with one distinct qualified reviewer on unchanged geometry",
+        "replacement_task_key": "review:bbox:751005602:1:replacement:2077",
+        "retained_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda36ffd79e27cb30758b8",
+            "decision": "accept",
+            "item_key": "bbox:751005602:1",
+            "reason": "",
+            "worker": "7c1dcf32c921210e5c43aa68c4781a6f"
+          }
+        ],
+        "review_outbox_key": "review:replacement:ee02a63d98bbd9c5353ee80f",
+        "reviewed_plan_sha256": "1994fb7e675f6caad47816d113d4c3c7f8def30972a1e70ddf3dcacedd9b8b82",
+        "reviewer": "Codex",
+        "revision": 1,
+        "source_assignment_id": "000068cdab--6afd9accfd79e27cb305d850",
+        "source_control_block_event_id": 2077,
+        "source_invalidation_event_ids": [
+          2077
+        ],
+        "task": {
+          "input_values": {
+            "author_user_id": "assistant:Codex",
+            "candidate_boxes": "[]",
+            "candidate_status": "empty",
+            "height": 389,
+            "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751005602/original.jpg",
+            "pid": "751005602",
+            "revision": 1,
+            "source_assignment_id": "000068cdab--6afd9accfd79e27cb305d850",
+            "task_key": "review:bbox:751005602:1:replacement:2077",
+            "width": 640
+          }
+        }
+      },
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/751005602.jpg",
+      "source_sha256": "6c94dfaf445db73f7d583bb559dddcaea2cd10623a192070c6ae93351acfb0c0",
+      "source_taxon_group": "non_Lepidoptera",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.21240234375,
+            "left": 0.345703125,
+            "top": 0.29638671875,
+            "width": 0.19921875
+          }
+        ],
+        "error": null,
+        "photo_id": 751558886
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9bd7034bf37177683df4",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "dcf8790f083cff78824248cc5248a4ec"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.345703125,
+          0.29638671875,
+          0.544921875,
+          0.5087890625
+        ]
+      ],
+      "boxes_xyxy_sha256": "207f4a408441175aeb4729577ff1e2181d5cd7d020844e32d227e06d1ff2d2c1",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda13bf7cf255f9807cc68",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda13bf7cf255f9807cc68",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          },
+          "decision": "accept",
+          "item_key": "bbox:751558886:1",
+          "reason": "",
+          "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+        },
+        {
+          "assignment_id": "000068cdac--6afdaa88e0a9eb7937db95a0",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afdaa88e0a9eb7937db95a0",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "e74cf7275dbe324e912e267f824dabb5"
+          },
+          "decision": "accept",
+          "item_key": "bbox:751558886:1",
+          "reason": "",
+          "worker": "e74cf7275dbe324e912e267f824dabb5"
+        }
+      ],
+      "invalidated_review_votes": [
+        {
+          "assignment_id": "000068cdac--6afda4dcf8344f4f4b4b85c2",
+          "decision": "accept",
+          "item_key": "bbox:751558886:1",
+          "reason": "",
+          "worker": "d5cd4c81105812a9b082803b83232124"
+        }
+      ],
+      "item_key": "bbox:751558886:1",
+      "phase": "main",
+      "photo_id": 751558886,
+      "replacement_enqueued_evidence": {
+        "candidate_boxes": [
+          [
+            0.345703125,
+            0.29638671875,
+            0.544921875,
+            0.5087890625
+          ]
+        ],
+        "candidate_boxes_sha256": "207f4a408441175aeb4729577ff1e2181d5cd7d020844e32d227e06d1ff2d2c1",
+        "event_id": 2486,
+        "excluded_workers": [
+          "a01ad0b0206c84b2c4514d4e19fc3081",
+          "d5cd4c81105812a9b082803b83232124",
+          "dcf8790f083cff78824248cc5248a4ec"
+        ],
+        "invalidated_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda4dcf8344f4f4b4b85c2",
+            "decision": "accept",
+            "item_key": "bbox:751558886:1",
+            "reason": "",
+            "worker": "d5cd4c81105812a9b082803b83232124"
+          }
+        ],
+        "key": "bbox:751558886:1",
+        "photo_id": "751558886",
+        "reason": "Replace QC-invalid reviews with one distinct qualified reviewer on unchanged geometry",
+        "replacement_task_key": "review:bbox:751558886:1:replacement:2077",
+        "retained_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda13bf7cf255f9807cc68",
+            "decision": "accept",
+            "item_key": "bbox:751558886:1",
+            "reason": "",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          }
+        ],
+        "review_outbox_key": "review:replacement:72f86d641b52f763ed9fe42b",
+        "reviewed_plan_sha256": "1994fb7e675f6caad47816d113d4c3c7f8def30972a1e70ddf3dcacedd9b8b82",
+        "reviewer": "Codex",
+        "revision": 1,
+        "source_assignment_id": "000068cdab--6afd9bd7034bf37177683df4",
+        "source_control_block_event_id": 2077,
+        "source_invalidation_event_ids": [
+          2151
+        ],
+        "task": {
+          "input_values": {
+            "author_user_id": "assistant:Codex",
+            "candidate_boxes": "[[0.345703125,0.29638671875,0.544921875,0.5087890625]]",
+            "candidate_status": "ok",
+            "height": 2048,
+            "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751558886/original.jpg",
+            "pid": "751558886",
+            "revision": 1,
+            "source_assignment_id": "000068cdab--6afd9bd7034bf37177683df4",
+            "task_key": "review:bbox:751558886:1:replacement:2077",
+            "width": 1536
+          }
+        }
+      },
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/751558886.jpg",
+      "source_sha256": "2b55bcb0ec087360c8f9d436c4f16ffa0e1f69b515f6e331305dfaef65f11aa5",
+      "source_taxon_group": "Lepidoptera_other",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.68115234375,
+            "left": 0,
+            "top": 0.13427734375,
+            "width": 0.8235677083333334
+          }
+        ],
+        "error": null,
+        "photo_id": 751596760
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9b47fd79e27cb305f06a",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "dcf8790f083cff78824248cc5248a4ec"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0,
+          0.13427734375,
+          0.8235677083333334,
+          0.8154296875
+        ]
+      ],
+      "boxes_xyxy_sha256": "565d0fed5fd613036a9327a5ae0e03b234be9f334dcb55e7f7a5e99776ecb93a",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afd9e84f5ff8931d16be27b",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afd9e84f5ff8931d16be27b",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "007da63ae67cdd08634f4a0735752d53"
+          },
+          "decision": "accept",
+          "item_key": "bbox:751596760:1",
+          "reason": "",
+          "worker": "007da63ae67cdd08634f4a0735752d53"
+        },
+        {
+          "assignment_id": "000068cdac--6afdaa74dbc6782d147ddf4d",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afdaa74dbc6782d147ddf4d",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+          },
+          "decision": "accept",
+          "item_key": "bbox:751596760:1",
+          "reason": "",
+          "worker": "ad87ef69ac0ed99b3113921f8fa18ec8"
+        }
+      ],
+      "invalidated_review_votes": [
+        {
+          "assignment_id": "000068cdac--6afd9e6d01316737e2a7c8c7",
+          "decision": "accept",
+          "item_key": "bbox:751596760:1",
+          "reason": "",
+          "worker": "d5cd4c81105812a9b082803b83232124"
+        }
+      ],
+      "item_key": "bbox:751596760:1",
+      "phase": "main",
+      "photo_id": 751596760,
+      "replacement_enqueued_evidence": {
+        "candidate_boxes": [
+          [
+            0,
+            0.13427734375,
+            0.8235677083333334,
+            0.8154296875
+          ]
+        ],
+        "candidate_boxes_sha256": "565d0fed5fd613036a9327a5ae0e03b234be9f334dcb55e7f7a5e99776ecb93a",
+        "event_id": 2455,
+        "excluded_workers": [
+          "007da63ae67cdd08634f4a0735752d53",
+          "d5cd4c81105812a9b082803b83232124",
+          "dcf8790f083cff78824248cc5248a4ec"
+        ],
+        "invalidated_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afd9e6d01316737e2a7c8c7",
+            "decision": "accept",
+            "item_key": "bbox:751596760:1",
+            "reason": "",
+            "worker": "d5cd4c81105812a9b082803b83232124"
+          }
+        ],
+        "key": "bbox:751596760:1",
+        "photo_id": "751596760",
+        "reason": "Replace QC-invalid reviews with one distinct qualified reviewer on unchanged geometry",
+        "replacement_task_key": "review:bbox:751596760:1:replacement:2077",
+        "retained_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afd9e84f5ff8931d16be27b",
+            "decision": "accept",
+            "item_key": "bbox:751596760:1",
+            "reason": "",
+            "worker": "007da63ae67cdd08634f4a0735752d53"
+          }
+        ],
+        "review_outbox_key": "review:replacement:a4c730a465cc732d208f110f",
+        "reviewed_plan_sha256": "1994fb7e675f6caad47816d113d4c3c7f8def30972a1e70ddf3dcacedd9b8b82",
+        "reviewer": "Codex",
+        "revision": 1,
+        "source_assignment_id": "000068cdab--6afd9b47fd79e27cb305f06a",
+        "source_control_block_event_id": 2077,
+        "source_invalidation_event_ids": [
+          2077
+        ],
+        "task": {
+          "input_values": {
+            "author_user_id": "assistant:Codex",
+            "candidate_boxes": "[[0,0.13427734375,0.8235677083333334,0.8154296875]]",
+            "candidate_status": "ok",
+            "height": 2048,
+            "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751596760/original.jpg",
+            "pid": "751596760",
+            "revision": 1,
+            "source_assignment_id": "000068cdab--6afd9b47fd79e27cb305f06a",
+            "task_key": "review:bbox:751596760:1:replacement:2077",
+            "width": 1536
+          }
+        }
+      },
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/751596760.jpg",
+      "source_sha256": "2086ffd0009765eced265da07c21a3aeab6ce726dd91ef7b94787ed86cd866dd",
+      "source_taxon_group": "Lepidoptera_other",
+      "state": "accepted"
+    },
+    {
+      "annotation_ltwh": {
+        "boxes": [
+          {
+            "height": 0.81103515625,
+            "left": 0.04954367666232073,
+            "top": 0.091796875,
+            "width": 0.9009126466753585
+          }
+        ],
+        "error": null,
+        "photo_id": 753062103
+      },
+      "author_user_id": "assistant:Codex",
+      "bbox_assignment": {
+        "assignment_id": "000068cdab--6afd9c65c203f934144edca2",
+        "processed": true,
+        "role": "bbox",
+        "status": "SUBMITTED",
+        "worker": "874570557fddf4de3660ceb2d7cd6509"
+      },
+      "boxes_xyxy_normalized": [
+        [
+          0.04954367666232073,
+          0.091796875,
+          0.9504563233376793,
+          0.90283203125
+        ]
+      ],
+      "boxes_xyxy_sha256": "0fb09f12ad9c70fd019fc52ecd19a0e6ee83e7db80f673ce2ec22ba9ebc5af8d",
+      "decision": "accept",
+      "human_votes": [
+        {
+          "assignment_id": "000068cdac--6afda13bf7cf255f9807cc68",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afda13bf7cf255f9807cc68",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          },
+          "decision": "accept",
+          "item_key": "bbox:753062103:1",
+          "reason": "",
+          "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+        },
+        {
+          "assignment_id": "000068cdac--6afdaa88e0a9eb7937db95a0",
+          "completed_assignment": {
+            "assignment_id": "000068cdac--6afdaa88e0a9eb7937db95a0",
+            "processed": true,
+            "role": "review",
+            "status": "SUBMITTED",
+            "worker": "e74cf7275dbe324e912e267f824dabb5"
+          },
+          "decision": "accept",
+          "item_key": "bbox:753062103:1",
+          "reason": "",
+          "worker": "e74cf7275dbe324e912e267f824dabb5"
+        }
+      ],
+      "invalidated_review_votes": [
+        {
+          "assignment_id": "000068cdac--6afda4dcf8344f4f4b4b85c2",
+          "decision": "accept",
+          "item_key": "bbox:753062103:1",
+          "reason": "",
+          "worker": "d5cd4c81105812a9b082803b83232124"
+        }
+      ],
+      "item_key": "bbox:753062103:1",
+      "phase": "main",
+      "photo_id": 753062103,
+      "replacement_enqueued_evidence": {
+        "candidate_boxes": [
+          [
+            0.04954367666232073,
+            0.091796875,
+            0.9504563233376793,
+            0.90283203125
+          ]
+        ],
+        "candidate_boxes_sha256": "0fb09f12ad9c70fd019fc52ecd19a0e6ee83e7db80f673ce2ec22ba9ebc5af8d",
+        "event_id": 2487,
+        "excluded_workers": [
+          "874570557fddf4de3660ceb2d7cd6509",
+          "a01ad0b0206c84b2c4514d4e19fc3081",
+          "d5cd4c81105812a9b082803b83232124",
+          "dcf8790f083cff78824248cc5248a4ec"
+        ],
+        "invalidated_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda4dcf8344f4f4b4b85c2",
+            "decision": "accept",
+            "item_key": "bbox:753062103:1",
+            "reason": "",
+            "worker": "d5cd4c81105812a9b082803b83232124"
+          }
+        ],
+        "key": "bbox:753062103:1",
+        "photo_id": "753062103",
+        "reason": "Replace QC-invalid reviews with one distinct qualified reviewer on unchanged geometry",
+        "replacement_task_key": "review:bbox:753062103:1:replacement:2077",
+        "retained_review_votes": [
+          {
+            "assignment_id": "000068cdac--6afda13bf7cf255f9807cc68",
+            "decision": "accept",
+            "item_key": "bbox:753062103:1",
+            "reason": "",
+            "worker": "a01ad0b0206c84b2c4514d4e19fc3081"
+          }
+        ],
+        "review_outbox_key": "review:replacement:72f86d641b52f763ed9fe42b",
+        "reviewed_plan_sha256": "1994fb7e675f6caad47816d113d4c3c7f8def30972a1e70ddf3dcacedd9b8b82",
+        "reviewer": "Codex",
+        "revision": 1,
+        "source_assignment_id": "000068cdab--6afd9c65c203f934144edca2",
+        "source_control_block_event_id": 2077,
+        "source_invalidation_event_ids": [
+          2149
+        ],
+        "task": {
+          "input_values": {
+            "author_user_id": "assistant:Codex",
+            "candidate_boxes": "[[0.04954367666232073,0.091796875,0.9504563233376793,0.90283203125]]",
+            "candidate_status": "ok",
+            "height": 2048,
+            "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753062103/original.jpg",
+            "pid": "753062103",
+            "revision": 1,
+            "source_assignment_id": "000068cdab--6afd9c65c203f934144edca2",
+            "task_key": "review:bbox:753062103:1:replacement:2077",
+            "width": 1534
+          }
+        }
+      },
+      "revision": 1,
+      "source_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/images/753062103.jpg",
+      "source_sha256": "49f8423feb5b1b6c86e9084d54b8ae1aa7af392e95070ac08570cb77dfa2d154",
+      "source_taxon_group": "Lepidoptera_other",
+      "state": "accepted"
+    }
+  ],
+  "latest_local_event": {
+    "at": "2026-11-18T13:43:41.054759+00:00",
+    "id": 2752,
+    "kind": "review_enqueued"
+  },
+  "manifest_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/data/main_manifest.csv",
+  "manifest_sha256": "ffb383033c2b16b5d841cc21a90db959a7827c7de8d1aa6902fb95ac232eb8b4",
+  "model_predictions_used": false,
+  "pilot_ids_path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/docs/pilot_photo_ids.json",
+  "pilot_ids_sha256": "61f981d13acc267055d4e24183d0a07bc5a68da40eeb21ce73125aedcce1c7b6",
+  "scope": "explicit root-assigned main photo IDs only; pilot excluded",
+  "snapshot_at_utc": "2026-11-18T13:44:40.506421+00:00"
+}

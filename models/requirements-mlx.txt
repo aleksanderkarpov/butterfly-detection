@@ -1,0 +1,8 @@
+-r modelsrequirements.txt
+mlx-vlm==0.3.4; sys_platform == "darwin" and platform_machine == "arm64"
+mlx==0.29.3; sys_platform == "darwin" and platform_machine == "arm64"
+mlx-lm==0.28.3; sys_platform == "darwin" and platform_machine == "arm64"
+datasets==4.4.1; sys_platform == "darwin" and platform_machine == "arm64"
+pyarrow==21.0.0; sys_platform == "darwin" and platform_machine == "arm64"
+opencv-python==4.12.0.88; sys_platform == "darwin" and platform_machine == "arm64"
+numpy==2.2.6; sys_platform == "darwin" and platform_machine == "arm64"

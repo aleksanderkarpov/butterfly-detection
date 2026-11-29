@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "kind": "hw5_expense_accounting",
+  "generated_at_utc": "2026-11-18T16:35:12.631210+00:00",
+  "mode": "draft",
+  "template_not_final": true,
+  "status": "preliminary_acceptance_accounting",
+  "currency": "RUB",
+  "commission_pct": "40",
+  "rounding": "Per unique assignment: workflow.money(reward * Decimal('1.40')); commission = rounded gross minus exact reward in kopecks. Task/image count does not multiply page reward.",
+  "accepted_for_payment": {
+    "assignment_count": 912,
+    "task_count": 1936,
+    "reward_rub": "604.35",
+    "commission_rub": "241.74",
+    "gross_rub": "846.09"
+  },
+  "actual_debits_verified": false,
+  "total_spent_rub": null,
+  "outstanding_obligations_rub": "0.00",
+  "obligations": {
+    "total": {
+      "assignment_count": 0,
+      "task_count": 0,
+      "reward_rub": "0.00",
+      "commission_rub": "0.00",
+      "gross_rub": "0.00"
+    },
+    "submitted": {
+      "assignment_count": 0,
+      "task_count": 0,
+      "reward_rub": "0.00",
+      "commission_rub": "0.00",
+      "gross_rub": "0.00"
+    },
+    "active": {
+      "assignment_count": 0,
+      "task_count": 0,
+      "reward_rub": "0.00",
+      "commission_rub": "0.00",
+      "gross_rub": "0.00"
+    }
+  },
+  "by_role": {
+    "bbox_exam": {
+      "ACCEPTED": {
+        "assignment_count": 30,
+        "task_count": 150,
+        "reward_rub": "15.00",
+        "commission_rub": "6.00",
+        "gross_rub": "21.00",
+        "treatment": "accepted_for_payment_not_independent_debit_proof"
+      },
+      "SUBMITTED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "pending_review_obligation"
+      },
+      "ACTIVE": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "potential_obligation"
+      },
+      "REJECTED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      },
+      "SKIPPED": {
+        "assignment_count": 6,
+        "task_count": 30,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      },
+      "EXPIRED": {
+        "assignment_count": 46,
+        "task_count": 230,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      }
+    },
+    "review_exam": {
+      "ACCEPTED": {
+        "assignment_count": 30,
+        "task_count": 150,
+        "reward_rub": "15.00",
+        "commission_rub": "6.00",
+        "gross_rub": "21.00",
+        "treatment": "accepted_for_payment_not_independent_debit_proof"
+      },
+      "SUBMITTED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "pending_review_obligation"
+      },
+      "ACTIVE": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "potential_obligation"
+      },
+      "REJECTED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      },
+      "SKIPPED": {
+        "assignment_count": 4,
+        "task_count": 20,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      },
+      "EXPIRED": {
+        "assignment_count": 37,
+        "task_count": 185,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      }
+    },
+    "bbox": {
+      "ACCEPTED": {
+        "assignment_count": 421,
+        "task_count": 421,
+        "reward_rub": "315.75",
+        "commission_rub": "126.30",
+        "gross_rub": "442.05",
+        "treatment": "accepted_for_payment_not_independent_debit_proof"
+      },
+      "SUBMITTED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "pending_review_obligation"
+      },
+      "ACTIVE": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "potential_obligation"
+      },
+      "REJECTED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      },
+      "SKIPPED": {
+        "assignment_count": 1,
+        "task_count": 1,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      },
+      "EXPIRED": {
+        "assignment_count": 5,
+        "task_count": 5,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      }
+    },
+    "review": {
+      "ACCEPTED": {
+        "assignment_count": 431,
+        "task_count": 1215,
+        "reward_rub": "258.60",
+        "commission_rub": "103.44",
+        "gross_rub": "362.04",
+        "treatment": "accepted_for_payment_not_independent_debit_proof"
+      },
+      "SUBMITTED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "pending_review_obligation"
+      },
+      "ACTIVE": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "potential_obligation"
+      },
+      "REJECTED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      },
+      "SKIPPED": {
+        "assignment_count": 5,
+        "task_count": 9,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      },
+      "EXPIRED": {
+        "assignment_count": 12,
+        "task_count": 35,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      }
+    }
+  },
+  "review_controls": {
+    "subset_of": "by_role.review",
+    "nonadditive": true,
+    "statuses": {
+      "ACCEPTED": {
+        "assignment_count": 28,
+        "task_count": 28,
+        "reward_rub": "16.80",
+        "commission_rub": "6.72",
+        "gross_rub": "23.52",
+        "treatment": "accepted_for_payment_not_independent_debit_proof"
+      },
+      "SUBMITTED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "pending_review_obligation"
+      },
+      "ACTIVE": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "potential_obligation"
+      },
+      "REJECTED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      },
+      "SKIPPED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      },
+      "EXPIRED": {
+        "assignment_count": 0,
+        "task_count": 0,
+        "reward_rub": "0.00",
+        "commission_rub": "0.00",
+        "gross_rub": "0.00",
+        "treatment": "no_accepted_payment_or_current_assignment_obligation"
+      }
+    }
+  },
+  "categories": [
+    {
+      "category": "bbox_exam",
+      "assignment_count": 30,
+      "task_count": 150,
+      "reward_rub": "15.00",
+      "commission_rub": "6.00",
+      "gross_rub": "21.00"
+    },
+    {
+      "category": "review_exam",
+      "assignment_count": 30,
+      "task_count": 150,
+      "reward_rub": "15.00",
+      "commission_rub": "6.00",
+      "gross_rub": "21.00"
+    },
+    {
+      "category": "bbox",
+      "assignment_count": 421,
+      "task_count": 421,
+      "reward_rub": "315.75",
+      "commission_rub": "126.30",
+      "gross_rub": "442.05"
+    },
+    {
+      "category": "review",
+      "assignment_count": 403,
+      "task_count": 1187,
+      "reward_rub": "241.80",
+      "commission_rub": "96.72",
+      "gross_rub": "338.52"
+    },
+    {
+      "category": "corrections_and_controls",
+      "assignment_count": 28,
+      "task_count": 28,
+      "reward_rub": "16.80",
+      "commission_rub": "6.72",
+      "gross_rub": "23.52",
+      "scope": "Only standalone review controls, removed from additive review category. Ordinary correction/rework assignments remain in their bbox/review role."
+    }
+  ],
+  "categories_basis": "Accepted-for-payment allocations, not independent proof of actual debit until final remote reconciliation; each assignment appears in one additive category only.",
+  "outbox_reserve": {
+    "available": true,
+    "total_committed_upper_rub": "846.09",
+    "not_confirmed_uploaded_upper_rub": "0.00",
+    "unissued_capacity_upper_rub": "0.00",
+    "by_status": {
+      "complete": {
+        "outbox_rows": 649,
+        "gross_upper_rub": "846.09"
+      }
+    },
+    "nonadditive_with_assignment_amounts": true,
+    "note": "Reserve is a bound for all pages/overlaps, including already paid work. Residual is max(bound minus ACCEPTED/SUBMITTED/ACTIVE,0), not an exact remaining task count, actual expense or additional charge; expired/skipped attempts may be reissued."
+  },
+  "assignment_count": 1028,
+  "identical_duplicate_rows_ignored": 0,
+  "financial_snapshot_sha256": "c231d9f440704013d44cc7c1e652a66c2b67ecb7fc5669c1f421d40d73af810b",
+  "provenance": {
+    "assignments_source": {
+      "kind": "sqlite_readonly_transaction",
+      "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/crowd/run/state.sqlite",
+      "read_started_at_utc": "2026-11-18T16:35:12.601144+00:00",
+      "read_completed_at_utc": "2026-11-18T16:35:12.619390+00:00",
+      "logical_snapshot_sha256": "b621d7a49b51500a2f9ae8c868096049f5bcad2d1e6102d7d4dbad4908dd4808",
+      "last_event": {
+        "id": 3815,
+        "at": "2026-11-18T16:34:47.906314+00:00",
+        "kind": "sync_completed"
+      },
+      "remote_freshness_verified": false
+    },
+    "remote_snapshot": null,
+    "reconciliation": null,
+    "workflow_money_source_sha256": "2b5dbdeb83e75c6590400b744de80342a6cb57e2119a5292ec884fe1fb99d7f5",
+    "pool_ids_from_journal": {
+      "bbox": "6868395",
+      "review": "6868396",
+      "bbox_exam": "6868397",
+      "review_exam": "6868398"
+    },
+    "no_api_calls": true,
+    "database_modified": false,
+    "config": {
+      "path": "/Users/timofejizickij/Downloads/Telegram Desktop/ChatExport_2026-10-24/course_work/hw5/crowd/config.json",
+      "sha256": "dc6d30737bc04b2ef8998801b9542a54fbbabd2d2d619bc511f0b3e124f592c8",
+      "project_relative_path": "crowd/config.json"
+    }
+  },
+  "reconciled_at": null,
+  "evidence": null,
+  "final_readiness": {
+    "eligible_after_reconciliation": false,
+    "ready": false,
+    "maximum_remote_snapshot_age_seconds": 300,
+    "blockers": [
+      "fresh_remote_snapshot_missing",
+      "root_remote_reconciliation_missing"
+    ]
+  },
+  "limitations": [
+    "ACCEPTED proves acceptance for payment in this input snapshot; it alone is not independent proof of actual account debit.",
+    "Payment event counts are not used as amounts or assignment counts.",
+    "Unused outbox reserve is an upper bound and is not added to actual expenses or assignment obligations.",
+    "Draft mode never reports total_spent_rub or claims final readiness, even if supporting evidence is supplied."
+  ]
+}

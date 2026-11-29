@@ -1,0 +1,23 @@
+{
+  "rows": 400,
+  "observations_found": 400,
+  "verified_cc0": 400,
+  "source_taxon_group": {
+    "Papilionoidea": 171,
+    "Lepidoptera_other": 115,
+    "non_Lepidoptera": 114
+  },
+  "source_life_stage": {
+    "Adult": 311,
+    "unknown": 86,
+    "Nymph": 1,
+    "Teneral": 1,
+    "Larva": 1
+  },
+  "source_quality_grade": {
+    "research": 284,
+    "needs_id": 111,
+    "casual": 5
+  },
+  "unverified": []
+}

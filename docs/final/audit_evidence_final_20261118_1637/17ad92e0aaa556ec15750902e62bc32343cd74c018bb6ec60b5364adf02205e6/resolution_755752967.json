@@ -1,0 +1,49 @@
+{
+  "photo_id": 755752967,
+  "item_key": "bbox:755752967:0",
+  "revision": 0,
+  "source_sha256": "76947a856244dc543e8e9a67fbada6398def2f557959b5497118637b8e7160a4",
+  "boxes_xyxy_sha256": "c5ac0bccce687b7e5edf5416158b4ac92504a15e3b7270899c895a767a6aff93",
+  "schema_version": 2,
+  "kind": "ambiguity_resolution",
+  "boxes_xyxy_normalized": [
+    [
+      0.13887700443242687,
+      0.2763052805587028,
+      0.8792805435284856,
+      0.8730474191571166
+    ]
+  ],
+  "recorded_by": "Codex assistant (/root)",
+  "reviewer_kind": "assistant",
+  "recorded_at_utc": "2026-11-18T14:10:51.330645+00:00",
+  "decision": "retain_current_boxes_with_remaining_uncertainty",
+  "confirmed_error_remains": false,
+  "reason": "Сохраняю текущую геометрию с остаточной неопределённостью после фактического повторного визуального разбора и двух независимых человеческих принятий. Подтверждённой ошибки не установлено. Тонкая диагональ над головой принадлежит мотыльку или является волосом на поверхности? Фотография остаётся в полном эталоне и метриках; это решение не доказывает правильность спорного признака.",
+  "unresolved_question": "Тонкая диагональ над головой принадлежит мотыльку или является волосом на поверхности?",
+  "uncertainty_type": "boundary",
+  "final_consensus_event_id": 2694,
+  "history_event_ids": [
+    636,
+    1120,
+    2077,
+    2490,
+    2693,
+    2694
+  ],
+  "history_anchor": {
+    "id": 3164,
+    "at": "2026-11-18T14:10:50.536412+00:00",
+    "kind": "payment_accepted"
+  },
+  "raw_assignments_file": {
+    "path": "docs/preview/ambiguity_source_20261118_141051/raw_assignments.jsonl",
+    "sha256": "d07c0e2246602f0148b561ec26116ea17521a144f1dce561b45d596978b18d1f"
+  },
+  "visual_report_files": [
+    {
+      "path": "docs/preview/final_reaudit_003/review_results.json",
+      "sha256": "e7e5ca219bd8f57259183c1338e2660bab5215e67b9c73de949bbca6432b138e"
+    }
+  ]
+}
