@@ -32,9 +32,13 @@ def pending_tasks(state, role):
 
 
 def reopen_approved(client, state):
-    if datetime.now(timezone.utc) >= datetime.fromisoformat(state.config["will_expire"].replace("Z", "+00:00")):
+    if datetime.now(timezone.utc) >= datetime.fromisoformat(
+        state.config["will_expire"].replace("Z", "+00:00")
+    ):
         raise Error("Pool expiry reached; no automatic reopen")
-    if not all(state.config.get(k) for k in ("quality_plan_verified", "offline_ui_verified", "platform_ui_verified")):
+    if not all(
+        state.config.get(k) for k in ("quality_plan_verified", "offline_ui_verified", "platform_ui_verified")
+    ):
         raise Error("Reopening requires the verified launch gates")
     account(client, state)
     if digest(gold_data(state)) != state.get("gold_hash"):
@@ -43,7 +47,11 @@ def reopen_approved(client, state):
     for role in ("bbox", "review"):
         pool_id = state.resource(role + "_pool")
         authorization = state.get("spending_authorization_" + role)
-        expected = {"pool_id": pool_id, "config_hash": state.get("config_hash"), "gold_hash": state.get("gold_hash")}
+        expected = {
+            "pool_id": pool_id,
+            "config_hash": state.get("config_hash"),
+            "gold_hash": state.get("gold_hash"),
+        }
         if authorization != expected:
             result.append({"role": role, "action": "not_authorized"})
             continue
@@ -61,7 +69,9 @@ def reopen_approved(client, state):
             raise Error("Reopen outcome unknown; inspect pool before retry")
         pending = pending_tasks(state, role)
         if actual.get("status") != "CLOSED" or not pending:
-            result.append({"role": role, "action": "no_reopen", "status": actual.get("status"), "pending": pending})
+            result.append(
+                {"role": role, "action": "no_reopen", "status": actual.get("status"), "pending": pending}
+            )
             continue
         if state.get("observed_open_" + role) != pool_id:
             result.append({"role": role, "action": "first_open_requires_explicit_launch"})
@@ -80,7 +90,9 @@ def watch(client, state, apply, reopen, interval, cycles, flush):
     if interval < 10 or interval > 60 or cycles < 1 or cycles > 2880:
         raise Error("Watch interval must be10..60 seconds and cycles1..2880")
     for cycle in range(cycles):
-        if datetime.now(timezone.utc) >= datetime.fromisoformat(state.config["will_expire"].replace("Z", "+00:00")):
+        if datetime.now(timezone.utc) >= datetime.fromisoformat(
+            state.config["will_expire"].replace("Z", "+00:00")
+        ):
             return {"stopped": "expiry", "cycles": cycle}
         result = {"cycle": cycle + 1, "progress": sync(client, state, apply, flush)}
         if reopen:

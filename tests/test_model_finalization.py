@@ -16,12 +16,55 @@ def gold_fixture(tmp_path):
     rows = []
     for pid in gold:
         key = f"bbox:{pid}:0"
-        rows.append({"pid": str(pid), "boxes": [], "provenance": {"item_key": key, "bbox_assignment_id": f"bbox-{pid}", "author_user_id": "author", "decision": "accept", "manual_adjudications": [], "review_votes": [{"item_key": key, "worker": worker, "assignment_id": f"review-{pid}-{worker}", "decision": "accept", "reason": ""} for worker in ("r1", "r2")]}})
+        rows.append(
+            {
+                "pid": str(pid),
+                "boxes": [],
+                "provenance": {
+                    "item_key": key,
+                    "bbox_assignment_id": f"bbox-{pid}",
+                    "author_user_id": "author",
+                    "decision": "accept",
+                    "manual_adjudications": [],
+                    "review_votes": [
+                        {
+                            "item_key": key,
+                            "worker": worker,
+                            "assignment_id": f"review-{pid}-{worker}",
+                            "decision": "accept",
+                            "reason": "",
+                        }
+                        for worker in ("r1", "r2")
+                    ],
+                },
+            }
+        )
     detailed.write_text(json.dumps(rows))
     events = tmp_path / "audit_events.json"
     events.write_text("[]")
     audit = tmp_path / "audit_queue.json"
-    audit.write_text(json.dumps({"seed": 25, "annotation_file_sha256": sha256_file(gold_path), "manifest_file_sha256": sha256_file(manifest), "audit_events_file_sha256": sha256_file(events), "items": [{"photo_id": pid, "reviewed_by": "assistant_visual_review", "reviewer_kind": "assistant", "verdict": "correct", "boxes_before_audit": [], "corrected_boxes": None, "reason": "Checked image and accepted boxes"} for pid in gold]}))
+    audit.write_text(
+        json.dumps(
+            {
+                "seed": 25,
+                "annotation_file_sha256": sha256_file(gold_path),
+                "manifest_file_sha256": sha256_file(manifest),
+                "audit_events_file_sha256": sha256_file(events),
+                "items": [
+                    {
+                        "photo_id": pid,
+                        "reviewed_by": "assistant_visual_review",
+                        "reviewer_kind": "assistant",
+                        "verdict": "correct",
+                        "boxes_before_audit": [],
+                        "corrected_boxes": None,
+                        "reason": "Checked image and accepted boxes",
+                    }
+                    for pid in gold
+                ],
+            }
+        )
+    )
     return gold, gold_path, manifest, detailed, audit, events
 
 
@@ -40,7 +83,20 @@ def test_assistant_candidate_requires_new_revision_reviews(tmp_path, fresh_votes
     p = rows[0]["provenance"]
     p["item_key"] = "bbox:0:1"
     p["author_user_id"] = "assistant:Codex"
-    p["manual_adjudications"] = [{"id": 1, "data": {"key": "bbox:0:1", "source_item_key": "bbox:0:0", "method": "assistant", "decision": "correct", "reviewer": "Codex", "reason": "Corrected candidate", "requires_independent_review": True}}]
+    p["manual_adjudications"] = [
+        {
+            "id": 1,
+            "data": {
+                "key": "bbox:0:1",
+                "source_item_key": "bbox:0:0",
+                "method": "assistant",
+                "decision": "correct",
+                "reviewer": "Codex",
+                "reason": "Corrected candidate",
+                "requires_independent_review": True,
+            },
+        }
+    ]
     if fresh_votes:
         for vote in p["review_votes"]:
             vote["item_key"] = "bbox:0:1"
@@ -53,7 +109,17 @@ def test_assistant_candidate_requires_new_revision_reviews(tmp_path, fresh_votes
             validate_gold_provenance(*args)
 
 
-@pytest.mark.parametrize("mutation", ["self_review", "duplicate_reviewer", "missing_review", "wrong_revision", "gold_mismatch", "assistant_manual"])
+@pytest.mark.parametrize(
+    "mutation",
+    [
+        "self_review",
+        "duplicate_reviewer",
+        "missing_review",
+        "wrong_revision",
+        "gold_mismatch",
+        "assistant_manual",
+    ],
+)
 def test_unverified_final_gold_is_rejected(tmp_path, mutation):
     args = gold_fixture(tmp_path)
     path = args[3]
@@ -71,13 +137,26 @@ def test_unverified_final_gold_is_rejected(tmp_path, mutation):
         rows[0]["boxes"] = [{"left": 0.0, "top": 0.0, "width": 0.1, "height": 0.1}]
     else:
         p["decision"] = "manual_correct"
-        p["manual_adjudications"] = [{"id": 1, "data": {"key": "bbox:0:0", "method": "assistant", "decision": "correct", "reviewer": "assistant", "reason": "Changed boxes after votes"}}]
+        p["manual_adjudications"] = [
+            {
+                "id": 1,
+                "data": {
+                    "key": "bbox:0:0",
+                    "method": "assistant",
+                    "decision": "correct",
+                    "reviewer": "assistant",
+                    "reason": "Changed boxes after votes",
+                },
+            }
+        ]
     path.write_text(json.dumps(rows))
     with pytest.raises(ValueError):
         validate_gold_provenance(*args)
 
 
-@pytest.mark.parametrize("mutation", ["pending", "wrong_hash", "wrong_boxes", "uncorrected_error", "missing_sample"])
+@pytest.mark.parametrize(
+    "mutation", ["pending", "wrong_hash", "wrong_boxes", "uncorrected_error", "missing_sample"]
+)
 def test_unfinished_or_stale_audit_is_rejected(tmp_path, mutation):
     args = gold_fixture(tmp_path)
     path = args[4]
@@ -103,9 +182,36 @@ def test_frozen_runner_blocks_team_images_before_inference(tmp_path, monkeypatch
     manifest = tmp_path / "exam.csv"
     manifest.write_text("photo_id,local_path\n" + "".join(f"{pid},{pid}.jpg\n" for pid in range(400)))
     selection = tmp_path / "selection.json"
-    selection.write_text(json.dumps({"ready_for_exam": True, "gold_sha256": "test", "gold_verification": {"verified": True, "photos": 400, "gold_sha256": "test"}, "selected": {"versions": {}, "code_sha256": {}, "parameters": {"photo_ids": list(range(400))}}}))
-    monkeypatch.setattr(run_frozen.sys, "argv", ["run_frozen", "--selection", str(selection), "--manifest", str(manifest), "--output", str(tmp_path / "output")])
-    monkeypatch.setattr(run_frozen.subprocess, "run", lambda *args, **kwargs: pytest.fail("Inference must not start"))
+    selection.write_text(
+        json.dumps(
+            {
+                "ready_for_exam": True,
+                "gold_sha256": "test",
+                "gold_verification": {"verified": True, "photos": 400, "gold_sha256": "test"},
+                "selected": {
+                    "versions": {},
+                    "code_sha256": {},
+                    "parameters": {"photo_ids": list(range(400))},
+                },
+            }
+        )
+    )
+    monkeypatch.setattr(
+        run_frozen.sys,
+        "argv",
+        [
+            "run_frozen",
+            "--selection",
+            str(selection),
+            "--manifest",
+            str(manifest),
+            "--output",
+            str(tmp_path / "output"),
+        ],
+    )
+    monkeypatch.setattr(
+        run_frozen.subprocess, "run", lambda *args, **kwargs: pytest.fail("Inference must not start")
+    )
     with pytest.raises(SystemExit):
         run_frozen.main()
 
@@ -115,7 +221,21 @@ def test_frozen_runner_blocks_unverified_selection_before_inference(tmp_path, mo
 
     selection = tmp_path / "selection.json"
     selection.write_text(json.dumps({"ready_for_exam": True}))
-    monkeypatch.setattr(run_frozen.sys, "argv", ["run_frozen", "--selection", str(selection), "--manifest", "unused.csv", "--output", str(tmp_path / "output")])
-    monkeypatch.setattr(run_frozen.subprocess, "run", lambda *args, **kwargs: pytest.fail("Inference must not start"))
+    monkeypatch.setattr(
+        run_frozen.sys,
+        "argv",
+        [
+            "run_frozen",
+            "--selection",
+            str(selection),
+            "--manifest",
+            "unused.csv",
+            "--output",
+            str(tmp_path / "output"),
+        ],
+    )
+    monkeypatch.setattr(
+        run_frozen.subprocess, "run", lambda *args, **kwargs: pytest.fail("Inference must not start")
+    )
     with pytest.raises(SystemExit):
         run_frozen.main()

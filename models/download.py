@@ -18,7 +18,13 @@ def main():
 
     for model in args.models:
         print(json.dumps({"status": "downloading", "model": MODEL_IDS[model]}), flush=True)
-        path = snapshot_download(MODEL_IDS[model], revision=args.revision, cache_dir=args.cache_dir, allow_patterns=["*.json", "*.safetensors", "*.txt", "*.model", "*.jinja"], max_workers=2)
+        path = snapshot_download(
+            MODEL_IDS[model],
+            revision=args.revision,
+            cache_dir=args.cache_dir,
+            allow_patterns=["*.json", "*.safetensors", "*.txt", "*.model", "*.jinja"],
+            max_workers=2,
+        )
         print(json.dumps({"status": "downloaded", "model": MODEL_IDS[model], "snapshot": path}), flush=True)
 
 

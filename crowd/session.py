@@ -14,12 +14,41 @@ from .api import Client, Error
 
 
 COMMANDS = {
-    "prepare", "status", "probe", "inventory", "bind", "drafts", "reconcile",
-    "stage-exams", "stage", "upload", "sync", "watch", "adjudicate",
-    "approve-pilot", "validate", "launch", "close", "settle", "export", "refresh-projects", "replace-qc-reviews", "import-human-reviews", "import-assisted-reviews",
+    "prepare",
+    "status",
+    "probe",
+    "inventory",
+    "bind",
+    "drafts",
+    "reconcile",
+    "stage-exams",
+    "stage",
+    "upload",
+    "sync",
+    "watch",
+    "adjudicate",
+    "approve-pilot",
+    "validate",
+    "launch",
+    "close",
+    "settle",
+    "export",
+    "refresh-projects",
+    "replace-qc-reviews",
+    "import-human-reviews",
+    "import-assisted-reviews",
 }
 READ_COMMANDS = {"status", "probe", "inventory", "validate"}
-DRY_COMMANDS = {"drafts", "upload", "settle", "close", "refresh-projects", "replace-qc-reviews", "import-human-reviews", "import-assisted-reviews"}
+DRY_COMMANDS = {
+    "drafts",
+    "upload",
+    "settle",
+    "close",
+    "refresh-projects",
+    "replace-qc-reviews",
+    "import-human-reviews",
+    "import-assisted-reviews",
+}
 
 
 def consume_token_file(path):
@@ -27,7 +56,12 @@ def consume_token_file(path):
     try:
         descriptor = os.open(path, os.O_RDONLY | os.O_NOFOLLOW | os.O_CLOEXEC | os.O_NONBLOCK)
         info = os.fstat(descriptor)
-        if not stat.S_ISREG(info.st_mode) or info.st_uid != os.getuid() or stat.S_IMODE(info.st_mode) != 0o600 or info.st_nlink != 1:
+        if (
+            not stat.S_ISREG(info.st_mode)
+            or info.st_uid != os.getuid()
+            or stat.S_IMODE(info.st_mode) != 0o600
+            or info.st_nlink != 1
+        ):
             raise Error("Token file must be a regular single-link file owned by this user with mode 0600")
         if not 1 <= info.st_size <= 8192:
             raise Error("Token file must be nonempty and at most 8192 bytes")
@@ -83,7 +117,11 @@ def parse_command(value):
         raise Error("Use a JSON argument array or {args:[...],allow_mutation:false}")
     arguments = value.get("args")
     allowed = value.get("allow_mutation", False)
-    if type(allowed) is not bool or not isinstance(arguments, list) or not all(isinstance(a, str) for a in arguments):
+    if (
+        type(allowed) is not bool
+        or not isinstance(arguments, list)
+        or not all(isinstance(a, str) for a in arguments)
+    ):
         raise Error("args must contain strings and allow_mutation must be boolean")
     if len(arguments) > 100 or any(len(a) > 8192 or "\x00" in a for a in arguments):
         raise Error("Command arguments exceed limits")
@@ -119,8 +157,14 @@ class ProgressStream:
                     self.pending = ""
                     self.overflow = True
             if part.endswith("\n"):
-                message = "Progress line exceeded limit" if self.overflow else self.client.clean(self.pending.rstrip("\n"))
-                self.output.write(json.dumps({"type": "progress", "message": message}, ensure_ascii=False) + "\n")
+                message = (
+                    "Progress line exceeded limit"
+                    if self.overflow
+                    else self.client.clean(self.pending.rstrip("\n"))
+                )
+                self.output.write(
+                    json.dumps({"type": "progress", "message": message}, ensure_ascii=False) + "\n"
+                )
                 self.output.flush()
                 self.pending = ""
                 self.overflow = False
@@ -136,10 +180,17 @@ def execute(client, value):
         return {"exit": True}
     if args.command == "reload":
         from . import templates
+
         importlib.invalidate_caches()
         importlib.reload(templates)
         importlib.reload(cli)
-        return {"ok": True, "reloaded": ["templates", "__main__"], "client_preserved": True, "network_called": False, "note": "api/workflow/session code requires restart"}
+        return {
+            "ok": True,
+            "reloaded": ["templates", "__main__"],
+            "client_preserved": True,
+            "network_called": False,
+            "note": "api/workflow/session code requires restart",
+        }
     original = cli.Client
     client.allow_mutation = allowed
     cli.Client = lambda: client
@@ -159,10 +210,24 @@ def main():
     args = parser.parse_args()
     if not sys.stdin.isatty() or not sys.stderr.isatty():
         raise Error("A PTY is required; refusing a noninteractive credential session")
-    token = consume_token_file(args.token_file) if args.token_file else getpass.getpass("OAuth token: ", stream=sys.stderr).strip()
+    token = (
+        consume_token_file(args.token_file)
+        if args.token_file
+        else getpass.getpass("OAuth token: ", stream=sys.stderr).strip()
+    )
     client = GuardedClient(token)
     token = None
-    print(json.dumps({"ready": True, "token_file_consumed": bool(args.token_file), "network_called": False, "commands": "JSON arrays; mutations require explicit allow_mutation:true; exit with [\"exit\"]"}), flush=True)
+    print(
+        json.dumps(
+            {
+                "ready": True,
+                "token_file_consumed": bool(args.token_file),
+                "network_called": False,
+                "commands": 'JSON arrays; mutations require explicit allow_mutation:true; exit with ["exit"]',
+            }
+        ),
+        flush=True,
+    )
     try:
         while True:
             try:
@@ -180,7 +245,10 @@ def main():
                 message = str(error) if isinstance(error, Error) else "Invalid JSON command"
                 print(json.dumps({"error": client.clean(message)[:2000]}, ensure_ascii=False), flush=True)
             except Exception as error:
-                print(json.dumps({"error": "Internal " + type(error).__name__ + "; details suppressed"}), flush=True)
+                print(
+                    json.dumps({"error": "Internal " + type(error).__name__ + "; details suppressed"}),
+                    flush=True,
+                )
     finally:
         client.close()
 

@@ -17,12 +17,27 @@ def fixture(tmp_path):
     pilot.write_text("[1]\n")
     database = tmp_path / "state.sqlite"
     connection = sqlite3.connect(database)
-    connection.executescript("CREATE TABLE items(key TEXT PRIMARY KEY,pid TEXT,revision INTEGER,phase TEXT,state TEXT,assignment_id TEXT,author TEXT,boxes TEXT,status TEXT,decision TEXT);CREATE TABLE votes(item_key TEXT,worker TEXT,assignment_id TEXT,decision TEXT,reason TEXT);CREATE TABLE assignments(id TEXT PRIMARY KEY,role TEXT,user_id TEXT,body TEXT,processed INTEGER);CREATE TABLE events(id INTEGER PRIMARY KEY,at TEXT,kind TEXT,data TEXT);CREATE TABLE qc_blocks(user_id TEXT PRIMARY KEY,role TEXT,evidence TEXT,synced INTEGER);")
-    connection.execute("INSERT INTO items VALUES(?,?,?,?,?,?,?,?,?,?)", ("bbox:2:0", "2", 0, "main", "accepted", "a", "author", "[[0.1,0.2,0.8,0.9]]", "ok", "accept"))
-    for assignment, role, worker in (("a", "bbox", "author"), ("r1", "review", "reviewer1"), ("r2", "review", "reviewer2")):
-        connection.execute("INSERT INTO assignments VALUES(?,?,?,?,?)", (assignment, role, worker, '{"status":"ACCEPTED"}', 1))
+    connection.executescript(
+        "CREATE TABLE items(key TEXT PRIMARY KEY,pid TEXT,revision INTEGER,phase TEXT,state TEXT,assignment_id TEXT,author TEXT,boxes TEXT,status TEXT,decision TEXT);CREATE TABLE votes(item_key TEXT,worker TEXT,assignment_id TEXT,decision TEXT,reason TEXT);CREATE TABLE assignments(id TEXT PRIMARY KEY,role TEXT,user_id TEXT,body TEXT,processed INTEGER);CREATE TABLE events(id INTEGER PRIMARY KEY,at TEXT,kind TEXT,data TEXT);CREATE TABLE qc_blocks(user_id TEXT PRIMARY KEY,role TEXT,evidence TEXT,synced INTEGER);"
+    )
+    connection.execute(
+        "INSERT INTO items VALUES(?,?,?,?,?,?,?,?,?,?)",
+        ("bbox:2:0", "2", 0, "main", "accepted", "a", "author", "[[0.1,0.2,0.8,0.9]]", "ok", "accept"),
+    )
+    for assignment, role, worker in (
+        ("a", "bbox", "author"),
+        ("r1", "review", "reviewer1"),
+        ("r2", "review", "reviewer2"),
+    ):
+        connection.execute(
+            "INSERT INTO assignments VALUES(?,?,?,?,?)",
+            (assignment, role, worker, '{"status":"ACCEPTED"}', 1),
+        )
     for number in (1, 2):
-        connection.execute("INSERT INTO votes VALUES(?,?,?,?,?)", ("bbox:2:0", f"reviewer{number}", f"r{number}", "accept", ""))
+        connection.execute(
+            "INSERT INTO votes VALUES(?,?,?,?,?)",
+            ("bbox:2:0", f"reviewer{number}", f"r{number}", "accept", ""),
+        )
     connection.execute("INSERT INTO events VALUES(1,'2026-11-18T12:30:00Z','review_consensus','{}')")
     connection.commit()
     connection.close()
@@ -54,7 +69,21 @@ def test_snapshot_is_read_only_bound_and_not_an_audit(tmp_path):
         save_snapshot(snapshot, output)
 
 
-@pytest.mark.parametrize("case", ["pilot", "duplicate", "pending", "latest_pending", "wrong_phase", "self_review", "one_vote", "rework_vote", "rejected_assignment", "changed_image"])
+@pytest.mark.parametrize(
+    "case",
+    [
+        "pilot",
+        "duplicate",
+        "pending",
+        "latest_pending",
+        "wrong_phase",
+        "self_review",
+        "one_vote",
+        "rework_vote",
+        "rejected_assignment",
+        "changed_image",
+    ],
+)
 def test_unready_or_unassigned_data_is_rejected(tmp_path, case):
     args = fixture(tmp_path)
     ids = [2]
@@ -65,7 +94,10 @@ def test_unready_or_unassigned_data_is_rejected(tmp_path, case):
     elif case == "pending":
         change(args[0], "UPDATE items SET state='in_review'")
     elif case == "latest_pending":
-        change(args[0], "INSERT INTO items VALUES('bbox:2:1','2',1,'main','in_review','a','author','[]','empty','pending')")
+        change(
+            args[0],
+            "INSERT INTO items VALUES('bbox:2:1','2',1,'main','in_review','a','author','[]','empty','pending')",
+        )
     elif case == "wrong_phase":
         change(args[0], "UPDATE items SET phase='pilot'")
     elif case == "self_review":

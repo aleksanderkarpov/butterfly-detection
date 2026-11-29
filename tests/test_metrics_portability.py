@@ -17,10 +17,28 @@ def test_threshold_comparison_survives_directory_relocation(tmp_path):
     row = {"photo_id": 1, "boxes": [], "error": None}
     for directory in (baseline, experiment):
         (directory / "predictions.jsonl").write_text(json.dumps(row) + "\n")
-        (directory / "raw_results.jsonl").write_text(json.dumps({"photo_id": 1, "runtime_seconds": 0.1, "error": None}) + "\n")
-    config = {"parameters": {"model": "dino", "threshold": 0.25, "photo_ids": [1]}, "model_commit": "synthetic-test-checkpoint", "versions": {}, "code_sha256": {}}
+        (directory / "raw_results.jsonl").write_text(
+            json.dumps({"photo_id": 1, "runtime_seconds": 0.1, "error": None}) + "\n"
+        )
+    config = {
+        "parameters": {"model": "dino", "threshold": 0.25, "photo_ids": [1]},
+        "model_commit": "synthetic-test-checkpoint",
+        "versions": {},
+        "code_sha256": {},
+    }
     (baseline / "config.json").write_text(json.dumps(config))
-    (experiment / "experiment.json").write_text(json.dumps({"factor": "detection_score_threshold", "baseline": str(baseline), "baseline_relative": "../baseline/dino", "baseline_config_sha256": sha256_file(baseline / "config.json"), "baseline_predictions_sha256": sha256_file(baseline / "predictions.jsonl"), "new_value": 0.35}))
+    (experiment / "experiment.json").write_text(
+        json.dumps(
+            {
+                "factor": "detection_score_threshold",
+                "baseline": str(baseline),
+                "baseline_relative": "../baseline/dino",
+                "baseline_config_sha256": sha256_file(baseline / "config.json"),
+                "baseline_predictions_sha256": sha256_file(baseline / "predictions.jsonl"),
+                "new_value": 0.35,
+            }
+        )
+    )
     relocated = tmp_path / "relocated"
     shutil.copytree(original, relocated)
     shutil.rmtree(original)
@@ -37,18 +55,65 @@ def test_frozen_runner_uses_local_cache_without_changing_selected_model(tmp_path
         writer = csv.DictWriter(stream, fieldnames=["photo_id", "local_path"])
         writer.writeheader()
         writer.writerows({"photo_id": value, "local_path": f"images/{value}.jpg"} for value in range(400))
-    parameters = {"backend": "mlx", "device": "mlx", "dtype": "int4", "cache_dir": "/old/computer/cache", "prompt": "unchanged prompt", "max_side": 768, "max_new_tokens": 512, "photo_ids": list(range(1000, 1400))}
-    selected = {"name": "synthetic-test", "model": "qwen", "parameters": parameters, "checkpoint_commit": "fixed-checkpoint", "versions": {}, "code_sha256": {}}
+    parameters = {
+        "backend": "mlx",
+        "device": "mlx",
+        "dtype": "int4",
+        "cache_dir": "/old/computer/cache",
+        "prompt": "unchanged prompt",
+        "max_side": 768,
+        "max_new_tokens": 512,
+        "photo_ids": list(range(1000, 1400)),
+    }
+    selected = {
+        "name": "synthetic-test",
+        "model": "qwen",
+        "parameters": parameters,
+        "checkpoint_commit": "fixed-checkpoint",
+        "versions": {},
+        "code_sha256": {},
+    }
     selection = tmp_path / "selection.json"
-    selection.write_text(json.dumps({"ready_for_exam": True, "selected": selected, "gold_sha256": "synthetic-gold-hash", "gold_verification": {"verified": True, "photos": 400, "gold_sha256": "synthetic-gold-hash"}}))
+    selection.write_text(
+        json.dumps(
+            {
+                "ready_for_exam": True,
+                "selected": selected,
+                "gold_sha256": "synthetic-gold-hash",
+                "gold_verification": {"verified": True, "photos": 400, "gold_sha256": "synthetic-gold-hash"},
+            }
+        )
+    )
     output = tmp_path / "output"
     output.mkdir()
     (output / "predictions.jsonl").write_text('{"photo_id":0,"boxes":[],"error":null}\n')
     local_cache = tmp_path / "local-cache"
     commands = []
-    monkeypatch.setattr(run_frozen.subprocess, "run", lambda command, check: commands.append(command) or SimpleNamespace(returncode=0))
-    monkeypatch.setattr(run_frozen, "validate_predictions", lambda path, ids: {"count": len(ids), "errors": 0})
-    monkeypatch.setattr(run_frozen.sys, "argv", ["run_frozen", "--selection", str(selection), "--manifest", str(manifest), "--output", str(output), "--cache-dir", str(local_cache), "--offline", "--resume"])
+    monkeypatch.setattr(
+        run_frozen.subprocess,
+        "run",
+        lambda command, check: commands.append(command) or SimpleNamespace(returncode=0),
+    )
+    monkeypatch.setattr(
+        run_frozen, "validate_predictions", lambda path, ids: {"count": len(ids), "errors": 0}
+    )
+    monkeypatch.setattr(
+        run_frozen.sys,
+        "argv",
+        [
+            "run_frozen",
+            "--selection",
+            str(selection),
+            "--manifest",
+            str(manifest),
+            "--output",
+            str(output),
+            "--cache-dir",
+            str(local_cache),
+            "--offline",
+            "--resume",
+        ],
+    )
     run_frozen.main()
     command = commands[0]
     assert command[command.index("--cache-dir") + 1] == str(local_cache)

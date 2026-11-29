@@ -13,7 +13,13 @@ def main_photo_id(key, main_ids):
     if not isinstance(key, str) or not key.startswith("bbox:"):
         return None
     parts = key.split(":")
-    if len(parts) != 3 or not parts[1].isascii() or not parts[1].isdigit() or not parts[2].isascii() or not parts[2].isdigit():
+    if (
+        len(parts) != 3
+        or not parts[1].isascii()
+        or not parts[1].isdigit()
+        or not parts[2].isascii()
+        or not parts[2].isdigit()
+    ):
         raise ValueError(f"Malformed bbox item key: {key}")
     photo_id = int(parts[1])
     if photo_id not in main_ids:
@@ -30,13 +36,32 @@ def dispute_provenance(path, main_ids):
     result = {}
     ignored = []
     event_ids = set()
-    single_key_kinds = {"manual_adjudication", "assisted_adjudication", "assisted_review_imported", "bbox_uncertain", "control_failure_audit", "rework_budget_manual", "review_replacement_enqueued", "review_replacement_completed"}
+    single_key_kinds = {
+        "manual_adjudication",
+        "assisted_adjudication",
+        "assisted_review_imported",
+        "bbox_uncertain",
+        "control_failure_audit",
+        "rework_budget_manual",
+        "review_replacement_enqueued",
+        "review_replacement_completed",
+    }
     for index, event in enumerate(events):
-        if not isinstance(event, dict) or type(event.get("id")) is not int or event["id"] in event_ids or not isinstance(event.get("kind"), str) or not isinstance(event.get("data"), dict):
+        if (
+            not isinstance(event, dict)
+            or type(event.get("id")) is not int
+            or event["id"] in event_ids
+            or not isinstance(event.get("kind"), str)
+            or not isinstance(event.get("data"), dict)
+        ):
             raise ValueError("Invalid or duplicate audit event ID, kind, or data")
         event_ids.add(event["id"])
         kind, data = event["kind"], event["data"]
-        if kind in single_key_kinds or kind == "review_consensus" and data.get("decision") in {"manual", "rework"}:
+        if (
+            kind in single_key_kinds
+            or kind == "review_consensus"
+            and data.get("decision") in {"manual", "rework"}
+        ):
             keys = [data.get("key")]
         elif kind == "worker_control_block":
             keys = data.get("related_items")
@@ -56,7 +81,14 @@ def dispute_provenance(path, main_ids):
                 continue
             linked.setdefault(photo_id, []).append(key)
         for photo_id, item_keys in linked.items():
-            reference = {"event_id": event["id"], "event_index": index, "kind": kind, "at": event.get("at"), "item_keys": sorted(set(item_keys)), "data": data}
+            reference = {
+                "event_id": event["id"],
+                "event_index": index,
+                "kind": kind,
+                "at": event.get("at"),
+                "item_keys": sorted(set(item_keys)),
+                "data": data,
+            }
             result.setdefault(photo_id, []).append(reference)
     return result, ignored, len(events)
 
@@ -87,8 +119,12 @@ def main():
     groups = {
         "confirmed_empty": [pid for pid in ids if not annotations[pid]["boxes"]],
         "multiple_objects": [pid for pid in ids if len(annotations[pid]["boxes"]) > 1],
-        "small_object": [pid for pid in ids if any(b["width"] * b["height"] < 0.01 for b in annotations[pid]["boxes"])],
-        "other_lepidoptera_source": [pid for pid in ids if by_id[pid].get("source_taxon_group") == "Lepidoptera_other"],
+        "small_object": [
+            pid for pid in ids if any(b["width"] * b["height"] < 0.01 for b in annotations[pid]["boxes"])
+        ],
+        "other_lepidoptera_source": [
+            pid for pid in ids if by_id[pid].get("source_taxon_group") == "Lepidoptera_other"
+        ],
     }
     tags = {}
     if args.tags:
@@ -122,8 +158,28 @@ def main():
     items = []
     for pid in sorted(selected):
         references = mandatory.get(pid, [])
-        assistant_event_ids = [r["event_id"] for r in references if r["kind"] == "manual_adjudication" and r["data"].get("method") == "assistant"]
-        items.append({"photo_id": pid, "selection_reasons": selected[pid], "photo_url": by_id[pid].get("photo_url"), "boxes_before_audit": annotations[pid]["boxes"], "provenance_event_references": references, "has_assistant_correction": bool(assistant_event_ids), "assistant_correction_event_ids": assistant_event_ids, "reviewed_by": None, "reviewer_kind": None, "verdict": None, "corrected_boxes": None, "reason": None, "needs_independent_review": True if assistant_event_ids else None})
+        assistant_event_ids = [
+            r["event_id"]
+            for r in references
+            if r["kind"] == "manual_adjudication" and r["data"].get("method") == "assistant"
+        ]
+        items.append(
+            {
+                "photo_id": pid,
+                "selection_reasons": selected[pid],
+                "photo_url": by_id[pid].get("photo_url"),
+                "boxes_before_audit": annotations[pid]["boxes"],
+                "provenance_event_references": references,
+                "has_assistant_correction": bool(assistant_event_ids),
+                "assistant_correction_event_ids": assistant_event_ids,
+                "reviewed_by": None,
+                "reviewer_kind": None,
+                "verdict": None,
+                "corrected_boxes": None,
+                "reason": None,
+                "needs_independent_review": True if assistant_event_ids else None,
+            }
+        )
     report = {
         "status": "PENDING_MANUAL_AUDIT",
         "seed": args.seed,
@@ -131,9 +187,13 @@ def main():
         "full_dataset_audit": args.all_images,
         "annotation_file_sha256": hashlib.sha256(args.annotations.read_bytes()).hexdigest(),
         "manifest_file_sha256": hashlib.sha256(args.manifest.read_bytes()).hexdigest(),
-        "audit_events_file_sha256": hashlib.sha256(args.audit_events.read_bytes()).hexdigest() if args.audit_events else None,
+        "audit_events_file_sha256": hashlib.sha256(args.audit_events.read_bytes()).hexdigest()
+        if args.audit_events
+        else None,
         "audit_events_path": str(args.audit_events.resolve()) if args.audit_events else None,
-        "dispute_provenance_status": "ALL_RELEVANT_PROVIDED_EVENTS_INCLUDED" if args.audit_events else "INCOMPLETE_NO_AUDIT_EVENTS",
+        "dispute_provenance_status": "ALL_RELEVANT_PROVIDED_EVENTS_INCLUDED"
+        if args.audit_events
+        else "INCOMPLETE_NO_AUDIT_EVENTS",
         "missing_dispute_provenance": args.audit_events is None,
         "audit_event_count": event_count,
         "mandatory_dispute_photo_ids": sorted(mandatory),

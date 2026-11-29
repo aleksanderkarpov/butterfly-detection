@@ -17,7 +17,19 @@ def main():
     parser.add_argument("--available-only", action="store_true")
     args = parser.parse_args()
     for model in ("dino", "owlv2", "qwen"):
-        command = [sys.executable, "-m", "models.run", "--model", model, "--manifest", str(args.manifest), "--output", str(args.output / model), "--max-side", str(args.max_side)]
+        command = [
+            sys.executable,
+            "-m",
+            "models.run",
+            "--model",
+            model,
+            "--manifest",
+            str(args.manifest),
+            "--output",
+            str(args.output / model),
+            "--max-side",
+            str(args.max_side),
+        ]
         if model == "qwen" and args.qwen_backend == "mlx":
             command.extend(["--backend", "mlx"])
         else:

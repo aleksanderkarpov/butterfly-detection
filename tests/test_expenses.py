@@ -15,19 +15,48 @@ SPEC = importlib.util.spec_from_file_location("summarize_expenses", ROOT / "scri
 expenses = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(expenses)
 NOW = datetime(2026, 11, 18, 12, 0, tzinfo=timezone.utc)
-CONFIG = {"commission_pct": "40", "budget_cap_rub": "850.00", "exam_reward_rub": "0.50", "bbox_reward_rub": "0.75", "review_reward_rub": "0.60"}
+CONFIG = {
+    "commission_pct": "40",
+    "budget_cap_rub": "850.00",
+    "exam_reward_rub": "0.50",
+    "bbox_reward_rub": "0.75",
+    "review_reward_rub": "0.60",
+}
 POOLS = {role: str(index + 10) for index, role in enumerate(expenses.ROLES)}
 
 
 def assignment(ident, role="review", status="ACCEPTED", reward=None, keys=None):
-    reward = reward if reward is not None else CONFIG["exam_reward_rub" if role.endswith("_exam") else role + "_reward_rub"]
+    reward = (
+        reward
+        if reward is not None
+        else CONFIG["exam_reward_rub" if role.endswith("_exam") else role + "_reward_rub"]
+    )
     keys = keys if keys is not None else [role + ":photo:" + ident]
-    return {"id": ident, "role": role, "body": {"id": ident, "status": status, "pool_id": POOLS[role], "task_suite_id": "suite-" + ident, "reward": reward, "tasks": [{"input_values": {"task_key": key}} for key in keys]}}
+    return {
+        "id": ident,
+        "role": role,
+        "body": {
+            "id": ident,
+            "status": status,
+            "pool_id": POOLS[role],
+            "task_suite_id": "suite-" + ident,
+            "reward": reward,
+            "tasks": [{"input_values": {"task_key": key}} for key in keys],
+        },
+    }
 
 
 def outbox(role="review", count=10, state="complete", config=CONFIG):
     reward = config["exam_reward_rub" if role.endswith("_exam") else role + "_reward_rub"]
-    return [{"key": "box-" + role, "role": role, "status": state, "reserved": count * expenses.money(Decimal(reward) * Decimal("1.40")), "payload": [{"overlap": count}]}]
+    return [
+        {
+            "key": "box-" + role,
+            "role": role,
+            "status": state,
+            "reserved": count * expenses.money(Decimal(reward) * Decimal("1.40")),
+            "payload": [{"overlap": count}],
+        }
+    ]
 
 
 class ExpenseTests(unittest.TestCase):
@@ -39,25 +68,76 @@ class ExpenseTests(unittest.TestCase):
         self.tmp.cleanup()
 
     def report(self, rows, reservations=None, **kwargs):
-        return expenses.build_report(rows, reservations if reservations is not None else outbox(), CONFIG, pool_ids=POOLS, generated=NOW, **kwargs)
+        return expenses.build_report(
+            rows,
+            reservations if reservations is not None else outbox(),
+            CONFIG,
+            pool_ids=POOLS,
+            generated=NOW,
+            **kwargs
+        )
 
     def evidence(self, rows):
         items, _ = expenses.normalize_assignments(rows, Decimal(40))
-        remote = {"source": "yandex_tasks_api", "requested_at_utc": (NOW - timedelta(seconds=20)).isoformat(), "completed_at_utc": (NOW - timedelta(seconds=10)).isoformat(), "assignments_complete": True, "financial_snapshot_sha256": expenses.financial_digest(items), "pools": []}
+        remote = {
+            "source": "yandex_tasks_api",
+            "requested_at_utc": (NOW - timedelta(seconds=20)).isoformat(),
+            "completed_at_utc": (NOW - timedelta(seconds=10)).isoformat(),
+            "assignments_complete": True,
+            "financial_snapshot_sha256": expenses.financial_digest(items),
+            "pools": [],
+        }
         for role in expenses.ROLES:
             counts = dict(expenses.Counter(item["status"] for item in items if item["role"] == role))
-            remote["pools"].append({"role": role, "id": POOLS[role], "status": "CLOSED", "identity_matches": True, "assignment_status_counts": counts, "assignment_count": sum(counts.values())})
+            remote["pools"].append(
+                {
+                    "role": role,
+                    "id": POOLS[role],
+                    "status": "CLOSED",
+                    "identity_matches": True,
+                    "assignment_status_counts": counts,
+                    "assignment_count": sum(counts.values()),
+                }
+            )
         remote_source = {"path": "remote.json", "sha256": expenses.digest(expenses.canonical(remote))}
         evidence = self.path / "platform_evidence.json"
         evidence.write_text('{"fixture":true}')
         accepted = expenses.total(item for item in items if item["status"] == "ACCEPTED")
-        reconciliation = {"template_not_final": False, "confirmed": True, "method": "remote_platform_reconciliation", "reviewer": "test_fixture_only", "currency": "RUB", "financial_snapshot_sha256": expenses.financial_digest(items), "remote_snapshot_sha256": remote_source["sha256"], "confirmed_total_spent_rub": accepted["gross_rub"], "reconciled_at": NOW.isoformat(), "evidence_files": [{"path": evidence.name, "sha256": expenses.digest(evidence.read_bytes())}]}
-        return {"remote": remote, "remote_source": remote_source, "reconciliation": reconciliation, "evidence_root": self.path}
+        reconciliation = {
+            "template_not_final": False,
+            "confirmed": True,
+            "method": "remote_platform_reconciliation",
+            "reviewer": "test_fixture_only",
+            "currency": "RUB",
+            "financial_snapshot_sha256": expenses.financial_digest(items),
+            "remote_snapshot_sha256": remote_source["sha256"],
+            "confirmed_total_spent_rub": accepted["gross_rub"],
+            "reconciled_at": NOW.isoformat(),
+            "evidence_files": [{"path": evidence.name, "sha256": expenses.digest(evidence.read_bytes())}],
+        }
+        return {
+            "remote": remote,
+            "remote_source": remote_source,
+            "reconciliation": reconciliation,
+            "evidence_root": self.path,
+        }
 
     def test_review_page_paid_once_controls_subset_and_disjoint_categories(self):
-        rows = [assignment("main", keys=["review:bbox:1:1", "review:bbox:2:1", "review:bbox:3:1"]), assignment("control", keys=["control:review:u:1"])]
+        rows = [
+            assignment("main", keys=["review:bbox:1:1", "review:bbox:2:1", "review:bbox:3:1"]),
+            assignment("control", keys=["control:review:u:1"]),
+        ]
         report = self.report(rows)
-        self.assertEqual(report["accepted_for_payment"], {"assignment_count": 2, "task_count": 4, "reward_rub": "1.20", "commission_rub": "0.48", "gross_rub": "1.68"})
+        self.assertEqual(
+            report["accepted_for_payment"],
+            {
+                "assignment_count": 2,
+                "task_count": 4,
+                "reward_rub": "1.20",
+                "commission_rub": "0.48",
+                "gross_rub": "1.68",
+            },
+        )
         self.assertEqual(report["by_role"]["review"]["ACCEPTED"]["gross_rub"], "1.68")
         self.assertEqual(report["review_controls"]["statuses"]["ACCEPTED"]["gross_rub"], "0.84")
         categories = {row["category"]: row for row in report["categories"]}
@@ -121,7 +201,10 @@ class ExpenseTests(unittest.TestCase):
         self.assertTrue(final["final_readiness"]["ready"])
         self.assertEqual(final["total_spent_rub"], "0.84")
         self.assertFalse(final["template_not_final"])
-        self.assertEqual(sum(Decimal(row["reward_rub"]) + Decimal(row["commission_rub"]) for row in final["categories"]), Decimal(final["total_spent_rub"]))
+        self.assertEqual(
+            sum(Decimal(row["reward_rub"]) + Decimal(row["commission_rub"]) for row in final["categories"]),
+            Decimal(final["total_spent_rub"]),
+        )
         draft = self.report(rows, **evidence)
         self.assertFalse(draft["final_readiness"]["ready"])
         self.assertTrue(draft["template_not_final"])
@@ -159,7 +242,9 @@ class ExpenseTests(unittest.TestCase):
             rows = [assignment("a", status=status)]
             report = self.report(rows, mode="final", **self.evidence(rows))
             self.assertFalse(report["final_readiness"]["ready"])
-            self.assertIn("local_assignments_still_active_or_submitted", report["final_readiness"]["blockers"])
+            self.assertIn(
+                "local_assignments_still_active_or_submitted", report["final_readiness"]["blockers"]
+            )
 
     def test_invalid_evidence_fails_closed(self):
         rows = [assignment("a")]
@@ -192,10 +277,26 @@ class ExpenseTests(unittest.TestCase):
         row = assignment("a")
         reservation = outbox()[0]
         connection = sqlite3.connect(db)
-        connection.executescript("CREATE TABLE assignments(id TEXT PRIMARY KEY,role TEXT,body TEXT);CREATE TABLE outbox(key TEXT,role TEXT,status TEXT,reserved INTEGER,payload TEXT);CREATE TABLE resources(key TEXT,id TEXT,status TEXT);CREATE TABLE events(id INTEGER PRIMARY KEY,at TEXT,kind TEXT);")
-        connection.execute("INSERT INTO assignments VALUES(?,?,?)", (row["id"], row["role"], json.dumps(row["body"])))
-        connection.execute("INSERT INTO outbox VALUES(?,?,?,?,?)", (reservation["key"], reservation["role"], reservation["status"], reservation["reserved"], json.dumps(reservation["payload"])))
-        connection.executemany("INSERT INTO resources VALUES(?,?,'complete')", [(role + "_pool", ident) for role, ident in POOLS.items()])
+        connection.executescript(
+            "CREATE TABLE assignments(id TEXT PRIMARY KEY,role TEXT,body TEXT);CREATE TABLE outbox(key TEXT,role TEXT,status TEXT,reserved INTEGER,payload TEXT);CREATE TABLE resources(key TEXT,id TEXT,status TEXT);CREATE TABLE events(id INTEGER PRIMARY KEY,at TEXT,kind TEXT);"
+        )
+        connection.execute(
+            "INSERT INTO assignments VALUES(?,?,?)", (row["id"], row["role"], json.dumps(row["body"]))
+        )
+        connection.execute(
+            "INSERT INTO outbox VALUES(?,?,?,?,?)",
+            (
+                reservation["key"],
+                reservation["role"],
+                reservation["status"],
+                reservation["reserved"],
+                json.dumps(reservation["payload"]),
+            ),
+        )
+        connection.executemany(
+            "INSERT INTO resources VALUES(?,?,'complete')",
+            [(role + "_pool", ident) for role, ident in POOLS.items()],
+        )
         connection.execute("INSERT INTO events VALUES(1,?,'fixture')", (NOW.isoformat(),))
         connection.commit()
         connection.close()
@@ -216,7 +317,15 @@ class ExpenseTests(unittest.TestCase):
         config = self.path / "config.json"
         config.write_text(json.dumps(CONFIG))
         output = self.path / "report.json"
-        args = ["summarize_expenses.py", "--assignments", str(source), "--config", str(config), "--output", str(output)]
+        args = [
+            "summarize_expenses.py",
+            "--assignments",
+            str(source),
+            "--config",
+            str(config),
+            "--output",
+            str(output),
+        ]
         with patch.object(sys, "argv", args), patch("builtins.print"):
             self.assertEqual(expenses.main(), 0)
         before = output.read_bytes()

@@ -95,8 +95,17 @@ def test_qwen_parser_empty_and_invalid_coordinates():
     from models.runners import parse_qwen
 
     assert parse_qwen("[]") == []
-    assert parse_qwen('[{"bbox_2d":[0,0,1000,1000],"label":"adult moth"}]') == [{"left": 0.0, "top": 0.0, "width": 1.0, "height": 1.0}]
-    assert parse_qwen('[{"bbox_2d":[100,200,400,700]}]')[0] == pytest.approx({"left": 0.1, "top": 0.2, "width": 0.3, "height": 0.5})
-    for value in ['{"boxes":[]}', '[{"bbox_2d":[0,0,1001,900]}]', '[{"bbox_2d":[400,0,100,900]}]', 'There are no butterflies.']:
+    assert parse_qwen('[{"bbox_2d":[0,0,1000,1000],"label":"adult moth"}]') == [
+        {"left": 0.0, "top": 0.0, "width": 1.0, "height": 1.0}
+    ]
+    assert parse_qwen('[{"bbox_2d":[100,200,400,700]}]')[0] == pytest.approx(
+        {"left": 0.1, "top": 0.2, "width": 0.3, "height": 0.5}
+    )
+    for value in [
+        '{"boxes":[]}',
+        '[{"bbox_2d":[0,0,1001,900]}]',
+        '[{"bbox_2d":[400,0,100,900]}]',
+        "There are no butterflies.",
+    ]:
         with pytest.raises((ValueError, TypeError)):
             parse_qwen(value)

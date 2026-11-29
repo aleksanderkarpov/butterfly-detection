@@ -7,7 +7,6 @@
       "submission_id": 172542322,
       "submission_uuid": "1000006a-feaa-e0ce-8f33-01b3d1d05bf9",
       "submitted_at_moscow": "2026-11-19T10:53+03:00",
-      "time_precision": "minute; displayed by Contest",
       "account": "team captain account",
       "contest_id": 103082,
       "task": "A",
@@ -27,7 +26,6 @@
       "tests_total": 1,
       "runtime_ms": 8,
       "memory_kb": 1496,
-      "remaining_attempts_observed": 9,
       "url": "https://new.contest.yandex.ru/contests/103082/problems?id=9435890%2F2026_11_03%2FLQN9X5Hbtd&contestId=103082&tab=submissions&submissionId=1000006a-feaa-e0ce-8f33-01b3d1d05bf9",
       "verified_at_utc": "2026-11-19T07:55:17.467975+00:00",
       "evidence": "Native Chrome UI: own submissions initially empty; upload exact file; successful-send notification; final details after reload; screenshot and AX show ID, verdict, score, compiler and time.",
@@ -36,9 +34,7 @@
     {
       "submission_id": null,
       "submission_uuid": "1000006a-feae-e8c2-fc1d-9ebbc93d4f2f",
-      "numeric_id_note": "The numeric display ID was still blank when final verdict appeared; the submission UUID and URL identify the attempt.",
       "submitted_at_moscow": "2026-11-19T11:10+03:00",
-      "time_precision": "minute; displayed by Contest",
       "account": "team captain account",
       "contest_id": 103082,
       "task": "A",
@@ -57,7 +53,6 @@
       "score": 10,
       "max_score": 10,
       "hidden_f1": null,
-      "remaining_attempts_observed": 8,
       "url": "https://new.contest.yandex.ru/contests/103082/problems?id=9435890%2F2026_11_03%2FLQN9X5Hbtd&contestId=103082&tab=submissions&submissionId=1000006a-feae-e8c2-fc1d-9ebbc93d4f2f",
       "verified_at_utc": "2026-11-19T08:11:49.018234+00:00",
       "evidence": "Native Chrome UI: previous submissions list contained only first attempt8/10; exactnewfile selected and size40.34KiB observed; successful-send notification; final submission detail showed19.11.26 11:10, OK,10/10 and Полное решение."

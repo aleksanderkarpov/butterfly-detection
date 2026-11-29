@@ -29,7 +29,9 @@ class Client:
         self._token = os.environ.get("YATASKS_TOKEN", "")
         if not self._token or any(c.isspace() for c in self._token):
             raise Error("Set a single-line YATASKS_TOKEN; no token arguments or files are accepted")
-        self.opener = urllib.request.build_opener(NoRedirect(), urllib.request.HTTPSHandler(context=ssl.create_default_context()))
+        self.opener = urllib.request.build_opener(
+            NoRedirect(), urllib.request.HTTPSHandler(context=ssl.create_default_context())
+        )
 
     def clean(self, value):
         if isinstance(value, str):
@@ -68,7 +70,9 @@ class Client:
                 pass
             raise APIError(e.code, self.clean(detail)) from None
         except (urllib.error.URLError, OSError, ValueError):
-            raise Error("Network/TLS/response error; mutation outcome may be unknown. Reconcile before retrying") from None
+            raise Error(
+                "Network/TLS/response error; mutation outcome may be unknown. Reconcile before retrying"
+            ) from None
 
 
 def pages(client, path, **params):
@@ -101,5 +105,14 @@ def subset(want, actual):
     if isinstance(want, dict):
         return isinstance(actual, dict) and all(k in actual and subset(v, actual[k]) for k, v in want.items())
     if isinstance(want, list):
-        return isinstance(actual, list) and len(want) == len(actual) and all(subset(a, b) for a, b in zip(want, actual))
-    return want == actual or isinstance(want, str) and isinstance(actual, str) and want.rstrip("Z") == actual.rstrip("Z")
+        return (
+            isinstance(actual, list)
+            and len(want) == len(actual)
+            and all(subset(a, b) for a, b in zip(want, actual))
+        )
+    return (
+        want == actual
+        or isinstance(want, str)
+        and isinstance(actual, str)
+        and want.rstrip("Z") == actual.rstrip("Z")
+    )

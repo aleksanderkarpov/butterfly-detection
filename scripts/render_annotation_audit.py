@@ -46,7 +46,11 @@ def outlined(image, boxes):
     for number, box in enumerate(boxes):
         x1, y1 = box["left"] * width, box["top"] * height
         x2, y2 = (box["left"] + box["width"]) * width, (box["top"] + box["height"]) * height
-        draw.rectangle((min(width - 1, x1), min(height - 1, y1), min(width - 1, x2), min(height - 1, y2)), outline=colors[number % len(colors)], width=max(2, round(max(width, height) / 600)))
+        draw.rectangle(
+            (min(width - 1, x1), min(height - 1, y1), min(width - 1, x2), min(height - 1, y2)),
+            outline=colors[number % len(colors)],
+            width=max(2, round(max(width, height) / 600)),
+        )
     return result
 
 
@@ -92,8 +96,12 @@ def main():
         small_font = ImageFont.load_default(size=16)
         entries, pages = [], []
         for offset in range(0, len(ids), args.per_page):
-            page_ids = ids[offset:offset + args.per_page]
-            canvas = Image.new("RGB", (columns * cell_width, math.ceil(len(page_ids) / columns) * cell_height + 35), "#f4f4f4")
+            page_ids = ids[offset : offset + args.per_page]
+            canvas = Image.new(
+                "RGB",
+                (columns * cell_width, math.ceil(len(page_ids) / columns) * cell_height + 35),
+                "#f4f4f4",
+            )
             draw = ImageDraw.Draw(canvas)
             page_name = f"contact_{len(pages) + 1:03d}.jpg"
             for index, pid in enumerate(page_ids):
@@ -105,7 +113,15 @@ def main():
                     raise ValueError(f"Image checksum differs from manifest for photo {pid}")
                 with Image.open(source) as original:
                     image = ImageOps.exif_transpose(original).convert("RGB")
-                entry = {"photo_id": pid, "contact_page": page_name, "cell": index + 1, "source_path": str(source), "image_sha256": checksum, "display_size_pixels": list(image.size), "box_count": len(record["boxes"])}
+                entry = {
+                    "photo_id": pid,
+                    "contact_page": page_name,
+                    "cell": index + 1,
+                    "source_path": str(source),
+                    "image_sha256": checksum,
+                    "display_size_pixels": list(image.size),
+                    "box_count": len(record["boxes"]),
+                }
                 if pid in args.overlay_ids:
                     overlay_name = f"{pid}_overlay.jpg"
                     outlined(image, record["boxes"]).save(args.output / overlay_name, quality=95)
@@ -114,16 +130,62 @@ def main():
                 tile = outlined(image, record["boxes"])
                 x, y = index % columns * cell_width, index // columns * cell_height
                 draw.text((x + 10, y + 8), f"{pid}   boxes: {len(record['boxes'])}", font=font, fill="black")
-                draw.text((x + 10, y + 36), clipped_text(draw, row.get("source_taxon_group", ""), cell_width - 20, small_font), font=small_font, fill="#333333")
-                draw.text((x + 10, y + 58), "EMPTY ANNOTATION" if not record["boxes"] else "ANNOTATION TO INSPECT", font=small_font, fill="#333333")
-                canvas.paste(tile, (x + (cell_width - tile.width) // 2, y + top + (cell_height - top - tile.height) // 2))
+                draw.text(
+                    (x + 10, y + 36),
+                    clipped_text(draw, row.get("source_taxon_group", ""), cell_width - 20, small_font),
+                    font=small_font,
+                    fill="#333333",
+                )
+                draw.text(
+                    (x + 10, y + 58),
+                    "EMPTY ANNOTATION" if not record["boxes"] else "ANNOTATION TO INSPECT",
+                    font=small_font,
+                    fill="#333333",
+                )
+                canvas.paste(
+                    tile,
+                    (x + (cell_width - tile.width) // 2, y + top + (cell_height - top - tile.height) // 2),
+                )
                 entries.append(entry)
-            draw.text((10, canvas.height - 27), "RENDER ONLY: no audit verdicts or annotation changes were produced", font=small_font, fill="#333333")
+            draw.text(
+                (10, canvas.height - 27),
+                "RENDER ONLY: no audit verdicts or annotation changes were produced",
+                font=small_font,
+                fill="#333333",
+            )
             canvas.save(args.output / page_name, quality=93)
             pages.append({"file": page_name, "photo_ids": page_ids})
-        report = {"created_at_utc": datetime.now(timezone.utc).isoformat(), "render_only": True, "audit_performed": False, "annotations_modified": False, "database_opened": False, "model_predictions_used": False, "manifest_sha256": sha256_file(args.manifest), "annotations_path": str(args.annotations.resolve()) if args.annotations else None, "annotations_sha256": sha256_file(args.annotations) if args.annotations else None, "audit_queue_path": str(args.audit_queue.resolve()) if args.audit_queue else None, "audit_queue_sha256": sha256_file(args.audit_queue) if args.audit_queue else None, "boxes_source": "annotations" if args.annotations else "audit_queue.boxes_before_audit", "photos": len(entries), "pages": pages, "items": entries}
-        (args.output / "render_index.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
-        print(json.dumps({"output": str(args.output), "photos": len(entries), "contact_pages": len(pages), "overlays": len(args.overlay_ids), "audit_performed": False}))
+        report = {
+            "created_at_utc": datetime.now(timezone.utc).isoformat(),
+            "render_only": True,
+            "audit_performed": False,
+            "annotations_modified": False,
+            "database_opened": False,
+            "model_predictions_used": False,
+            "manifest_sha256": sha256_file(args.manifest),
+            "annotations_path": str(args.annotations.resolve()) if args.annotations else None,
+            "annotations_sha256": sha256_file(args.annotations) if args.annotations else None,
+            "audit_queue_path": str(args.audit_queue.resolve()) if args.audit_queue else None,
+            "audit_queue_sha256": sha256_file(args.audit_queue) if args.audit_queue else None,
+            "boxes_source": "annotations" if args.annotations else "audit_queue.boxes_before_audit",
+            "photos": len(entries),
+            "pages": pages,
+            "items": entries,
+        }
+        (args.output / "render_index.json").write_text(
+            json.dumps(report, ensure_ascii=False, indent=2) + "\n"
+        )
+        print(
+            json.dumps(
+                {
+                    "output": str(args.output),
+                    "photos": len(entries),
+                    "contact_pages": len(pages),
+                    "overlays": len(args.overlay_ids),
+                    "audit_performed": False,
+                }
+            )
+        )
     except (ValueError, OSError, KeyError, TypeError) as error:
         parser.error(str(error))
 
