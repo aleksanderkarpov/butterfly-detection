@@ -297,7 +297,7 @@ def verify():
         code_check(config, directory)
         raw_check(directory, exam_rows, None)
         report["exams"][Path(directory).name] = dict(validation, sha256=sha256_file(predictions))
-    state = read("submission_state.json")
+    state = read("docs/contest_submissions.json")
     current = "models/runs/exam_owlv2_045_20261119/predictions.jsonl"
     require(
         state.get("best_score") == state.get("max_score") == 10

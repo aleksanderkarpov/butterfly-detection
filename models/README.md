@@ -32,7 +32,7 @@ python3.12 -m venv .venv-models
 .venv-models/bin/python -m models.run_all --manifest data/main_manifest.csv --output models/runs/reproduction_baseline --device mps --qwen-backend mlx
 ```
 
-На Linux с NVIDIA: `models.download dino owlv2 qwen` и `--device cuda --qwen-backend torch`. Одну модель можно запустить через `models.run --model dino|owlv2|qwen`. Быстрая проверка на трёх фото: `--manifest models/smoke_manifest_portable.csv`.
+На Linux с NVIDIA: `models.download dino owlv2 qwen` и `--device cuda --qwen-backend torch`. Одну модель можно запустить через `models.run --model dino|owlv2|qwen`. Быстрая проверка на трёх фото: `--manifest models/smoke_manifest.csv`.
 
 Модели запускаются последовательно. Ошибка обработки сохраняется в поле `error` и не подменяется пустым списком рамок.
 

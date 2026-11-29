@@ -127,7 +127,7 @@ def test_frozen_runner_uses_local_cache_without_changing_selected_model(tmp_path
 
 
 def test_smoke_manifest_paths_remain_inside_relocated_project(tmp_path):
-    source = Path(__file__).parents[1] / "models" / "smoke_manifest_portable.csv"
+    source = Path(__file__).parents[1] / "models" / "smoke_manifest.csv"
     models = tmp_path / "project" / "models"
     models.mkdir(parents=True)
     target = models / source.name
